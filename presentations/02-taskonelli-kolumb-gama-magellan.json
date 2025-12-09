@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "Jahon tarixi",
+    "topic": "Buyuk Tadqiqotchilar: Taskonelli, Kolumb, Da Gama, Magellan",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Buyuk Tadqiqotchilar",
+      "subtitle": "P.Taskonelli, X.Kolumb, Vasko Da Gama, F.Magellan va Konkista Harakati",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "Jahon tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#134E5E",
+          "#71B280"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Paolo Taskonelli - geografiya fani asoschisi",
+        "Xristofor Kolumb va Amerika kashfiyoti",
+        "Vasko da Gama - Hindiston yo'li",
+        "Fernando Magellan - dunyo bo'ylab sayohat",
+        "Konkista harakati va uning oqibatlari"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Paolo Taskonelli (1397-1482)",
+      "content_type": "PARAGRAPH",
+      "content": "Italyan geograf, matematik va kartograf. Florensiyada yashagan va ishlagan. Uning asosiy xizmati - dunyo xaritasini yaratish va g'arbga yo'l olib Sharqqa erishish mumkinligi haqidagi nazariyasini ishlab chiqish. Taskonelli Kolumbga maktub yozib, g'arbga suzib Hindistonga erishish mumkinligini ta'kidlagan. Uning xaritasi va hisob-kitoblari noto'g'ri bo'lsa-da (u Yerning hajmini kichikroq hisoblagan), Kolumbni sayohatga ilhomlantirdi.",
+      "keywords": [
+        "Taskonelli",
+        "Geograf",
+        "Xarita",
+        "Florensiya"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Taskonelli",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Taskonelli&go=Go"
+        },
+        {
+          "keyword": "Geograf",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Geograf&go=Go"
+        },
+        {
+          "keyword": "Xarita",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Xarita&go=Go"
+        },
+        {
+          "keyword": "Florensiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Florensiya&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Taskonellining Hissasi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Dunyo xaritasini yaratdi (1474)",
+        "G'arbga yo'l olib Sharqqa erishish nazariyasini ilgari surdi",
+        "Kolumbga maslahat va ilhom berdi",
+        "Geografik hisob-kitoblar amalga oshirdi",
+        "Astronomiya va navigatsiya sohasida tadqiqotlar olib bordi",
+        "Zamonaviy kartografiya rivojiga asos soldi"
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TIMELINE",
+      "title": "Xristofor Kolumbning Sayohatlari",
+      "timeline_items": [
+        {
+          "year": "1492",
+          "event": "Birinchi sayohat - San-Salvador oroli kashf etildi"
+        },
+        {
+          "year": "1493-1496",
+          "event": "Ikkinchi sayohat - Karib dengizi o'rganildi"
+        },
+        {
+          "year": "1498-1500",
+          "event": "Uchinchi sayohat - Janubiy Amerika qit'asi"
+        },
+        {
+          "year": "1502-1504",
+          "event": "To'rtinchi sayohat - Markaziy Amerika sohillari"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Kolumbning Kashfiyoti: Faktlar",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1492-yil 3-avgustda Palos portidan yo'lga chiqdi",
+        "Uchta kema: Santa Mariya, Pinta, Nina",
+        "90 kishilik ekipaj",
+        "1492-yil 12-oktyabrda quruqlikka yetib keldi",
+        "San-Salvador orolini Ispaniya nomi bilan e'lon qildi",
+        "O'zi oxirigacha bu Osiyoning bir qismi deb hisobladi",
+        "To'rt marta Amerika qit'asiga sayohat qildi"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "COMPARISON",
+      "title": "Kolumb va Da Gama: Taqqoslash",
+      "left_title": "Xristofor Kolumb",
+      "left_points": [
+        "G'arbga yo'l oldi",
+        "Amerika qit'asini kashf etdi",
+        "Ispaniya homiyligida",
+        "Yangi qit'a topdi",
+        "1492-1504 yillar"
+      ],
+      "right_title": "Vasko da Gama",
+      "right_points": [
+        "Janubga, keyin sharqqa yo'l oldi",
+        "Hindistonga dengiz yo'lini ochdi",
+        "Portugaliya homiyligida",
+        "Maqsadga yetdi",
+        "1497-1499 yillar"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Vasko da Gamaning Sayohati",
+      "content_type": "PARAGRAPH",
+      "content": "1497-yil iyulda Lissabondan 4 ta kema bilan yo'lga chiqqan Vasko da Gama Afrika qit'asini janubdan aylanib, Hindiston okeaniga chiqdi. 1498-yil mayda Hindistonning Kalikut shahriga yetib keldi. Bu Yevropaliklar uchun Sharqqa to'g'ridan-to'g'ri dengiz yo'lining ochilishi edi. Da Gama ziravorlar va boshqa qimmatbaho tovarlar bilan Portugaliyaga qaytdi. Uning sayohati Portugaliyani boy dengiz imperiyasiga aylantirdi.",
+      "keywords": [
+        "Da Gama",
+        "Hindiston",
+        "1498",
+        "Portugaliya"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Da Gama",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Da%20Gama&go=Go"
+        },
+        {
+          "keyword": "Hindiston",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Hindiston&go=Go"
+        },
+        {
+          "keyword": "1498",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1498&go=Go"
+        },
+        {
+          "keyword": "Portugaliya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Portugaliya&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Fernando Magellan (1480-1521)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Portugaliyalik dengizchi, Ispaniya xizmatida",
+        "1519-yilda 5 ta kema bilan dunyo bo'ylab sayohatga chiqdi",
+        "Janubiy Amerikadan o'tish yo'lini topdi (Magellan bo'g'ozi)",
+        "Tinch okeanini kesib o'tdi va uni shunday nomladi",
+        "1521-yilda Filippinda mahalliy qabilalar bilan jangda halok bo'ldi",
+        "Uning kemasi Xuan Elkano boshchiligida Ispaniyaga qaytdi (1522)",
+        "Birinchi dunyo bo'ylab sayohat yakunlandi"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Magellan Sayohatining Ahamiyati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Yerning shar ekanligini amalda isbotladi",
+        "Tinch okeanining ulkanligini ko'rsatdi",
+        "Yangi dengiz yo'llarini ochdi",
+        "Geografik bilimlarni kengaytirdi",
+        "Dunyo xaritasini to'ldirdi",
+        "Keyingi tadqiqotlarga yo'l ochdi"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Konkista Harakati",
+      "content_type": "PARAGRAPH",
+      "content": "Konkista (ispan tilida 'bosib olish') - XVI asrda ispan konkistadorlarining Amerika qit'asidagi mahalliy imperiyalarni bosib olish harakati. Ernan Kortes Asteklar imperiyasini (1519-1521), Fransisko Pisarro esa Inka imperiyasini (1532-1533) yo'q qildi. Bu jarayon katta qon to'kilishi, mahalliy aholining qirilishi va boy madaniyatlarning yo'q bo'lishi bilan kechdi.",
+      "keywords": [
+        "Konkista",
+        "Kortes",
+        "Pisarro",
+        "Amerika"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Konkista",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Konkista&go=Go"
+        },
+        {
+          "keyword": "Kortes",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Kortes&go=Go"
+        },
+        {
+          "keyword": "Pisarro",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Pisarro&go=Go"
+        },
+        {
+          "keyword": "Amerika",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Amerika&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "COMPARISON",
+      "title": "Konkista: Ikki Imperiyaning Qulashi",
+      "left_title": "Asteklar (Meksika)",
+      "left_points": [
+        "Ernan Kortes boshchiligida",
+        "1519-1521 yillar",
+        "Tenochtitlan poytaxti vayron qilindi",
+        "Imperator Moctezuma halok bo'ldi",
+        "Mahalliy ittifoqchilar yordami"
+      ],
+      "right_title": "Inkalar (Peru)",
+      "right_points": [
+        "Fransisko Pisarro boshchiligida",
+        "1532-1533 yillar",
+        "Kuzko poytaxti bosib olindi",
+        "Imperator Atahualpa qatl qilindi",
+        "Ichki mojaro ishlatildi"
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Konkistaning Oqibatlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Mahalliy aholining 90% dan ortig'i halok bo'ldi",
+        "Yevropa kasalliklari (chechak, qizamiq) tarqaldi",
+        "Boy madaniyatlar va sivilizatsiyalar yo'q qilindi",
+        "Ulkan miqdorda oltin va kumush talon-taroj qilindi",
+        "Qullik tizimi joriy etildi",
+        "Xristian dini majburiy ravishda tarqatildi",
+        "Ispaniya va Portugaliya imperiyalari kengaydi"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Tarixiy Mulohaza",
+      "quote_text": "Tadqiqotchilar yangi dunyolarni ochdilar, ammo konkistadorlar ularni vayron qildilar.",
+      "quote_author": "Zamonaviy tarixchilar xulosasi",
+      "background_style": {
+        "type": "solid",
+        "color": "#EFEFEF"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "Taskonelli geografik kashfiyotlarga nazariy asos yaratdi",
+        "Kolumb, Da Gama va Magellan dunyo xaritasini to'liq o'zgartirdilar",
+        "Ularning kashfiyotlari jahon tarixida yangi davr ochdi",
+        "Konkista harakati fojiali oqibatlarga olib keldi",
+        "Bu jarayonlar zamonaviy dunyoning shakllanishiga ta'sir ko'rsatdi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

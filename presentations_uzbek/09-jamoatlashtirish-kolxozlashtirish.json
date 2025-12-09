@@ -1,0 +1,321 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "O'zbekiston tarixi",
+    "topic": "O'zbekistonda Jamoatlashtirish va Uning Oqibatlari",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "O'zbekistonda Jamoatlashtirish",
+      "subtitle": "Kolxozlashtirish va Uning Oqibatlari (1929-1933)",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "O'zbekiston tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#4E342E",
+          "#5D4037",
+          "#6D4C41"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Jamoatlashtirish siyosati: maqsadlar",
+        "Kolxozlashtirish jarayoni",
+        "Kuloklar va ularning tugatilishi",
+        "Dehqonlarning qarshiligi",
+        "Jamoatlashtirish oqibatlari",
+        "Qishloq xo'jaligiga ta'siri"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Jamoatlashtirish Siyosati",
+      "content_type": "PARAGRAPH",
+      "content": "1929-yilda Stalin qishloq xo'jaligini jamoatlashtirish (kolxozlashtirish) siyosatini e'lon qildi. Maqsad - yakka tartibdagi dehqon xo'jaliklarini jamoaviy xo'jaliklarga (kolxozlarga) birlashtirish. Bu orqali qishloq xo'jaligini davlat nazoratiga olish va sanoat uchun resurslar ta'minlash mo'ljallangan edi. O'zbekistonda ham bu siyosat qo'llanildi. Jarayon juda tez va zo'ravonlik bilan amalga oshirildi.",
+      "keywords": [
+        "Jamoatlashtirish",
+        "Kolxozlashtirish",
+        "1929",
+        "Stalin"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Jamoatlashtirish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Jamoatlashtirish&go=Go"
+        },
+        {
+          "keyword": "Kolxozlashtirish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Kolxozlashtirish&go=Go"
+        },
+        {
+          "keyword": "1929",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1929&go=Go"
+        },
+        {
+          "keyword": "Stalin",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Stalin&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "title": "Kolxozlashtirish Bosqichlari",
+      "timeline_items": [
+        {
+          "year": "1929",
+          "event": "Jamoatlashtirish e'lon qilindi"
+        },
+        {
+          "year": "1930",
+          "event": "Majburiy kolxozlashtirish boshlandi"
+        },
+        {
+          "year": "1931",
+          "event": "Kuloklar tugatilishi"
+        },
+        {
+          "year": "1932-1933",
+          "event": "Ochlik - eng og'ir davr"
+        },
+        {
+          "year": "1933",
+          "event": "Jamoatlashtirish asosan yakunlandi"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Kolxozlashtirish Jarayoni",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Dehqonlar majburiy ravishda kolxozlarga qo'shildi",
+        "Yer, chorva va asbob-uskunalar jamoa mulkiga aylandi",
+        "Yakka tartibdagi xo'jaliklar bekor qilindi",
+        "Maxsus brigadalar qishloqlarga yuborildi",
+        "Qarshilik ko'rsatganlar jazolandi",
+        "Jarayon juda tez - bir necha oy ichida",
+        "1933-yilga kelib 70-80% dehqonlar kolxozlarda"
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Kuloklar va Ularning Tugatilishi",
+      "content_type": "PARAGRAPH",
+      "content": "Kuloklar - boy dehqonlar, yollanma ishchi ishlatganlar. Ular jamoatlashtirish siyosatiga qarshi deb hisoblandi. 'Kuloklar sinfi sifatida tugatilishi' e'lon qilindi. Kuloklar va ularning oilalari mulkidan mahrum qilindi. Ko'plari Sibir va Qozog'istonga surgun qilindi. Ba'zilari hibsga olindi va qatl qilindi. Aslida ko'plab oddiy dehqonlar ham 'kulok' deb ayblandilar. Bu qishloqda qo'rquv va tartibsizlik keltirib chiqardi.",
+      "keywords": [
+        "Kuloklar",
+        "Tugatilish",
+        "Surgun",
+        "Qatag'on"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Kuloklar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Kuloklar&go=Go"
+        },
+        {
+          "keyword": "Tugatilish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Tugatilish&go=Go"
+        },
+        {
+          "keyword": "Surgun",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Surgun&go=Go"
+        },
+        {
+          "keyword": "Qatag'on",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qatag%27on&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Dehqonlarning Qarshiligi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Ko'plab dehqonlar kolxozlarga qo'shilishni istamadilar",
+        "Chorva va asbob-uskunalarni yo'q qildilar",
+        "Ba'zi hududlarda qo'zg'olonlar bo'ldi",
+        "Qishloqlardan shaharlarga qochish",
+        "Passiv qarshilik - kam ishlash, sabotaj",
+        "Ammo qatag'onlar tufayli qarshilik bostirildi",
+        "Dehqonlar majburan bo'ysundilar"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "COMPARISON",
+      "title": "Yakka Xo'jalik va Kolxoz",
+      "left_title": "Yakka tartibdagi xo'jalik",
+      "left_points": [
+        "Dehqon o'z yerida ishlaydi",
+        "O'z chorva va asboblari",
+        "Mahsulot o'ziniki",
+        "Erkin qaror qabul qilish",
+        "Motivatsiya yuqori"
+      ],
+      "right_title": "Kolxoz",
+      "right_points": [
+        "Jamoa mulki",
+        "Umumiy chorva va texnika",
+        "Mahsulot davlatga topshiriladi",
+        "Markazdan boshqaruv",
+        "Motivatsiya past"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "1932-1933 Yillarda Ochlik",
+      "content_type": "PARAGRAPH",
+      "content": "Jamoatlashtirish va kuloklar tugatilishi qishloq xo'jaligini vayron qildi. Ishlab chiqarish keskin kamaydi. 1932-1933 yillarda SSSR bo'ylab, shu jumladan O'zbekistonda ham ochlik bo'ldi. Minglab odam halok bo'ldi. Hukumat g'alla va paxta rejalarini bajarishni talab qildi, dehqonlar o'zlari uchun oziq-ovqat qoldira olmadilar. Bu fojia jamoatlashtirish siyosatining muvaffaqiyatsizligini ko'rsatdi.",
+      "keywords": [
+        "Ochlik",
+        "1932-1933",
+        "Fojia",
+        "Halokat"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Ochlik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Ochlik&go=Go"
+        },
+        {
+          "keyword": "1932-1933",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1932-1933&go=Go"
+        },
+        {
+          "keyword": "Fojia",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Fojia&go=Go"
+        },
+        {
+          "keyword": "Halokat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Halokat&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Paxta Monopoliyasi Kuchayishi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "O'zbekiston 'paxta bazasi' sifatida belgilandi",
+        "Kolxozlar majburiy paxta ekishga majbur",
+        "Oziq-ovqat ekinlari kamaytirildi",
+        "Paxta rejalarini bajarish bosimi",
+        "Monоkultura - faqat paxta",
+        "Oziq-ovqat tanqisligi kuchaydi",
+        "Iqtisodiy mustaqillik yo'qoldi"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Jamoatlashtirish Oqibatlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Qishloq xo'jaligi ishlab chiqarishi kamaydi",
+        "Dehqonlarning turmush darajasi pasaydi",
+        "Kuloklar va ko'plab oddiy dehqonlar qurbon bo'ldi",
+        "Qishloq ijtimoiy tuzilishi buzildi",
+        "Dehqonlar motivatsiyasini yo'qotdi",
+        "Iqtisodiy samarasizlik",
+        "Uzoq muddatli salbiy ta'sirlar"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Qishloq Xo'jaligiga Ta'siri",
+      "content_type": "PARAGRAPH",
+      "content": "Jamoatlashtirish O'zbekiston qishloq xo'jaligiga uzoq muddatli salbiy ta'sir ko'rsatdi. Dehqonlarning erga va mehnatga munosabati o'zgardi. Ular endi o'z xo'jaliklari uchun emas, balki davlat rejasi uchun ishlashdi. Samaradorlik past edi. Texnika va agrotexnika rivojlanmadi. Paxta monokulturasi yer sifatini yomonlashtirdi. Ekologik muammolar paydo bo'ldi. Bu muammolar keyinchalik ham davom etdi.",
+      "keywords": [
+        "Qishloq xo'jaligi",
+        "Samarasizlik",
+        "Monokultura",
+        "Muammolar"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Qishloq xo'jaligi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qishloq%20xo%27jaligi&go=Go"
+        },
+        {
+          "keyword": "Samarasizlik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Samarasizlik&go=Go"
+        },
+        {
+          "keyword": "Monokultura",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Monokultura&go=Go"
+        },
+        {
+          "keyword": "Muammolar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Muammolar&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Ijtimoiy Oqibatlar",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Qishloq an'anaviy tuzilishi buzildi",
+        "Oilalar parchalanди - surgunlar",
+        "Qishloq ziyolilari yo'qotildi",
+        "Dehqonlarning huquqlari cheklandi",
+        "Qishloqdan shaharga ko'chish kuchaydi",
+        "Ijtimoiy tengsizlik davom etdi",
+        "Ma'naviy inqiroz"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Jamoatlashtirish Haqida Baho",
+      "quote_text": "Jamoatlashtirish O'zbekiston qishloq xo'jaligi uchun fojia bo'ldi. Uning salbiy oqibatlari uzoq yillar davomida sezildi.",
+      "quote_author": "Zamonaviy o'zbek tarixchilari",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "1929-1933 yillarda O'zbekistonda majburiy jamoatlashtirish o'tkazildi",
+        "Yakka tartibdagi xo'jaliklar kolxozlarga majburiy birlashtirildi",
+        "Kuloklar tugatildi, minglab odam surgun va qatag'onga uchradi",
+        "1932-1933 yillarda ochlik bo'ldi, qishloq xo'jaligi vayron bo'ldi",
+        "Jamoatlashtirish O'zbekiston qishloq xo'jaligiga uzoq muddatli salbiy ta'sir ko'rsatdi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

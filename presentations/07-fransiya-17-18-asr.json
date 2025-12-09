@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "Jahon tarixi",
+    "topic": "XVII Asr II Yarmi va XVIII Asrda Fransiya",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Fransiya: Absolyutizm Davri",
+      "subtitle": "XVII Asr II Yarmi va XVIII Asr: Quyosh Qiroli va Inqilob Arafasi",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "Jahon tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#1A1A2E",
+          "#16213E",
+          "#0F3460"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Lyudovik XIV va absolyutizm cho'qqisi",
+        "Versal saroyi va fransuz madaniyati",
+        "Lyudovik XIV ning urushlar siyosati",
+        "XVIII asrda Fransiyaning iqtisodiy ahvoli",
+        "Lyudovik XV va XVI davrida inqiroz",
+        "Inqilob arafasidagi vaziyat"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Lyudovik XIV - Quyosh Qiroli (1643-1715)",
+      "content_type": "PARAGRAPH",
+      "content": "Lyudovik XIV - 'Quyosh qiroli' laqabli Fransiya qiroli, absolyutizmning eng yorqin namoyandasi. 5 yoshida taxtga o'tirdi, 72 yil hukmronlik qildi - Yevropa tarixidagi eng uzoq hukmronlik. Uning mashhur iborasi: 'Davlat - bu menman!' (L'État, c'est moi). U Fransiyani Yevropaning eng kuchli davlatiga aylantirdi, ammo ko'p urushlar va isrofgarchilik mamlakatni moliyaviy inqirozga olib keldi.",
+      "keywords": [
+        "Lyudovik XIV",
+        "Quyosh qiroli",
+        "Absolyutizm",
+        "1643-1715"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Lyudovik XIV",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Lyudovik%20XIV&go=Go"
+        },
+        {
+          "keyword": "Quyosh qiroli",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Quyosh%20qiroli&go=Go"
+        },
+        {
+          "keyword": "Absolyutizm",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Absolyutizm&go=Go"
+        },
+        {
+          "keyword": "1643-1715",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1643-1715&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "title": "Lyudovik XIV Hukmronligi",
+      "timeline_items": [
+        {
+          "year": "1643",
+          "event": "5 yoshida taxtga o'tirdi"
+        },
+        {
+          "year": "1661",
+          "event": "Mustaqil boshqaruvni boshladi"
+        },
+        {
+          "year": "1682",
+          "event": "Versal saroyi poytaxtga ko'chirildi"
+        },
+        {
+          "year": "1685",
+          "event": "Nant edikti bekor qilindi"
+        },
+        {
+          "year": "1701-1714",
+          "event": "Ispaniya merosi uchun urush"
+        },
+        {
+          "year": "1715",
+          "event": "Vafoti"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Lyudovik XIV ning Absolyutizmi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "'Davlat - bu menman' - cheksiz hokimiyat",
+        "Bosh vazir lavozimini bekor qildi",
+        "Barcha qarorlarni o'zi qabul qildi",
+        "Zodagonlarni Versalda nazorat ostida tutdi",
+        "Markazlashgan boshqaruv tizimi",
+        "Cherkovni o'z nazoratiga oldi",
+        "Kuchli armiya va byurokratiya yaratdi"
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Versal Saroyi - Absolyutizm Ramzi",
+      "content_type": "PARAGRAPH",
+      "content": "Versal saroyi - Lyudovik XIV tomonidan qurilgan ulkan saroy majmuasi, Parij yaqinida. 1682-yilda rasmiy poytaxtga aylandi. Saroyda 700 xona, 2000 dan ortiq deraza, ulkan bog'lar va favvoralar bor. 10,000 ga yaqin odam - qirol oilasi, zodagonlar, xizmatchilar - bu yerda yashagan. Versal absolyutizm va qirol ulug'vorligining ramzi edi. Zodagonlar bu yerda qirolning nazorati ostida ushlab turildi.",
+      "keywords": [
+        "Versal",
+        "Saroy",
+        "Absolyutizm",
+        "Zodagonlar"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Versal",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Versal&go=Go"
+        },
+        {
+          "keyword": "Saroy",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Saroy&go=Go"
+        },
+        {
+          "keyword": "Absolyutizm",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Absolyutizm&go=Go"
+        },
+        {
+          "keyword": "Zodagonlar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Zodagonlar&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Lyudovik XIV ning Urushlar Siyosati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Devolutsiya urushi (1667-1668) - Ispaniya Niderlandiga qarshi",
+        "Gollandiya urushi (1672-1678) - Fransiya kengayishi",
+        "Augsburg ligasi urushi (1688-1697) - Yevropa koalitsiyasiga qarshi",
+        "Ispaniya merosi uchun urush (1701-1714) - eng katta urush",
+        "Urushlar Fransiyani kuchli davlatga aylantirdi",
+        "Ammo moliyaviy inqirozga olib keldi",
+        "Xalq og'ir soliqlar ostida ezildi"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Fransuz Madaniyati va San'ati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Klassitsizm uslubining gullab-yashnashi",
+        "Moler, Rasin, Kornel - buyuk dramaturglar",
+        "Lafontaine - mashhur ertakchi",
+        "Fransuz tili Yevropa diplomatiya tili bo'ldi",
+        "Moda va etiket markazi",
+        "Ilm-fan va san'atni qo'llab-quvvatlash",
+        "Fanlar akademiyasi tashkil etildi"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "COMPARISON",
+      "title": "Lyudovik XIV va Lyudovik XV",
+      "left_title": "Lyudovik XIV (1643-1715)",
+      "left_points": [
+        "Zaif va befarq",
+        "Davlat inqirozga tushdi",
+        "Urushlarni yo'qotdi",
+        "Absolyutizm inqirozi",
+        "Isrofgarchilik davom etdi"
+      ],
+      "right_title": "Lyudovik XV (1715-1774)"
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "XVIII Asrda Fransiyaning Iqtisodiy Ahvoli",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Davlat qarzi haddan tashqari oshdi",
+        "Urushlar uchun katta xarajatlar",
+        "Saroy isrofgarchiligi",
+        "Zodagonlar va cherkov soliqdan ozod",
+        "Dehqonlar va burjuaziya og'ir soliqlar to'ladi",
+        "Iqtisodiy tizim samarasiz",
+        "Moliyaviy inqiroz chuqurlashdi"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Lyudovik XV (1715-1774)",
+      "content_type": "PARAGRAPH",
+      "content": "Lyudovik XV - Lyudovik XIV ning evvarasi, 5 yoshida taxtga o'tirdi. Uning hukmronligi zaiflik va inqiroz davri bo'ldi. Davlat ishlariga befarq, ishqiy munosabatlarga berilib ketgan. Yetti yillik urushda (1756-1763) Angliyaga yengildi, Kanada va Hindistondagi mustamlakalarni yo'qotdi. Uning mashhur iborasi: 'Mendan keyin hatto toshqin bo'lsa ham' - bu mas'uliyatsizlikni ko'rsatadi. Uning hukmronligi inqilob yo'lini tayyorladi.",
+      "keywords": [
+        "Lyudovik XV",
+        "Inqiroz",
+        "Yetti yillik urush"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Lyudovik XV",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Lyudovik%20XV&go=Go"
+        },
+        {
+          "keyword": "Inqiroz",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Inqiroz&go=Go"
+        },
+        {
+          "keyword": "Yetti yillik urush",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Yetti%20yillik%20urush&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Lyudovik XVI va Inqilob Arafasi (1774-1789)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1774-yilda taxtga o'tirdi - yaxshi niyatli, ammo zaif",
+        "Moliyaviy inqiroz hal qilinmadi",
+        "Islohotlar urinishlari muvaffaqiyatsiz",
+        "Amerika mustaqillik urushini qo'llab-quvvatlash - yangi qarzlar",
+        "1788-yilda yomon hosil - ochlik boshlanди",
+        "1789-yilda Bosh shtatlar chaqirildi",
+        "Fransiya inqilobi boshlandi"
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Fransiya Jamiyatining Tuzilishi (XVIII asr)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Birinchi tabaka: ruhoniylar (130,000 kishi) - soliqdan ozod",
+        "Ikkinchi tabaka: zodagonlar (400,000 kishi) - soliqdan ozod",
+        "Uchinchi tabaka: qolgan aholi (25 million) - barcha soliqlarni to'ladi",
+        "Uchinchi tabaka: burjuaziya, dehqonlar, ishchilar",
+        "Burjuaziya boy, ammo siyosiy huquqsiz",
+        "Adolatsiz tizim norozilikka sabab bo'ldi"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Lyudovik XIV ning Mashhur Iborasi",
+      "quote_text": "Davlat - bu menman!",
+      "quote_author": "Lyudovik XIV",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "Lyudovik XIV davrida (1643-1715) Fransiya absolyutizmning cho'qqisiga chiqdi",
+        "Versal saroyi qirol ulug'vorligi va absolyutizmning ramzi bo'ldi",
+        "XVIII asrda Fransiya moliyaviy va siyosiy inqirozga tushdi",
+        "Lyudovik XV va XVI zaif rahbarlar bo'lib, muammolarni hal qila olmadilar",
+        "1789-yilga kelib Fransiya Buyuk inqilobi arafasida turardi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

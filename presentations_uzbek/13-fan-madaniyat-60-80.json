@@ -1,0 +1,305 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "O'zbekiston tarixi",
+    "topic": "XX Asrning 60-80 Yillarida O'zbekistonda Fan va Madaniyat",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "O'zbekistonda Fan va Madaniyat",
+      "subtitle": "XX Asr 60-80 Yillari: Rivojlanish Davri",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "O'zbekiston tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#1A237E",
+          "#283593",
+          "#3949AB"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Ilm-fan rivojlanishi",
+        "Ta'lim tizimi",
+        "Adabiyot va san'at",
+        "Teatr va kino",
+        "Arxitektura va qurilish",
+        "Madaniy yutuqlar va cheklovlar"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Ilm-Fan Rivojlanishi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "O'zbekiston Fanlar Akademiyasi faoliyati kengaydi",
+        "Yangi ilmiy-tadqiqot institutlari ochildi",
+        "Fizika, matematika, kimyo sohasida yutuqlar",
+        "Qishloq xo'jaligi va sanoat fanlari rivojlandi",
+        "Minglab olim va tadqiqotchilar tayyorlandi",
+        "Xalqaro ilmiy hamkorlik",
+        "Ammo ideologik nazorat kuchli edi"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "title": "Fan va Madaniyat Yutuqlari",
+      "timeline_items": [
+        {
+          "year": "1960-lar",
+          "event": "Fanlar Akademiyasi kengayishi"
+        },
+        {
+          "year": "1966",
+          "event": "Toshkentda zilzila - yangi shahar qurildi"
+        },
+        {
+          "year": "1970-lar",
+          "event": "Adabiyot va san'at gullab-yashnadi"
+        },
+        {
+          "year": "1977",
+          "event": "Toshkent metrosi ochildi"
+        },
+        {
+          "year": "1980-lar",
+          "event": "Madaniy yutuqlar davom etdi"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Ta'lim Tizimi",
+      "content_type": "PARAGRAPH",
+      "content": "60-80 yillarda O'zbekistonda ta'lim tizimi kengaydi va yaxshilandi. Minglab yangi maktablar qurildi. Oliy ta'lim muassasalari soni oshdi. Toshkent Davlat Universiteti, Politexnika instituti va boshqalar rivojlandi. Savodxonlik 99% ga yetdi. Ammo ta'lim tizimida ideologik nazorat kuchli edi. O'zbek tili va milliy madaniyat ta'limi cheklangan edi. Rus tili ustunlik qildi.",
+      "keywords": [
+        "Ta'lim",
+        "Maktablar",
+        "Universitet",
+        "Savodxonlik"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Ta'lim",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Ta%27lim&go=Go"
+        },
+        {
+          "keyword": "Maktablar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Maktablar&go=Go"
+        },
+        {
+          "keyword": "Universitet",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Universitet&go=Go"
+        },
+        {
+          "keyword": "Savodxonlik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Savodxonlik&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Adabiyot va Yozuvchilar",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Oybek, Hamid Olimjon - buyuk shoirlar",
+        "Abdulla Qahhor - taniqli nasrchi",
+        "Shayxzoda - dramaturg",
+        "G'afur G'ulom - xalq shoiri",
+        "Ko'plab yosh yozuvchilar paydo bo'ldi",
+        "O'zbek adabiyoti gullab-yashnadi",
+        "Ammo senzura va ideologik nazorat mavjud"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Teatr va Kino San'ati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Alisher Navoiy nomidagi Opera va Balet teatri",
+        "Hamza nomidagi Milliy akademik drama teatri",
+        "Ko'plab yangi teatrlar ochildi",
+        "O'zbekfilm kinostudiyasi faol ishladi",
+        "Mashhur filmlar yaratildi",
+        "Aktyorlar va rejissyorlar tayyorlandi",
+        "Teatr va kino xalq orasida mashhur"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "COMPARISON",
+      "title": "Madaniy Yutuqlar va Cheklovlar",
+      "left_title": "Yutuqlar",
+      "left_points": [
+        "Ilm-fan rivojlandi",
+        "Ta'lim kengaydi",
+        "Adabiyot va san'at gullab-yashnadi",
+        "Yangi binolar va shaharlar",
+        "Madaniy hayot faol"
+      ],
+      "right_title": "Cheklovlar",
+      "right_points": [
+        "Ideologik nazorat kuchli",
+        "Senzura mavjud",
+        "Milliy madaniyat cheklangan",
+        "Rus tili ustunligi",
+        "Erkinlik yo'q"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Arxitektura va Qurilish",
+      "content_type": "PARAGRAPH",
+      "content": "1966-yilda Toshkentda kuchli zilzila bo'ldi. Shaharning katta qismi vayron bo'ldi. Ammo bu fojia yangi imkoniyat yaratdi. Toshkent zamonaviy shahar sifatida qayta qurildi. Keng ko'chalar, yangi binolar, parklar yaratildi. 1977-yilda Toshkent metrosi ochildi - O'rta Osiyoda birinchi. Boshqa shaharlarda ham katta qurilish ishlari olib borildi. Zamonaviy arxitektura va milliy uslublar birlashtirildi.",
+      "keywords": [
+        "Arxitektura",
+        "Toshkent",
+        "Zilzila",
+        "Metro"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Arxitektura",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Arxitektura&go=Go"
+        },
+        {
+          "keyword": "Toshkent",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Toshkent&go=Go"
+        },
+        {
+          "keyword": "Zilzila",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Zilzila&go=Go"
+        },
+        {
+          "keyword": "Metro",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Metro&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Musiqa va Raqs San'ati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "O'zbek milliy musiqasi rivojlandi",
+        "Zamonaviy estrada musiqasi paydo bo'ldi",
+        "Yalla, Bolalar ansambllari mashhur",
+        "Milliy raqs san'ati saqlanib qoldi",
+        "Baxtiyar Yuldashev - taniqli bastakor",
+        "Ko'plab musiqachilar va raqqosalar tayyorlandi",
+        "Musiqa va raqs xalq orasida sevimli"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Sport va Jismoniy Tarbiya",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Sport rivojlanishiga katta e'tibor",
+        "Stadionlar va sport majmualari qurildi",
+        "Futbol, kurash, boks mashhur",
+        "O'zbekistonlik sportchilar xalqaro musobaqalarda",
+        "Olimpiya o'yinlarida ishtirok",
+        "Yoshlar orasida sport keng tarqaldi",
+        "Sog'lom turmush tarzi targ'ib qilindi"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Milliy Madaniyat va An'analar",
+      "content_type": "PARAGRAPH",
+      "content": "60-80 yillarda milliy madaniyat va an'analarni saqlab qolish murakkab edi. Sovet ideologiyasi milliy xususiyatlarni chekladi. Ammo xalq o'z madaniyatini saqlab qoldi. Milliy bayramlar (Navruz) nishonlandi, garchi rasmiy emas edi. Milliy kiyim, taom va an'analar oilalarda saqlanib qoldi. Ziyolilar milliy madaniyatni himoya qilishga harakat qildilar. Bu keyinchalik milliy uyg'onishga asos bo'ldi.",
+      "keywords": [
+        "Milliy madaniyat",
+        "An'analar",
+        "Navruz",
+        "Saqlanish"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Milliy madaniyat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Milliy%20madaniyat&go=Go"
+        },
+        {
+          "keyword": "An'analar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=An%27analar&go=Go"
+        },
+        {
+          "keyword": "Navruz",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Navruz&go=Go"
+        },
+        {
+          "keyword": "Saqlanish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Saqlanish&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Ommaviy Axborot Vositalari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Gazetalar va jurnallar soni oshdi",
+        "Radio va televideniye rivojlandi",
+        "O'zbek tilida dasturlar",
+        "Ammo barcha axborot senzura ostida",
+        "Sovet ideologiyasi targ'ib qilindi",
+        "Xalqaro yangiliklar cheklangan",
+        "Mustaqil fikr ifodalash qiyin"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Madaniyat Haqida",
+      "quote_text": "60-80 yillar O'zbekiston madaniyati uchun ziddiyatli davr edi - bir tomondan rivojlanish, ikkinchi tomondan cheklovlar.",
+      "quote_author": "Zamonaviy madaniyatshunoslar",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "60-80 yillarda O'zbekistonda fan va madaniyat rivojlandi",
+        "Ta'lim tizimi kengaydi, ilmiy yutuqlar erishildi",
+        "Adabiyot, teatr, kino va boshqa san'at turlari gullab-yashnadi",
+        "Toshkent zamonaviy shahar sifatida qayta qurildi",
+        "Ammo ideologik nazorat va milliy madaniyat cheklovlari mavjud edi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

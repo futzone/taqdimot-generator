@@ -1,0 +1,295 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "O'zbekiston tarixi",
+    "topic": "O'zbekistonda Yer-Suv Islohoti",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "O'zbekistonda Yer-Suv Islohoti",
+      "subtitle": "1925-1929 Yillar: Qishloqda Demokratik O'zgarishlar",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "O'zbekiston tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#33691E",
+          "#558B2F",
+          "#689F38"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Islohot zaruriyati va maqsadlari",
+        "Yer-suv islohoti bosqichlari",
+        "Yerlarning qayta taqsimlanishi",
+        "Suv resurslarini boshqarish",
+        "Islohot natijalari",
+        "Muammolar va cheklovlar"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Islohot Zaruriyati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Qishloqda feodal qoldiqlar mavjud edi",
+        "Yer va suv tengsiz taqsimlangan",
+        "Boy dehqonlar va beglar ko'p yerga ega",
+        "Kambag'al dehqonlar yersiz yoki kam yerli",
+        "Suv resurslariga kirish cheklangan",
+        "Ijtimoiy adolatsizlik",
+        "Dehqonlar turmush darajasi past"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "title": "Yer-Suv Islohoti Xronologiyasi",
+      "timeline_items": [
+        {
+          "year": "1925",
+          "event": "Islohot boshlandi"
+        },
+        {
+          "year": "1925-1926",
+          "event": "Birinchi bosqich - beglar yerlari"
+        },
+        {
+          "year": "1927",
+          "event": "Ikkinchi bosqich - vaqf yerlari"
+        },
+        {
+          "year": "1928-1929",
+          "event": "Uchinchi bosqich - kuloklar yerlari"
+        },
+        {
+          "year": "1929",
+          "event": "Islohot asosan yakunlandi"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Yer-Suv Islohoti Jarayoni",
+      "content_type": "PARAGRAPH",
+      "content": "1925-yilda O'zbekistonda yer-suv islohoti boshlandi. Maqsad - qishloqda demokratik o'zgarishlar o'tkazish va dehqonlarning turmush darajasini yaxshilash. Beglar, boy dehqonlar va diniy muassasalarning (vaqf) yerlari tortib olinib, yersiz va kam yerli dehqonlarga taqsimlandi. Suv resurslariga kirish demokratlashtirildi. Islohot bir necha bosqichda amalga oshirildi. Bu O'zbekiston qishloq xo'jaligida muhim o'zgarish edi.",
+      "keywords": [
+        "Yer-suv islohoti",
+        "1925",
+        "Demokratik",
+        "Dehqonlar"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Yer-suv islohoti",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Yer-suv%20islohoti&go=Go"
+        },
+        {
+          "keyword": "1925",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1925&go=Go"
+        },
+        {
+          "keyword": "Demokratik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Demokratik&go=Go"
+        },
+        {
+          "keyword": "Dehqonlar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Dehqonlar&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Yerlarning Qayta Taqsimlanishi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Beglar va boy dehqonlarning ortiqcha yerlari olinди",
+        "Vaqf (diniy) yerlar davlatga o'tkazildi",
+        "Yersiz va kam yerli dehqonlarga berildi",
+        "Har bir dehqon oilasiga ma'lum miqdor yer",
+        "Jami 400,000 gektardan ortiq yer taqsimlandi",
+        "200,000 dan ortiq dehqon oilasi yer oldi",
+        "Yer mulki huquqi berildi"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Suv Resurslarini Boshqarish",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Suv resurslariga kirish demokratlashtirildi",
+        "Sug'orish tizimi qayta tashkil etildi",
+        "Suv foydalanish tartibi o'rnatildi",
+        "Kichik dehqonlar ham suv olish huquqiga ega bo'ldi",
+        "Suv birlashmalar (assotsiatsiyalar) tuzildi",
+        "Yangi kanallar va inshootlar qurildi",
+        "Suv tanqisligi muammosi qisman hal qilindi"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "COMPARISON",
+      "title": "Islohot Oldin va Keyin",
+      "left_title": "Islohot oldin",
+      "left_points": [
+        "Yer tengsiz taqsimlangan",
+        "Ko'p dehqon yersiz",
+        "Beglar va boylar ustunligi",
+        "Suv resurslariga cheklangan kirish",
+        "Feodal munosabatlar"
+      ],
+      "right_title": "Islohot keyin",
+      "right_points": [
+        "Yer tengrok taqsimlandi",
+        "Ko'proq dehqon yerga ega",
+        "Dehqonlar huquqlari kengaydi",
+        "Suv resurslariga demokratik kirish",
+        "Yangi ijtimoiy munosabatlar"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Islohot Natijalari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Yersiz dehqonlar yerga ega bo'ldi",
+        "Qishloqda ijtimoiy adolat kuchaydi",
+        "Dehqonlarning turmush darajasi yaxshilandi",
+        "Qishloq xo'jaligi ishlab chiqarishi oshdi",
+        "Feodal qoldiqlar zaiflab qoldi",
+        "Dehqonlarning siyosiy faolligi oshdi",
+        "Sovet hokimiyati qishloqda mustahkamlandi"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Muammolar va Cheklovlar",
+      "content_type": "PARAGRAPH",
+      "content": "Yer-suv islohoti ijobiy natijalar berdi, ammo ba'zi muammolar ham mavjud edi. Islohot to'liq demokratik bo'lmadi - ba'zi hududlarda zo'ravonlik qo'llanildi. Beglar va boy dehqonlar qarshilik ko'rsatdi. Ba'zi dehqonlar olgan yerlari kichik va sifatsiz edi. Suv muammosi to'liq hal qilinmadi. Eng muhimi, islohot uzoq davom etmadi - 1929-yildan jamoatlashtirish boshlandi va dehqonlar yana yerlarini yo'qotdilar.",
+      "keywords": [
+        "Muammolar",
+        "Cheklovlar",
+        "Jamoatlashtirish"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Muammolar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Muammolar&go=Go"
+        },
+        {
+          "keyword": "Cheklovlar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Cheklovlar&go=Go"
+        },
+        {
+          "keyword": "Jamoatlashtirish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Jamoatlashtirish&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Beglar va Boy Dehqonlarning Qarshiligi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Beglar va boylar yerlarini yo'qotishni istamadilar",
+        "Ba'zilari ochiq qarshilik ko'rsatdi",
+        "Hukumatga shikoyat qildilar",
+        "Yerlarini yashirish urinishlari",
+        "Ammo qarshilik bostirildi",
+        "Ko'plari o'z ta'sirini yo'qotdi",
+        "Qishloqda yangi kuchlar paydo bo'ldi"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Islohot va Jamoatlashtirish",
+      "content_type": "PARAGRAPH",
+      "content": "Yer-suv islohoti dehqonlarga yer berdi, ammo bu uzoq davom etmadi. 1929-yildan jamoatlashtirish boshlandi. Dehqonlar yana yerlarini yo'qotib, kolxozlarga majburiy qo'shildilar. Shunday qilib, yer-suv islohoti natijasida olingan yutuqlar yo'qotildi. Ammo islohot tajribasi muhim edi - u qishloqda demokratik o'zgarishlar mumkinligini ko'rsatdi. Keyinchalik, mustaqillik yillarida, yana yer islohoti o'tkazildi.",
+      "keywords": [
+        "Jamoatlashtirish",
+        "Yutuqlar yo'qotildi",
+        "Tajriba"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Jamoatlashtirish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Jamoatlashtirish&go=Go"
+        },
+        {
+          "keyword": "Yutuqlar yo'qotildi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Yutuqlar%20yo%27qotildi&go=Go"
+        },
+        {
+          "keyword": "Tajriba",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Tajriba&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Islohot va Ayollar Huquqlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Ayollar ham yer olish huquqiga ega bo'ldi",
+        "Bu ayollar huquqlarini kengaytirdi",
+        "Ayollarning iqtisodiy mustaqilligi oshdi",
+        "Ammo an'anaviy qarashlar kuchli edi",
+        "Ko'p ayollar amalda yerga ega bo'lolmadi",
+        "Ayollar ozodligi harakati bilan bog'liq",
+        "Ijtimoiy o'zgarishlar boshlandi"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Islohot Haqida Baho",
+      "quote_text": "Yer-suv islohoti O'zbekiston qishloqida demokratik o'zgarishlar uchun muhim qadam edi, garchi uning natijalari uzoq saqlanmagan bo'lsa ham.",
+      "quote_author": "O'zbekiston tarixi",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "1925-1929 yillarda O'zbekistonda yer-suv islohoti o'tkazildi",
+        "Beglar va boylarning yerlari yersiz dehqonlarga taqsimlandi",
+        "200,000 dan ortiq dehqon oilasi yer oldi",
+        "Qishloqda ijtimoiy adolat va dehqonlar turmushi yaxshilandi",
+        "Ammo 1929-yildan jamoatlashtirish boshlandi va yutuqlar yo'qotildi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

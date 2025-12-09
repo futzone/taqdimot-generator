@@ -1,0 +1,330 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "O'zbekiston tarixi",
+    "topic": "Harbiy Kommunizm Siyosati va Uning Turkistonga Ta'siri",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Harbiy Kommunizm Siyosati",
+      "subtitle": "Turkistonda 1918-1921 Yillar: Og'ir Sinov Davri",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "O'zbekiston tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#2C3E50",
+          "#34495E",
+          "#5D6D7E"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Harbiy kommunizm siyosati: mohiyati va maqsadlari",
+        "Turkistonda harbiy kommunizm bosqichlari",
+        "Prodrazvyorstka - majburiy xlebozagotovka",
+        "Sanoatni milliylashtirish",
+        "Mehnat majburiyati va boshqalar",
+        "Xalq orasida norozilik va oqibatlar"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Harbiy Kommunizm Siyosati Nima?",
+      "content_type": "PARAGRAPH",
+      "content": "Harbiy kommunizm - 1918-1921 yillarda Sovet Rossiyasida qo'llanilgan iqtisodiy va ijtimoiy siyosat. Fuqarolar urushi sharoitida joriy etildi. Asosiy maqsad - qizil armiyani oziq-ovqat va resurslar bilan ta'minlash. Siyosat juda qattiq va markazlashgan edi. Barcha iqtisodiyot davlat nazoratiga o'tkazildi. Xususiy mulk va savdo deyarli butunlay bekor qilindi. Turkistonda ham bu siyosat qo'llanildi, ammo mahalliy sharoitlar hisobga olinmadi.",
+      "keywords": [
+        "Harbiy kommunizm",
+        "1918-1921",
+        "Iqtisodiy siyosat",
+        "Markazlashtirish"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Harbiy kommunizm",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Harbiy%20kommunizm&go=Go"
+        },
+        {
+          "keyword": "1918-1921",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1918-1921&go=Go"
+        },
+        {
+          "keyword": "Iqtisodiy siyosat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Iqtisodiy%20siyosat&go=Go"
+        },
+        {
+          "keyword": "Markazlashtirish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Markazlashtirish&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "title": "Turkistonda Harbiy Kommunizm",
+      "timeline_items": [
+        {
+          "year": "1918",
+          "event": "Siyosatning boshlanishi"
+        },
+        {
+          "year": "1919",
+          "event": "Prodrazvyorstka joriy etildi"
+        },
+        {
+          "year": "1920",
+          "event": "Sanoatni milliylashtirish"
+        },
+        {
+          "year": "1920-1921",
+          "event": "Eng og'ir davr - ochlik"
+        },
+        {
+          "year": "1921",
+          "event": "NEPga o'tish boshlandi"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Prodrazvyorstka - Majburiy Xlebozagotovka",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Dehqonlardan majburiy ravishda g'alla yig'ish",
+        "Faqat minimal miqdor dehqonga qoldirildi",
+        "Qolgan hamma narsa davlatga topshirildi",
+        "To'lov juda kam yoki yo'q",
+        "Maxsus otryadlar qishloqlarga yuborildi",
+        "Qarshilik ko'rsatganlar jazolandi",
+        "Dehqonlar ekin ekishni kamaytirdi"
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Sanoatni Milliylashtirish",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Barcha yirik va o'rta korxonalar davlat mulkiga aylandi",
+        "Xususiy savdo va ishlab chiqarish man etildi",
+        "Paxta tozalash zavodlari milliylashtrildi",
+        "Hunarmandchilik ham cheklandi",
+        "Ishlab chiqarish keskin kamaydi",
+        "Ishsizlik ko'paydi",
+        "Iqtisodiy inqiroz chuqurlashdi"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Mehnat Majburiyati",
+      "content_type": "PARAGRAPH",
+      "content": "Harbiy kommunizm davrida mehnat majburiyati joriy etildi. 'Ishlamaydigan - yemasin' shiori e'lon qilindi. Barcha sog'lom fuqarolar majburiy mehnatga jalb qilindi. Mehnat armiyalari tashkil etildi. Odamlar o'z xohishlariga qaramay turli ishlarga yuborildi. Bu ayniqsa qishloqlarda og'ir bo'ldi. Dehqonlar o'z yerlarida ishlashdan tashqari, davlat loyihalarida ham majburiy mehnat qilishga majbur edilar. Bu xalq noroziligini kuchaytirdi.",
+      "keywords": [
+        "Mehnat majburiyati",
+        "Mehnat armiyasi",
+        "Majburiy ish"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Mehnat majburiyati",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Mehnat%20majburiyati&go=Go"
+        },
+        {
+          "keyword": "Mehnat armiyasi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Mehnat%20armiyasi&go=Go"
+        },
+        {
+          "keyword": "Majburiy ish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Majburiy%20ish&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "COMPARISON",
+      "title": "Harbiy Kommunizm Ta'siri",
+      "left_title": "Davlat maqsadlari",
+      "left_points": [
+        "Qizil armiyani ta'minlash",
+        "Kommunizm qurilishi",
+        "Markazlashgan nazorat",
+        "Tez sur'atda o'zgarishlar"
+      ],
+      "right_title": "Xalq uchun oqibatlar",
+      "right_points": [
+        "Ochlik va qashshoqlik",
+        "Erkinliklarning yo'qolishi",
+        "Iqtisodiy inqiroz",
+        "Norozilik va qo'zg'olonlar"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Turkistonda Ochlik (1920-1921)",
+      "content_type": "PARAGRAPH",
+      "content": "1920-1921 yillarda Turkistonda dahshatli ochlik boshlandi. Buning sabablari: prodrazvyorstka tufayli dehqonlardan ortiqcha g'alla olinishi, qurg'oqchilik, transport tizimining buzilishi, fuqarolar urushi. Minglab odam ochlikdan halok bo'ldi. Kasalliklar tarqaldi. Odamlar qishloqlardan shaharlarga oqib keldi. Hukumat yordam berish uchun yetarli resursga ega emas edi. Bu fojia harbiy kommunizm siyosatining muvaffaqiyatsizligini ko'rsatdi.",
+      "keywords": [
+        "Ochlik",
+        "1920-1921",
+        "Fojia",
+        "Halokat"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Ochlik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Ochlik&go=Go"
+        },
+        {
+          "keyword": "1920-1921",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1920-1921&go=Go"
+        },
+        {
+          "keyword": "Fojia",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Fojia&go=Go"
+        },
+        {
+          "keyword": "Halokat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Halokat&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Xalq Noroziligi va Qo'zg'olonlar",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Dehqonlar prodrazvyorstka ga qarshi chiqdi",
+        "Basmachi harakati kuchaydi",
+        "Qishloqlarda ko'plab qo'zg'olonlar",
+        "Ishchilar noroziligi",
+        "Hatto ba'zi kommunistlar tanqid qildi",
+        "Qatag'onlar kuchaydi",
+        "Vaziyat tobora yomonlashdi"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Paxta Monopoliyasi",
+      "content_type": "PARAGRAPH",
+      "content": "Turkistonda harbiy kommunizm davrida paxta ishlab chiqarish davlat monopoliyasiga aylandi. Dehqonlar majburiy ravishda paxta ekishga majbur edildi. Paxta narxi juda past belgilandi. Dehqonlar o'zlari uchun oziq-ovqat ekin ekish imkoniyatini yo'qotdilar. Bu oziq-ovqat tanqisligini kuchaytirdi. Paxta ishlab chiqarish ham kamaydi, chunki dehqonlar motivatsiyasiz edi. Bu siyosat keyinchalik ham davom etdi va Turkiston iqtisodiyotiga uzoq muddatli salbiy ta'sir ko'rsatdi.",
+      "keywords": [
+        "Paxta",
+        "Monopoliya",
+        "Majburiy ekin",
+        "Dehqonlar"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Paxta",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Paxta&go=Go"
+        },
+        {
+          "keyword": "Monopoliya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Monopoliya&go=Go"
+        },
+        {
+          "keyword": "Majburiy ekin",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Majburiy%20ekin&go=Go"
+        },
+        {
+          "keyword": "Dehqonlar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Dehqonlar&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Iqtisodiy Inqiroz",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Sanoat ishlab chiqarishi 70-80% kamaydi",
+        "Qishloq xo'jaligi mahsuloti keskin tushdi",
+        "Savdo deyarli to'xtadi",
+        "Pul tizimi buzildi - barter savdo",
+        "Ishsizlik yuqori darajada",
+        "Aholi turmush darajasi pasaydi",
+        "Iqtisodiyot qulash arafasida"
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "1921-Yil: NEPga O'tish",
+      "content_type": "PARAGRAPH",
+      "content": "1921-yil martda Rossiyada X partiya s'ezdi bo'lib o'tdi. Lenin harbiy kommunizm siyosatining muvaffaqiyatsizligini tan oldi. Yangi iqtisodiy siyosat (NEP) e'lon qilindi. Prodrazvyorstka bekor qilindi va prodnalog (soliq) bilan almashtirildi. Xususiy savdo va kichik ishlab chiqarish ruxsat etildi. Turkistonda ham NEP joriy etila boshlandi. Bu xalqqa yengillik keltirdi va iqtisodiyotni tiklanishga yordam berdi.",
+      "keywords": [
+        "1921",
+        "NEP",
+        "O'zgarish",
+        "Yengillik"
+      ],
+      "image_urls": [
+        {
+          "keyword": "1921",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1921&go=Go"
+        },
+        {
+          "keyword": "NEP",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=NEP&go=Go"
+        },
+        {
+          "keyword": "O'zgarish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=O%27zgarish&go=Go"
+        },
+        {
+          "keyword": "Yengillik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Yengillik&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Lenin Harbiy Kommunizm Haqida",
+      "quote_text": "Biz harbiy kommunizm bilan haddan oshib ketdik. Bu xato edi.",
+      "quote_author": "V.I.Lenin, 1921",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "Harbiy kommunizm (1918-1921) Turkistonda juda og'ir siyosat edi",
+        "Prodrazvyorstka, milliylashtirish va mehnat majburiyati joriy etildi",
+        "1920-1921 yillarda dahshatli ochlik bo'ldi, minglab odam halok bo'ldi",
+        "Iqtisodiy inqiroz va xalq noroziligi kuchaydi",
+        "1921-yilda NEPga o'tish harbiy kommunizm siyosatining tugashini anglatdi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

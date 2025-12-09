@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "O'zbekiston tarixi",
+    "topic": "1917-24 Yillarda Qoraqalpog'iston",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "1917-24 Yillarda Qoraqalpog'iston",
+      "subtitle": "Inqilob va O'zgarishlar Davri",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "O'zbekiston tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#004D40",
+          "#00695C",
+          "#00897B"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "1917-yilgacha Qoraqalpog'istonning ahvoli",
+        "Fevral va Oktyabr inqiloblari ta'siri",
+        "Xorazm Xalq Sovet Respublikasi tarkibida",
+        "Qoraqalpog'istonda ijtimoiy-siyosiy jarayonlar",
+        "Iqtisodiy ahvol va muammolar",
+        "1924-yil milliy-hududiy chegaralash"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "1917-Yilgacha Qoraqalpog'iston",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Qoraqalpog'iston Xiva xonligi tarkibida",
+        "Amudaryo deltasi hududida joylashgan",
+        "Asosan qishloq xo'jaligi - dehqonchilik va chorvadorlik",
+        "Qoraqalpoqlar - alohida xalq, o'z tili va madaniyati",
+        "Iqtisodiy jihatdan orqada qolgan hudud",
+        "Savodsizlik yuqori darajada",
+        "Xiva xoniga soliq to'lagan"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "timeline_items": [
+        {
+          "year": "1917",
+          "event": "Fevral va Oktyabr inqiloblari"
+        },
+        {
+          "year": "1920-02",
+          "event": "Xiva xonligi ag'darildi"
+        },
+        {
+          "year": "1920-04",
+          "event": "Xorazm XSR tashkil topdi"
+        },
+        {
+          "year": "1920-1924",
+          "event": "Qoraqalpog'iston Xorazm XSR tarkibida"
+        },
+        {
+          "year": "1924",
+          "event": "Milliy-hududiy chegaralash"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "1917-Yil Inqiloblari va Qoraqalpog'iston",
+      "content_type": "PARAGRAPH",
+      "content": "1917-yilda Rossiyada sodir bo'lgan fevral va oktyabr inqiloblari Qoraqalpog'istonga ham ta'sir ko'rsatdi. Ammo bu ta'sir sekin va cheklangan edi. Qoraqalpog'iston Xiva xonligi tarkibida bo'lgani uchun, o'zgarishlar avval Xivada, keyin Qoraqalpog'istonda bo'ldi. Mahalliy aholi inqilob voqealaridan kam xabardor edi. Qoraqalpoq ziyolilari va yoshlari yangi g'oyalarni qabul qilishdi, ammo ularning soni kam edi.",
+      "keywords": [
+        "1917",
+        "Inqilob",
+        "Xiva",
+        "O'zgarishlar"
+      ],
+      "image_urls": [
+        {
+          "keyword": "1917",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1917&go=Go"
+        },
+        {
+          "keyword": "Inqilob",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Inqilob&go=Go"
+        },
+        {
+          "keyword": "Xiva",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Xiva&go=Go"
+        },
+        {
+          "keyword": "O'zgarishlar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=O%27zgarishlar&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Xorazm XSR Tarkibida (1920-1924)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1920-yilda Xiva xonligi ag'darildi",
+        "Xorazm Xalq Sovet Respublikasi yaratildi",
+        "Qoraqalpog'iston Xorazm XSR tarkibiga kirdi",
+        "Qoraqalpoq ziyolilari hukumatda ishtirok etdi",
+        "Qoraqalpoq tili va madaniyatiga e'tibor berildi",
+        "Maktablar va madaniy muassasalar ochildi",
+        "Ammo iqtisodiy muammolar davom etdi"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Ijtimoiy-Siyosiy Jarayonlar",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Sovet hokimiyati o'rnatildi",
+        "Qoraqalpoq milliy kadrlar tayyorlandi",
+        "Ayollar huquqlari kengaytirildi",
+        "Diniy muassasalar cheklandi",
+        "Savodxonlik kampaniyasi boshlandi",
+        "Ammo xalq orasida qarshilik ham mavjud edi",
+        "Basmachi harakati ba'zi hududlarda faol"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Iqtisodiy Ahvol",
+      "content_type": "PARAGRAPH",
+      "content": "1917-1924 yillarda Qoraqalpog'istonning iqtisodiy ahvoli og'ir edi. Harbiy kommunizm siyosati dehqonlarga og'ir yuk bo'ldi. Prodrazvyorstka qo'llanildi. 1920-1921 yillarda ochlik bo'ldi. NEP davrida vaziyat biroz yaxshilandi. Qishloq xo'jaligi tiklanishga tushdi. Ammo sanoat deyarli yo'q edi. Transport va aloqa zaif edi. Xalq turmush darajasi past edi. Iqtisodiy rivojlanish uchun katta investitsiyalar kerak edi.",
+      "keywords": [
+        "Iqtisodiyot",
+        "Qishloq xo'jaligi",
+        "Qashshoqlik"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Iqtisodiyot",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Iqtisodiyot&go=Go"
+        },
+        {
+          "keyword": "Qishloq xo'jaligi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qishloq%20xo%27jaligi&go=Go"
+        },
+        {
+          "keyword": "Qashshoqlik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qashshoqlik&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Madaniy Rivojlanish",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Qoraqalpoq tilida maktablar ochildi",
+        "Qoraqalpoq yozuvi isloh qilindi",
+        "Milliy adabiyot rivojlanishga tushdi",
+        "Teatr va boshqa madaniy muassasalar yaratildi",
+        "Savodxonlik darajasi oshdi",
+        "Ammo an'anaviy madaniyat bosim ostida",
+        "Diniy ta'lim cheklandi"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "1924-Yil: Milliy-Hududiy Chegaralash",
+      "content_type": "PARAGRAPH",
+      "content": "1924-yilda O'rta Osiyoda milliy-hududiy chegaralash o'tkazildi. Qoraqalpog'iston uchun bu muhim voqea edi. Qoraqalpoq Avtonom Viloyati yaratildi. Dastlab u Qozoq ASSR tarkibiga kiritildi. Bu qoraqalpoq xalqining milliy-hududiy birligini ta'minladi. Ammo iqtisodiy va madaniy rivojlanish uchun hali ko'p ish qilish kerak edi. 1925-yilda Qoraqalpoq AV RSFSR tarkibiga o'tkazildi, 1930-yilda esa O'zSSR tarkibiga kirdi.",
+      "keywords": [
+        "1924",
+        "Chegaralash",
+        "Avtonom viloyat",
+        "Milliy birlik"
+      ],
+      "image_urls": [
+        {
+          "keyword": "1924",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1924&go=Go"
+        },
+        {
+          "keyword": "Chegaralash",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Chegaralash&go=Go"
+        },
+        {
+          "keyword": "Avtonom viloyat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Avtonom%20viloyat&go=Go"
+        },
+        {
+          "keyword": "Milliy birlik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Milliy%20birlik&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "COMPARISON",
+      "title": "Qoraqalpog'iston: Oldin va Keyin",
+      "left_title": "1917-yilgacha",
+      "left_points": [
+        "Xiva xonligi tarkibida",
+        "Milliy huquqlar yo'q",
+        "Yuqori savodsizlik",
+        "Iqtisodiy orqada qolganlik",
+        "Madaniy rivojlanish cheklangan"
+      ],
+      "right_title": "1924-yildan keyin",
+      "right_points": [
+        "Avtonom viloyat",
+        "Milliy-hududiy birlik",
+        "Ta'lim rivojlanmoqda",
+        "Iqtisodiy tiklanish boshlandi",
+        "Milliy madaniyat qo'llab-quvvatlanadi"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Qoraqalpoq Ziyolilari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Qoraqalpoq milliy harakatining yetakchilari",
+        "Milliy til va madaniyatni himoya qildilar",
+        "Ta'lim va ma'rifat ishlarida faol",
+        "Hukumat va partiya organlarida ishlashdi",
+        "Ammo keyinchalik ko'plari qatag'onga uchradi",
+        "Ularning xizmatlari bugungi kunda qadrlanadi"
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Muammolar va Qiyinchiliklar",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Iqtisodiy orqada qolganlik davom etdi",
+        "Sanoat deyarli yo'q edi",
+        "Transport va aloqa zaif",
+        "Savodxonlik past darajada",
+        "Sog'liqni saqlash tizimi rivojlanmagan",
+        "Tabiiy ofatlar - qurg'oqchilik, toshqinlar",
+        "Ijtimoiy va madaniy muammolar"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Qoraqalpoq Xalqi Haqida",
+      "quote_text": "Qoraqalpoq xalqi o'z milliy davlatchiligini yaratish yo'lida muhim qadamlar qo'ydi.",
+      "quote_author": "Qoraqalpog'iston tarixi",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "1917-1924 yillarda Qoraqalpog'iston katta o'zgarishlarni boshdan kechirdi",
+        "Xiva xonligi ag'darildi va Xorazm XSR tarkibiga kirdi",
+        "Ijtimoiy, siyosiy va madaniy o'zgarishlar boshlandi",
+        "1924-yilda milliy-hududiy chegaralashda Qoraqalpoq AV yaratildi",
+        "Bu qoraqalpoq xalqining milliy rivojlanishi uchun asos bo'ldi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

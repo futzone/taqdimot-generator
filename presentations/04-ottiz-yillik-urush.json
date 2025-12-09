@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "Jahon tarixi",
+    "topic": "Yevropada O'ttiz Yillik Urush (1618-1648)",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "O'ttiz Yillik Urush",
+      "subtitle": "Yevropaning Eng Qonli Diniy Mojarosi (1618-1648)",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "Jahon tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#3E2723",
+          "#5D4037",
+          "#795548"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Urushning sabablari va boshlanishi",
+        "Urushning asosiy bosqichlari",
+        "Ishtirokchi davlatlar va ittifoqlar",
+        "Asosiy janglar va voqealar",
+        "Vestfaliya sulhi (1648)",
+        "Urushning oqibatlari va ta'siri"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Urushning Sabablari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Diniy qarama-qarshilik: katoliklar va protestantlar",
+        "Avstriya Gabsburglarining hegemoniyasiga qarshilik",
+        "Germaniya knyazliklarining mustaqillik intilishi",
+        "Fransiya va Shvetsiyaning kuchayish istagі",
+        "Augsburg sulhi (1555) shartlarining buzilishi",
+        "Siyosiy va iqtisodiy manfaatlar to'qnashuvi"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Urushning Boshlanishi: Praga Defenestratsiyasi",
+      "content_type": "PARAGRAPH",
+      "content": "1618-yil 23-mayda Pragada protestant zodagonlar imperator vakillari Yaroslav Martinits va Vilgelm Slavatani, shuningdek, kotib Fabriciusni Praga qal'asining derazasidan tashlashdi. Bu voqea 'Praga defenestratsiyasi' deb ataladi va O'ttiz yillik urushning boshlanishi hisoblanadi. Chexiya protestantlari Avstriya imperatorining diniy siyosatiga norozilik bildirishdi.",
+      "keywords": [
+        "Praga",
+        "1618",
+        "Defenestratsiya",
+        "Chexiya"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Praga",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Praga&go=Go"
+        },
+        {
+          "keyword": "1618",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1618&go=Go"
+        },
+        {
+          "keyword": "Defenestratsiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Defenestratsiya&go=Go"
+        },
+        {
+          "keyword": "Chexiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Chexiya&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TIMELINE",
+      "title": "O'ttiz Yillik Urushning Bosqichlari",
+      "timeline_items": [
+        {
+          "year": "1618-1625",
+          "event": "Chex-Palatin bosqichi"
+        },
+        {
+          "year": "1625-1629",
+          "event": "Daniya bosqichi"
+        },
+        {
+          "year": "1630-1635",
+          "event": "Shvetsiya bosqichi"
+        },
+        {
+          "year": "1635-1648",
+          "event": "Fransiya-Shvetsiya bosqichi"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "COMPARISON",
+      "title": "Urushda Qarama-Qarshi Tomonlar",
+      "left_title": "Katolik Ittifoqi",
+      "left_points": [
+        "Muqaddas Rim imperiyasi (Avstriya)",
+        "Ispaniya",
+        "Bavariya",
+        "Katolik Germaniya knyazliklari",
+        "Papa Rim qo'llab-quvvatlashi"
+      ],
+      "right_title": "Protestant Ittifoqi",
+      "right_points": [
+        "Shvetsiya",
+        "Fransiya (katolik, ammo siyosiy sabablarga ko'ra)",
+        "Daniya",
+        "Gollandiya",
+        "Protestant Germaniya knyazliklari"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Chex-Palatin Bosqichi (1618-1625)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Chexiya protestantlari qo'zg'oloni",
+        "Oq tog' jangi (1620) - protestantlar mag'lubiyati",
+        "Chexiya mustaqilligini yo'qotdi",
+        "Palatin kurfiursti Fridrix V mag'lub bo'ldi",
+        "Katoliklar dastlabki g'alabalarga erishdi",
+        "Chexiyada qayta katoliklashtirish boshlandi"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Shvetsiya Qiroli Gustav II Adolf",
+      "content_type": "PARAGRAPH",
+      "content": "Gustav II Adolf (1594-1632) - 'Shimolning sheri' laqabli Shvetsiya qiroli. 1630-yilda urushga kirib, protestantlarni qo'llab-quvvatladi. U zamonaviy harbiy taktika va strategiyani joriy etdi, yengil artilleriya va mobil qo'shinlardan foydalandi. Lyutsen jangida (1632) g'alaba qozondi, ammo o'sha jangda halok bo'ldi. Uning qatnashuvi urush kechishini o'zgartirdi.",
+      "keywords": [
+        "Gustav Adolf",
+        "Shvetsiya",
+        "1630",
+        "Lyutsen"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Gustav Adolf",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Gustav%20Adolf&go=Go"
+        },
+        {
+          "keyword": "Shvetsiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Shvetsiya&go=Go"
+        },
+        {
+          "keyword": "1630",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1630&go=Go"
+        },
+        {
+          "keyword": "Lyutsen",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Lyutsen&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Asosiy Janglar",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Oq tog' jangi (1620) - katoliklar g'alabasi",
+        "Breytenfeld jangi (1631) - shvedlar g'alabasi",
+        "Lyutsen jangi (1632) - shvedlar g'alabasi, Gustav Adolf halok",
+        "Nordlingen jangi (1634) - katoliklar g'alabasi",
+        "Rocroi jangi (1643) - fransuzlar g'alabasi",
+        "Janglar Germaniya hududida bo'lib o'tdi"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Fransiyaning Urushga Kirishi",
+      "content_type": "PARAGRAPH",
+      "content": "Kardinal Rishelyening boshchiligidagi katolik Fransiya 1635-yilda protestantlar tomonida urushga kirdi. Bu qarama-qarshi ko'rinsa-da, Fransiyaning maqsadi diniy emas, balki siyosiy edi - Gabsburglarning kuchini zaiflashtirish. Fransiya Ispaniya va Avstriya Gabsburglariga qarshi kurashdi. Bu qaror urushning xarakterini to'liq siyosiy mojaroga aylantirdi.",
+      "keywords": [
+        "Fransiya",
+        "Rishelye",
+        "1635",
+        "Siyosat"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Fransiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Fransiya&go=Go"
+        },
+        {
+          "keyword": "Rishelye",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Rishelye&go=Go"
+        },
+        {
+          "keyword": "1635",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1635&go=Go"
+        },
+        {
+          "keyword": "Siyosat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Siyosat&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Vestfaliya Sulhi (1648)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1648-yil oktyabrda Myunster va Osnabrükda imzolandi",
+        "Germaniyada diniy erkinlik tan olindi",
+        "Shveytsariya va Gollandiya mustaqilligi e'tirof etildi",
+        "Fransiya va Shvetsiya hududiy yutuqlarga erishdi",
+        "Germaniya 300 dan ortiq mustaqil davlatchaga bo'lindi",
+        "Muqaddas Rim imperiyasi zaiflab qoldi",
+        "Zamonaviy xalqaro huquqning asosi qo'yildi"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Urushning Inson Talofati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Germaniya aholisining 30-40% halok bo'ldi",
+        "Jami 8 million odam vafot etdi",
+        "Ochlik va kasalliklar keng tarqaldi",
+        "Ko'plab shaharlar vayron bo'ldi",
+        "Iqtisodiyot butunlay buzildi",
+        "Germaniyaning tiklanishi 100 yil davom etdi"
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "COMPARISON",
+      "title": "Urushdan Oldin va Keyin Germaniya",
+      "left_title": "1618-yilgacha",
+      "left_points": [
+        "Nisbatan boy va rivojlangan",
+        "Aholi 20-21 million",
+        "Yirik savdo markazlari",
+        "Muqaddas Rim imperiyasi kuchli"
+      ],
+      "right_title": "1648-yildan keyin",
+      "right_points": [
+        "Vayron va qashshoq",
+        "Aholi 12-13 million",
+        "Iqtisodiy inqiroz",
+        "Imperiya nominal ravishda mavjud"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Urushning Tarixiy Ahamiyati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Diniy urushlar davrining tugashi",
+        "Davlatlarning suverenlik tamoyili e'tirof etildi",
+        "Xalqaro munosabatlar tizimining shakllanishi",
+        "Milliy davlatlarning kuchayishi",
+        "Cherkovning siyosiy ta'sirining susayishi",
+        "Zamonaviy Yevropaning siyosiy xaritasi shakllandi"
+      ]
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "O'ttiz yillik urush (1618-1648) Yevropaning eng qonli diniy-siyosiy mojarosi bo'ldi",
+        "Urush diniy qarama-qarshilik sifatida boshlandi, siyosiy mojaro sifatida tugadi",
+        "Vestfaliya sulhi zamonaviy xalqaro tizimning asosini qo'ydi",
+        "Germaniya eng ko'p zarar ko'rdi va asrlar davomida bo'lingan holda qoldi",
+        "Bu urush Yevropada diniy urushlar davrini yakunladi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "O'zbekiston tarixshunosligi",
+    "topic": "XVI-XIX Asr Buxoro Xonligi Diplomatik Aloqalarining Tarixshunosligi",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Buxoro Xonligi Diplomatik Aloqalari",
+      "subtitle": "XVI-XIX Asrlarda Tarixshunoslik Tadqiqotlari",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "O'zbekiston tarixshunosligi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Buxoro xonligi: umumiy ma'lumot",
+        "Tarixshunoslik manbalar va tadqiqotlar",
+        "Diplomatik Aloqalari asosiy yo'nalishlari",
+        "Mahalliy va xorijiy tadqiqotchilar",
+        "Zamonaviy tarixshunoslik yondashuvi",
+        "Xulosa va ahamiyat"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Buxoro Xonligi: Umumiy Ma'lumot",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Davr: 1500-1920",
+        "Poytaxt: Buxoro",
+        "Hukmron sulolalar: Shaybaniylar, Ashtarxoniylar, Mangitlar",
+        "Markaziy Osiyoning muhim davlatlaridan biri",
+        "Boy tarixiy meros va madaniyat",
+        "Tadqiqot yo'nalishi: xalqaro munosabatlar, shartnomalar, elchiliklar"
+      ],
+      "keywords": [
+        "Buxoro",
+        "Xonlik",
+        "Tarix"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Tarixshunoslik Manbalar",
+      "content_type": "PARAGRAPH",
+      "content": "Buxoro xonligi diplomatik tarixini o'rganishda turli manbalardan foydalaniladi. Asosiy manbalar: vaqa'nomalar (tarixiy yozuvlar), davlat hujjatlari, farmонlar, bitiklar, sayohatnomalar, arxiv materiallari. Mahalliy manbalar: o'zbek, fors va arab tillaridagi asarlar. Xorijiy manbalar: rus, yevropa tadqiqotchilari yozuvlari. Zamonaviy davr: arxeologik qazilmalar, numizmatik tadqiqotlar, etnografik ma'lumotlar.",
+      "keywords": [
+        "Manbalar",
+        "Vaqa'noma",
+        "Arxiv"
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TIMELINE",
+      "title": "Tarixshunoslik Rivojlanish Bosqichlari",
+      "timeline_items": [
+        {
+          "year": "XVI-XIX asr",
+          "event": "Mahalliy vaqa'navislar asarlari"
+        },
+        {
+          "year": "XIX asr oxiri",
+          "event": "Rus tadqiqotchilari ishlari"
+        },
+        {
+          "year": "XX asr boshi",
+          "event": "Ilmiy tarixshunoslik shakllanishi"
+        },
+        {
+          "year": "Sovet davri",
+          "event": "Keng qamrovli tadqiqotlar"
+        },
+        {
+          "year": "Mustaqillik",
+          "event": "Yangi yondashuv va qayta baholash"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Mahalliy Tadqiqotchilar",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Vaqa'navislar - tarixiy voqealarni yozib qoldirganlar",
+        "Sovet davri olimlari: V.V.Bartold, A.A.Semyonov",
+        "O'zbek tarixchilari: B.Ahmedov, O.Burieva, R.Nabiyev",
+        "Zamonaviy tadqiqotchilar: yangi yondashuvlar",
+        "Xalqaro hamkorlik va qiyosiy tadqiqotlar",
+        "Arxiv hujjatlarini o'rganish va nashr etish"
+      ],
+      "keywords": [
+        "Tadqiqotchilar",
+        "Olimlar",
+        "Tarixchilar"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "COMPARISON",
+      "title": "Tarixshunoslik Yondashuvlar",
+      "left_title": "An'anaviy yondashuv",
+      "left_points": [
+        "Vaqa'nomalar asosida",
+        "Hukmdorlar tarixi",
+        "Siyosiy voqealar",
+        "Xronologik bayon"
+      ],
+      "right_title": "Zamonaviy yondashuv",
+      "right_points": [
+        "Turli manbalarni taqqoslash",
+        "Ijtimoiy-iqtisodiy tahlil",
+        "Madaniyat va xalq hayoti",
+        "Tanqidiy baholash"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Diplomatik Aloqalari Tadqiqotlari",
+      "content_type": "PARAGRAPH",
+      "content": "Buxoro xonligi diplomatik tarixini o'rganish muhim yo'nalishdir. Tadqiqotchilar xalqaro munosabatlar, shartnomalar, elchiliklar kabi masalalarni chuqur tahlil qilganlar. Arxiv hujjatlari, vaqa'nomalar va boshqa manbalar asosida keng qamrovli tadqiqotlar olib borilgan. Zamonaviy tarixshunoslik yangi faktlar va yangi yondashuvlarni taqdim etmoqda. Bu sohada hali ham ko'plab ochilmagan sahifalar mavjud.",
+      "keywords": [
+        "Diplomatik Aloqalari",
+        "Tadqiqot",
+        "Buxoro"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Zamonaviy Tarixshunoslik",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Mustaqillikdan keyin yangi bosqich",
+        "Obyektiv va tanqidiy yondashuv",
+        "Yangi arxiv hujjatlarining ochilishi",
+        "Xalqaro hamkorlik va konferensiyalar",
+        "Zamonaviy metodologiya qo'llanilishi",
+        "Elektron resurslar va raqamlashtirish",
+        "Yoshlar tarixshunoslarga e'tibor"
+      ],
+      "keywords": [
+        "Zamonaviy",
+        "Tadqiqot",
+        "Mustaqillik"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "QUOTE",
+      "title": "Tarixshunoslik Ahamiyati",
+      "quote_text": "Buxoro xonligi tarixi - bu bizning milliy xotiramiz va madaniy merosimiz. Uni o'rganish kelajakni qurishda muhim asos.",
+      "quote_author": "O'zbek tarixchilari"
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "Buxoro xonligi XVI-XIX asrlarda Markaziy Osiyoning muhim davlatlaridan biri edi",
+        "Diplomatik Aloqalari tarixshunosligi boy manbalar va tadqiqotlarga ega",
+        "Mahalliy va xorijiy tadqiqotchilar katta hissa qo'shganlar",
+        "Zamonaviy tarixshunoslik yangi yondashuvlar va obyektiv baholashlarni taqdim etadi",
+        "Buxoro xonligi tarixi O'zbekiston milliy tarixining ajralmas qismi"
+      ]
+    }
+  ]
+}

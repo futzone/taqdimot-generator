@@ -1,0 +1,325 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "O'zbekiston tarixi",
+    "topic": "Xiva Xonligi va Buxoro Amirligining Tugatilishi",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Xiva va Buxoro: Oxirgi Kunlar",
+      "subtitle": "Milliy Davlatlarning Qulashi va Yangi Davr (1920)",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "O'zbekiston tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#311B92",
+          "#4527A0",
+          "#512DA8"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Xiva va Buxoro 1920-yil boshida",
+        "Qizil armiya hujumlari",
+        "Hukmdorlarning taqdiri",
+        "Xalq Sovet Respublikalari yaratilishi",
+        "Yangi hukumatlar va islohotlar",
+        "Tarixiy ahamiyat va natijalar"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "1920-Yil Boshida Vaziyat",
+      "content_type": "PARAGRAPH",
+      "content": "1920-yil boshida Xiva xonligi va Buxoro amirligi og'ir vaziyatda edi. Ichki ziddiyatlar kuchaygan, iqtisodiyot zaif, xalq orasida norozilik oshgan edi. Rossiyada bolsheviklar hokimiyatni qo'lga kiritgan va O'rta Osiyoga ta'sirini kuchaytirayotgan edi. Xiva va Buxoro hukmdorlari o'z hokimiyatlarini saqlab qolish uchun kurashdilar, ammo tarixiy jarayon ularning taqdirini belgilab qo'ygan edi. Yangi davr boshlanayotgan edi.",
+      "keywords": [
+        "1920",
+        "Xiva",
+        "Buxoro",
+        "Inqiroz"
+      ],
+      "image_urls": [
+        {
+          "keyword": "1920",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1920&go=Go"
+        },
+        {
+          "keyword": "Xiva",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Xiva&go=Go"
+        },
+        {
+          "keyword": "Buxoro",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Buxoro&go=Go"
+        },
+        {
+          "keyword": "Inqiroz",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Inqiroz&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "title": "Xiva va Buxoroning Oxirgi Kunlari",
+      "timeline_items": [
+        {
+          "year": "1920-01",
+          "event": "Ichki ziddiyatlar kuchaydi"
+        },
+        {
+          "year": "1920-02-01",
+          "event": "Xivaga qizil armiya hujumi"
+        },
+        {
+          "year": "1920-02-02",
+          "event": "Isfandiyorxon taxtdan ag'darildi"
+        },
+        {
+          "year": "1920-08-29",
+          "event": "Buxoroga qizil armiya hujumi"
+        },
+        {
+          "year": "1920-09-02",
+          "event": "Buxoro egallandi"
+        },
+        {
+          "year": "1920-10",
+          "event": "Xalq Sovet Respublikalari e'lon qilindi"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Xiva: Isfandiyorxonning Oxiri",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Isfandiyorxon (1918-1920) - oxirgi xon",
+        "Ichki qarshilik - Junaid xon va boshqalar",
+        "Jadidlar va yoshlar islohotlarni talab qildi",
+        "1920-yil fevralda qizil armiya hujumi",
+        "Xon qo'shinlari qarshilik ko'rsatdi",
+        "2-fevralda Isfandiyorxon taxtdan ag'darildi",
+        "Xiva xonligi tarixi yakuniga yetdi"
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Buxoro: Said Olimxonning Qochishi",
+      "content_type": "PARAGRAPH",
+      "content": "Buxoro amiri Said Olimxon (1910-1920) konservativ hukmdor edi. U islohotlarga qarshi chiqdi va an'anaviy tuzumni saqlab qolmoqchi bo'ldi. 1920-yil avgustda qizil armiya Buxoroga hujum qildi. Amir o'z qo'shinlari bilan qarshilik ko'rsatdi. Buxoro qal'asi (Ark) mudofaa qilindi. Ammo kuchlar teng emas edi. 2-sentyabrda Buxoro egallandi. Said Olimxon Afg'onistonga qochib ketdi va u yerda 1944-yilgacha yashadi.",
+      "keywords": [
+        "Said Olimxon",
+        "Buxoro",
+        "Qochish",
+        "Afg'oniston"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Said Olimxon",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Said%20Olimxon&go=Go"
+        },
+        {
+          "keyword": "Buxoro",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Buxoro&go=Go"
+        },
+        {
+          "keyword": "Qochish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qochish&go=Go"
+        },
+        {
+          "keyword": "Afg'oniston",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Afg%27oniston&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Qizil Armiya Hujumlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Frunze qo'mondonligidagi qizil armiya",
+        "Zamonaviy qurol va taktika",
+        "Mahalliy 'yosh' harakatlarni qo'llab-quvvatlash",
+        "Xiva: nisbatan tez quladi (fevral)",
+        "Buxoro: qattiq qarshilik (avgust-sentyabr)",
+        "Shaharlar bombardimon qilindi",
+        "Minglab odam halok bo'ldi"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "COMPARISON",
+      "title": "Xiva va Buxoroning Qulashi",
+      "left_title": "Xiva xonligi",
+      "left_points": [
+        "Fevral 1920",
+        "Ichki bo'linish kuchli",
+        "Nisbatan kam qarshilik",
+        "Xon taxtdan ag'darildi",
+        "Tezroq quladi"
+      ],
+      "right_title": "Buxoro amirligi",
+      "right_points": [
+        "Avgust-sentyabr 1920",
+        "Amir kuchli mudofaa",
+        "Qattiq qarshilik",
+        "Amir qochib ketdi",
+        "Ko'proq qon to'kildi"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Arkning Vayron Qilinishi",
+      "content_type": "PARAGRAPH",
+      "content": "Buxoro Arki - amirlarning qadimiy qal'asi, Buxoro ramzi. 1920-yil sentyabrda qizil armiya Arkni bombardimon qildi. Qal'a mudofaachilari jasorat bilan qarshilik ko'rsatdilar. Ammo zamonaviy artilleriya qarshisida ular kuchsiz edi. Ark vayron qilindi, ko'plab tarixiy binolar yo'q qilindi. Bu Buxoro tarixida qora kun edi. Ark qoldiqlari bugungi kunda tarixiy yodgorlik sifatida saqlanmoqda.",
+      "keywords": [
+        "Ark",
+        "Qal'a",
+        "Bombardimon",
+        "Vayronlik"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Ark",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Ark&go=Go"
+        },
+        {
+          "keyword": "Qal'a",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qal%27a&go=Go"
+        },
+        {
+          "keyword": "Bombardimon",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Bombardimon&go=Go"
+        },
+        {
+          "keyword": "Vayronlik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Vayronlik&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Xalq Sovet Respublikalari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Xorazm XSR (aprel 1920) - Xiva o'rnida",
+        "Buxoro XSR (oktyabr 1920) - Buxoro o'rnida",
+        "Rasmiy ravishda 'mustaqil' respublikalar",
+        "Amalda Sovet Rossiyasiga bog'liq",
+        "Jadidlar va yoshlar hukumatda",
+        "Islohotlar va modernizatsiya urinishlari",
+        "1924-yilda milliy chegaralashda tugatildi"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Yangi Hukumatlar Siyosati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Yer reformasi - dehqonlarga yer berish",
+        "Diniy muassasalarni cheklash",
+        "Ta'lim va madaniyatni rivojlantirish",
+        "Ayollar huquqlarini kengaytirish",
+        "Sanoat va savdoni tashkil etish",
+        "Ammo Moskva nazorati kuchli",
+        "Milliy islohotlar cheklangan"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Xalq Qarshiligi",
+      "content_type": "PARAGRAPH",
+      "content": "Ko'plab xalq yangi hokimiyatni qabul qilmadi. Basmachi harakati kuchaydi - milliy qarshilik harakati. Sharqiy Buxoroda (hozirgi Tojikiston) Enver posha boshchiligida kuchli qo'zg'olon bo'ldi. Xorazmda Junaid xon qarshilik ko'rsatdi. Diniy arboblar yangi tuzumga qarshi chiqdilar. Qatag'onlar va zo'ravonlik kuchaydi. Minglab odam halok bo'ldi yoki Afg'onistonga qochdi. Qarshilik 1920-yillar davomida davom etdi.",
+      "keywords": [
+        "Qarshilik",
+        "Basmachi",
+        "Qo'zg'olon",
+        "Qatag'on"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Qarshilik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qarshilik&go=Go"
+        },
+        {
+          "keyword": "Basmachi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Basmachi&go=Go"
+        },
+        {
+          "keyword": "Qo'zg'olon",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qo%27zg%27olon&go=Go"
+        },
+        {
+          "keyword": "Qatag'on",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qatag%27on&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Tarixiy Ahamiyat",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Asrlik milliy davlatlar tarixi tugadi",
+        "Xiva xonligi (1512-1920) - 408 yil",
+        "Buxoro amirligi (1753-1920) - 167 yil",
+        "Yangi sovet tuzumi o'rnatildi",
+        "Milliy madaniyat va an'analarga ta'sir",
+        "O'rta Osiyoda yangi davr boshlandi",
+        "Tarixiy xotira va darslar"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Tarixiy Mulohaza",
+      "quote_text": "Xiva va Buxoroning qulashi O'rta Osiyoda ming yillik davlatchilik an'anasining tugashi va yangi sovet davrining boshlanishi edi.",
+      "quote_author": "O'zbekiston tarixi",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "1920-yilda Xiva xonligi va Buxoro amirligi qizil armiya tomonidan ag'darildi",
+        "Isfandiyorxon va Said Olimxon hokimiyatdan ketdi",
+        "Xorazm va Buxoro Xalq Sovet Respublikalari yaratildi",
+        "Xalq orasida qarshilik va basmachi harakati kuchaydi",
+        "Asrlik milliy davlatlar tarixi yakuniga yetdi va yangi davr boshlandi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

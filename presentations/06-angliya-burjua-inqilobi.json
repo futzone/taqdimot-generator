@@ -1,0 +1,317 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "Jahon tarixi",
+    "topic": "XVII Asrda Angliya va Burjua Inqilobi",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Angliya Burjua Inqilobi",
+      "subtitle": "XVII Asr: Qirollik, Respublika va Restavratsiya (1640-1688)",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "Jahon tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#8E0E00",
+          "#1F1C18"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Inqilobning boshlanishi (1640-1642)",
+        "Fuqarolar urushi (1642-1649)",
+        "Oliver Kromvel va respublika davri",
+        "Restavratsiya davri (1660-1688)",
+        "Shonli inqilob (1688)",
+        "Inqilobning natijalari va ahamiyati"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TIMELINE",
+      "title": "Angliya Inqilobi Xronologiyasi",
+      "timeline_items": [
+        {
+          "year": "1640",
+          "event": "Uzoq parlament chaqirildi"
+        },
+        {
+          "year": "1642",
+          "event": "Fuqarolar urushi boshlandi"
+        },
+        {
+          "year": "1649",
+          "event": "Karl I qatl qilindi, respublika e'lon qilindi"
+        },
+        {
+          "year": "1653",
+          "event": "Kromvel Lord-protektor bo'ldi"
+        },
+        {
+          "year": "1660",
+          "event": "Restavratsiya - Karl II taxtga o'tirdi"
+        },
+        {
+          "year": "1688",
+          "event": "Shonli inqilob"
+        }
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Uzoq Parlament (1640-1653)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1640-yil noyabrda Karl I tomonidan chaqirildi",
+        "Qirolning maslahatchilari sud qilindi va qatl qilindi",
+        "Parlamentning o'z-o'zini tarqatish huquqi qabul qilindi",
+        "Qirolning hokimiyati cheklandi",
+        "Diniy islohotlar o'tkazildi",
+        "Karl I parlamentga qarshi qo'zg'olon ko'tardi (1642)",
+        "Fuqarolar urushi boshlandi"
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "COMPARISON",
+      "title": "Fuqarolar Urushida Qarama-Qarshi Tomonlar",
+      "left_title": "Qirolchilar (Kavalierslar)",
+      "left_points": [
+        "Karl I boshchiligida",
+        "Eski feodal zodagonlar",
+        "Anglikan cherkovi",
+        "Shimoliy va g'arbiy hududlar",
+        "An'anaviy harbiy taktika"
+      ],
+      "right_title": "Parlamentchilar (Yumaloq boshlar)",
+      "right_points": [
+        "Parlament boshchiligida",
+        "Burjuaziya va djentri",
+        "Puritanlar",
+        "Janubiy va sharqiy hududlar",
+        "Yangi harbiy tashkilot"
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Oliver Kromvel (1599-1658)",
+      "content_type": "PARAGRAPH",
+      "content": "Oliver Kromvel - Angliya inqilobining eng yirik arbabi. Djentri oilasidan chiqqan, parlament a'zosi. Fuqarolar urushida harbiy iste'dod namoyon etdi. 'Yangi namuna armiyasi'ni tashkil etdi - tartibli, intizomli va g'oyaviy jihatdan mustahkam qo'shin. Bir qator hal qiluvchi janglarda g'alaba qozondi. 1649-yilda Karl I ni sud qilishda faol ishtirok etdi. 1653-yilda Lord-protektor unvonini oldi va 1658-yilgacha Angliyani boshqardi.",
+      "keywords": [
+        "Kromvel",
+        "Lord-protektor",
+        "Yangi armiya"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Kromvel",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Kromvel&go=Go"
+        },
+        {
+          "keyword": "Lord-protektor",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Lord-protektor&go=Go"
+        },
+        {
+          "keyword": "Yangi armiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Yangi%20armiya&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Fuqarolar Urushining Asosiy Janglari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Edj-Xill jangi (1642) - aniqmas natija",
+        "Marston-Mur jangi (1644) - parlamentchilar g'alabasi",
+        "Neyzbi jangi (1645) - Kromvelning hal qiluvchi g'alabasi",
+        "Karl I Shotlandiyaga qochdi, keyin qaytib keldi",
+        "Ikkinchi fuqarolar urushi (1648) - qisqa va hal qiluvchi",
+        "Karl I asir olindi va sudga tortildi"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Karl I ning Sudi va Qatli (1649)",
+      "content_type": "PARAGRAPH",
+      "content": "1649-yil yanvarda Karl I xiyonat aybida sudga tortildi. U 'xalqning dushmani' deb topildi. 1649-yil 30-yanvarda Uaytxoll saroyi oldida boshi kesildi. Bu Yevropa tarixida birinchi marta qirol rasmiy ravishda sud qilinib, qatl qilindi. Xuddi shu yili Angliyada respublika e'lon qilindi. Qirollik va Lordlar palatasi bekor qilindi. Hokimiyat Jamoatchilik palatasi qo'liga o'tdi.",
+      "keywords": [
+        "Karl I",
+        "1649",
+        "Sud",
+        "Respublika"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Karl I",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Karl%20I&go=Go"
+        },
+        {
+          "keyword": "1649",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1649&go=Go"
+        },
+        {
+          "keyword": "Sud",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Sud&go=Go"
+        },
+        {
+          "keyword": "Respublika",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Respublika&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Respublika Davri (1649-1660)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1649-1653: Parlament respublikasi",
+        "1653-1658: Kromvel protektorati",
+        "1658-1660: Kromvelning o'g'li Richard protektori",
+        "Irlandiya va Shotlandiyani bosib olish",
+        "Navigatsiya akti (1651) - Gollandiyaga qarshi",
+        "Puritanlarning qattiq boshqaruvi",
+        "Teatrlar va o'yin-kulgilar man etildi"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Kromvel Protektorati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1653-yilda Kromvel Uzoq parlamentni tarqatdi",
+        "O'zini Lord-protektor deb e'lon qildi",
+        "Amalda harbiy diktatura o'rnatdi",
+        "Angliyaning xalqaro mavqeini mustahkamladi",
+        "Irlandiyada qattiq siyosat yuritdi",
+        "Iqtisodiyotni rivojlantirdi",
+        "1658-yilda vafot etdi, o'g'li Richard voris bo'ldi"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Restavratsiya - Qirollikning Qaytishi (1660)",
+      "content_type": "PARAGRAPH",
+      "content": "Kromvel vafotidan keyin uning o'g'li Richard zaif rahbar bo'lib chiqdi. Harbiy va siyosiy inqiroz boshlanди. 1660-yilda general Monk armiya boshchiligida Londonga kirdi va parlamentni chaqirdi. Yangi parlament Karl I ning o'g'li Karl II ni taxtga taklif qildi. Karl II Angliyaga qaytib, qirollik tiklandi. Bu 'Restavratsiya' davri deb ataladi. Ammo qirolning hokimiyati avvalgidek cheksiz emas edi.",
+      "keywords": [
+        "Restavratsiya",
+        "1660",
+        "Karl II"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Restavratsiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Restavratsiya&go=Go"
+        },
+        {
+          "keyword": "1660",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1660&go=Go"
+        },
+        {
+          "keyword": "Karl II",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Karl%20II&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Restavratsiya Davri Muammolari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Karl II (1660-1685) - katoliklikka moyillik",
+        "Yakov II (1685-1688) - ochiq katolik",
+        "Qirolning absolyutizm o'rnatish urinishlari",
+        "Parlamentning qarshiligi",
+        "Diniy qarama-qarshiliklar kuchaydi",
+        "Vig va tori partiyalarining paydo bo'lishi",
+        "Yangi inqilob yetukdi"
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Shonli Inqilob (1688)",
+      "content_type": "PARAGRAPH",
+      "content": "1688-yilda parlament Yakov II ni taxtdan ag'darish uchun uning kuyovi Vilgelm Oranskiyni (Gollandiya shtadgolderi) Angliyaga taklif qildi. Vilgelm armiya bilan keldi. Yakov II qarshilik ko'rsatmay Fransiyaga qochdi. Bu inqilob 'Shonli' deb ataladi, chunki qonsiz o'tdi. 1689-yilda Vilgelm va uning rafiqasi Mariya qirol va qirolicha bo'ldilar. Ular 'Huquqlar Billi'ni imzoladilar - bu parlament hukmronligini ta'minladi.",
+      "keywords": [
+        "Shonli inqilob",
+        "1688",
+        "Vilgelm",
+        "Huquqlar Billi"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Shonli inqilob",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Shonli%20inqilob&go=Go"
+        },
+        {
+          "keyword": "1688",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1688&go=Go"
+        },
+        {
+          "keyword": "Vilgelm",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Vilgelm&go=Go"
+        },
+        {
+          "keyword": "Huquqlar Billi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Huquqlar%20Billi&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Angliya Inqilobining Natijalari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Konstitutsiyaviy monarxiya o'rnatildi",
+        "Parlament hukmronligi ta'minlandi",
+        "Burjuaziya siyosiy hokimiyatga ega bo'ldi",
+        "Kapitalizm rivojlanishi uchun yo'l ochildi",
+        "Diniy erkinlik kengaydi (protestantlar uchun)",
+        "Angliya kuchli davlatga aylandi",
+        "Keyingi inqiloblarga namuna bo'ldi"
+      ]
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "Angliya burjua inqilobi (1640-1688) jahon tarixidagi birinchi burjua inqilobi edi",
+        "Inqilob fuqarolar urushi, respublika, restavratsiya bosqichlaridan o'tdi",
+        "Oliver Kromvel inqilobning eng yirik arbabi bo'ldi",
+        "Shonli inqilob (1688) konstitutsiyaviy monarxiya o'rnatdi",
+        "Inqilob Angliyani zamonaviy demokratik davlatga aylantirish yo'lini ochdi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

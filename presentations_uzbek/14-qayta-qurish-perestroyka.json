@@ -1,0 +1,341 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "O'zbekiston tarixi",
+    "topic": "Qayta Qurish Yillarida O'zbekistonda Ijtimoiy Hayot",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Qayta Qurish Yillarida O'zbekiston",
+      "subtitle": "Perestroyka va Glasnost: O'zgarishlar Davri (1985-1991)",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "O'zbekiston tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#006064",
+          "#00838F",
+          "#00ACC1"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Perestroyka va glasnost siyosati",
+        "O'zbekistonda ijtimoiy-siyosiy o'zgarishlar",
+        "Milliy uyg'onish harakati",
+        "Iqtisodiy muammolar va islohotlar",
+        "Ekologik muammolar - Orol fojiasi",
+        "Mustaqillikka yo'l"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Perestroyka va Glasnost",
+      "content_type": "PARAGRAPH",
+      "content": "1985-yilda Mixail Gorbachev SSSR rahbari bo'ldi. U perestroyka (qayta qurish) va glasnost (ochiqlik) siyosatini e'lon qildi. Maqsad - Sovet tizimini isloh qilish va demokratlashtirish. Bu siyosat butun SSSR, shu jumladan O'zbekistonda ham katta o'zgarishlarga olib keldi. Fikr erkinligi kengaydi, siyosiy munozaralar boshlandi. Ammo bu o'zgarishlar ham muammolar keltirib chiqardi.",
+      "keywords": [
+        "Perestroyka",
+        "Glasnost",
+        "Gorbachev",
+        "1985"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Perestroyka",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Perestroyka&go=Go"
+        },
+        {
+          "keyword": "Glasnost",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Glasnost&go=Go"
+        },
+        {
+          "keyword": "Gorbachev",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Gorbachev&go=Go"
+        },
+        {
+          "keyword": "1985",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1985&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "title": "Qayta Qurish Davri O'zbekistonda",
+      "timeline_items": [
+        {
+          "year": "1985",
+          "event": "Perestroyka boshlandi"
+        },
+        {
+          "year": "1986",
+          "event": "Glasnost - fikr erkinligi kengaydi"
+        },
+        {
+          "year": "1989",
+          "event": "Farg'ona voqealari - milliy ziddiyatlar"
+        },
+        {
+          "year": "1989",
+          "event": "O'zbek tili davlat tili deb e'lon qilindi"
+        },
+        {
+          "year": "1990",
+          "event": "Prezidentlik instituti joriy etildi"
+        },
+        {
+          "year": "1991-08-31",
+          "event": "Mustaqillik e'lon qilindi"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Ijtimoiy-Siyosiy O'zgarishlar",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Fikr erkinligi kengaydi - ochiq munozaralar",
+        "Siyosiy partiyalar va harakatlar paydo bo'ldi",
+        "Ommaviy axborot vositalari erkinroq bo'ldi",
+        "Tarixning qora sahifalari ochildi - qatag'onlar haqida",
+        "Demokratik saylovlar o'tkazildi",
+        "Ammo iqtisodiy va ijtimoiy muammolar kuchaydi",
+        "Xalq orasida norozilik oshdi"
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Milliy Uyg'onish Harakati",
+      "content_type": "PARAGRAPH",
+      "content": "Perestroyka davri milliy uyg'onish harakatining kuchayishiga olib keldi. O'zbek ziyolilari milliy til, madaniyat va tarixni himoya qilish uchun faol bo'ldilar. 'Birlik' harakati tashkil topdi. O'zbek tilining mavqeini oshirish talabi kuchaydi. 1989-yilda O'zbek tili davlat tili deb e'lon qilindi. Milliy bayramlar (Navruz) rasmiy tan olindi. Milliy ramzlar va tarix qayta baholandi. Bu jarayon mustaqillikka yo'l ochdi.",
+      "keywords": [
+        "Milliy uyg'onish",
+        "O'zbek tili",
+        "Birlik",
+        "Madaniyat"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Milliy uyg'onish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Milliy%20uyg%27onish&go=Go"
+        },
+        {
+          "keyword": "O'zbek tili",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=O%27zbek%20tili&go=Go"
+        },
+        {
+          "keyword": "Birlik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Birlik&go=Go"
+        },
+        {
+          "keyword": "Madaniyat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Madaniyat&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "O'zbek Tili - Davlat Tili (1989)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1989-yil 21-oktyabrda qonun qabul qilindi",
+        "O'zbek tili O'zSSRning davlat tili deb e'lon qilindi",
+        "Bu milliy uyg'onishning muhim yutug'i",
+        "O'zbek tilida ta'lim va ish yuritish kengaydi",
+        "Ammo amalda rus tili hali ustun edi",
+        "Til masalasi milliy o'zligini anglashda muhim",
+        "Mustaqillikdan keyin til siyosati davom etdi"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "COMPARISON",
+      "title": "Perestroyka: Umidlar va Haqiqat",
+      "left_title": "Umidlar",
+      "left_points": [
+        "Demokratiya va erkinlik",
+        "Iqtisodiy yaxshilanish",
+        "Milliy huquqlar",
+        "Ochiqlik va shaffoflik",
+        "Yangilanish"
+      ],
+      "right_title": "Haqiqat",
+      "right_points": [
+        "Siyosiy tartibsizlik",
+        "Iqtisodiy inqiroz",
+        "Milliy ziddiyatlar",
+        "Noaniqlik va qo'rquv",
+        "Tizimning qulashi"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Iqtisodiy Muammolar",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Perestroyka iqtisodiy inqirozni kuchaytirdi",
+        "Tovarlar tanqisligi - do'konlarda hech narsa yo'q",
+        "Ishsizlik oshdi",
+        "Inflyatsiya - narxlar ko'tarildi",
+        "Iqtisodiy islohotlar muvaffaqiyatsiz",
+        "Xalq turmush darajasi pasaydi",
+        "Iqtisodiy noaniqlik kuchaydi"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Ekologik Muammolar - Orol Fojiasi",
+      "content_type": "PARAGRAPH",
+      "content": "Perestroyka davri Orol dengizi fojiasi ochiq muhokama qilina boshlandi. Paxta monokulturasi va sug'orish tizimining noto'g'ri boshqaruvi Orol dengizini quritdi. Ekologik fojia - dengiz maydoni 60% kamaydi. Sho'rlangan yerlar, chang bo'ronlari, kasalliklar. Amudaryo va Sirdaryo suvlari paxta dalalariga oqizildi. Bu muammo milliy va xalqaro e'tiborni tortdi. Orol fojiasi mustaqillik kerakligini ko'rsatdi.",
+      "keywords": [
+        "Orol",
+        "Ekologiya",
+        "Fojia",
+        "Paxta"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Orol",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Orol&go=Go"
+        },
+        {
+          "keyword": "Ekologiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Ekologiya&go=Go"
+        },
+        {
+          "keyword": "Fojia",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Fojia&go=Go"
+        },
+        {
+          "keyword": "Paxta",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Paxta&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Farg'ona Voqealari (1989)",
+      "content_type": "PARAGRAPH",
+      "content": "1989-yil iyunda Farg'ona vodiysida milliy ziddiyatlar kuchaydi. O'zbeklar va meskhetiya turklari o'rtasida to'qnashuvlar bo'ldi. Yuzlab odam halok bo'ldi, minglab odam jarohatlandi. Meskhetiya turklari Rossiyaga ko'chirildi. Bu voqealar Sovet tizimidagi milliy muammolarni ko'rsatdi. Hukumat vaziyatni nazorat qila olmadi. Bu SSSR zaifligining belgisi edi.",
+      "keywords": [
+        "Farg'ona",
+        "1989",
+        "Milliy ziddiyat",
+        "Voqealar"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Farg'ona",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Farg%27ona&go=Go"
+        },
+        {
+          "keyword": "1989",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1989&go=Go"
+        },
+        {
+          "keyword": "Milliy ziddiyat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Milliy%20ziddiyat&go=Go"
+        },
+        {
+          "keyword": "Voqealar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Voqealar&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Prezidentlik Instituti (1990)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1990-yilda O'zSSRda prezidentlik instituti joriy etildi",
+        "Islom Karimov birinchi prezident etib saylandi",
+        "Bu respublika suverenitetini kuchaytirdi",
+        "Prezident keng vakolatlarga ega bo'ldi",
+        "Respublika qonunlari SSSR qonunlaridan ustun",
+        "Mustaqillikka yo'l tayyorlandi",
+        "Yangi siyosiy tizim shakllandi"
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Mustaqillikka Yo'l",
+      "content_type": "PARAGRAPH",
+      "content": "Perestroyka SSSRning qulashiga olib keldi. 1991-yil avgustda Moskvada davlat to'ntarishi urinishi bo'ldi. Bu muvaffaqiyatsiz bo'ldi, ammo SSSRning oxiri yaqinlashganini ko'rsatdi. O'zbekiston rahbariyati mustaqillik yo'lini tanladi. 1991-yil 31-avgustda O'zbekiston mustaqilligi e'lon qilindi. Bu tarixiy qaror perestroyka davrida yetilgan milliy uyg'onishning natijasi edi. Yangi davr boshlandi.",
+      "keywords": [
+        "Mustaqillik",
+        "1991",
+        "31-avgust",
+        "Yangi davr"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Mustaqillik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Mustaqillik&go=Go"
+        },
+        {
+          "keyword": "1991",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1991&go=Go"
+        },
+        {
+          "keyword": "31-avgust",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=31-avgust&go=Go"
+        },
+        {
+          "keyword": "Yangi davr",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Yangi%20davr&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Perestroyka Davri Haqida",
+      "quote_text": "Perestroyka davri O'zbekiston uchun ziddiyatli, ammo muhim davr edi. U mustaqillikka yo'l ochdi.",
+      "quote_author": "O'zbekiston tarixi",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "1985-1991 yillarda perestroyka va glasnost O'zbekistonda katta o'zgarishlar keltirib chiqardi",
+        "Milliy uyg'onish harakati kuchaydi, o'zbek tili davlat tili deb e'lon qilindi",
+        "Iqtisodiy va ekologik muammolar ochiq muhokama qilindi",
+        "Ijtimoiy-siyosiy hayot demokratlashdi, ammo muammolar ham ko'paydi",
+        "1991-yil 31-avgustda O'zbekiston mustaqilligini e'lon qildi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

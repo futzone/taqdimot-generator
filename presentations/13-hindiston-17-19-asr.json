@@ -1,0 +1,314 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "Jahon tarixi",
+    "topic": "XVII-XIX Asr I Yarmida Hindistonning Siyosati va Iqtisodiy Ahvoli",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Hindiston: Moghullar va Inglizlar",
+      "subtitle": "XVII-XIX Asr I Yarmi: Siyosat va Iqtisodiyot",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "Jahon tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#FF6F00",
+          "#FF8F00",
+          "#FFA726"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "XVII asrda Moghullar imperiyasining cho'qqisi",
+        "XVIII asrda Moghullar imperiyasining qulashi",
+        "Yevropa kompaniyalarining kelishi",
+        "Sharqiy Hindiston kompaniyasining kuchayishi",
+        "Ingliz mustamlaka hukmronligining o'rnatilishi",
+        "XIX asr I yarmida Hindistonning ahvoli"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Moghullar Imperiyasi XVII Asrda",
+      "content_type": "PARAGRAPH",
+      "content": "XVII asr Moghullar imperiyasining oltin davri edi. Imperator Akbar (1556-1605) tomonidan mustahkamlangan imperiya uning vorislari Jahongir (1605-1627) va Shoh Jahon (1628-1658) davrida gullab-yashnadi. Shoh Jahon Toj-Mahalni qurdirdi. Imperiya boy va kuchli edi, butun Hindiston yarim orolining ko'p qismini nazorat qildi. Ammo Aurangzeb (1658-1707) davrida imperiya cho'qqiga chiqdi, ammo keyinchalik tez quladi.",
+      "keywords": [
+        "Moghullar",
+        "XVII asr",
+        "Shoh Jahon",
+        "Toj-Mahal"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Moghullar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Moghullar&go=Go"
+        },
+        {
+          "keyword": "XVII asr",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=XVII%20asr&go=Go"
+        },
+        {
+          "keyword": "Shoh Jahon",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Shoh%20Jahon&go=Go"
+        },
+        {
+          "keyword": "Toj-Mahal",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Toj-Mahal&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "title": "Moghullar Imperiyasi Tarixidan",
+      "timeline_items": [
+        {
+          "year": "1556-1605",
+          "event": "Akbar - imperiyani mustahkamlash"
+        },
+        {
+          "year": "1628-1658",
+          "event": "Shoh Jahon - Toj-Mahal qurilishi"
+        },
+        {
+          "year": "1658-1707",
+          "event": "Aurangzeb - cho'qqi va inqiroz boshlanishi"
+        },
+        {
+          "year": "1739",
+          "event": "Nadir Shoh Dehliga bostirib kirdi"
+        },
+        {
+          "year": "1757",
+          "event": "Plassi jangi - inglizlar g'alabasi"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Aurangzeb va Imperiyaning Inqirozi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Aurangzeb (1658-1707) - oxirgi kuchli imperator",
+        "Imperiyani eng katta hududiga kengaytirdi",
+        "Ammo qattiq diniy siyosat - hinduлarga bosim",
+        "Ko'p urushlar - moliyaviy inqiroz",
+        "Marathi va sikh qo'zg'olonlari",
+        "1707-yilda vafotidan keyin imperiya tez parchalanди",
+        "Mahalliy hukmdorlar mustaqillikka intildi"
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "XVIII Asrda Moghullar Imperiyasining Qulashi",
+      "content_type": "PARAGRAPH",
+      "content": "XVIII asrda Moghullar imperiyasi tez quladi. Markaziy hokimiyat zaiflab, viloyat hukmdorlari mustaqil bo'ldilar. 1739-yilda Eron hukmdori Nadir Shoh Dehliga bostirib kirib, katta boyliklarni talon-taroj qildi, shu jumladan mashhur Koh-i-Nur olmosini olib ketdi. Marathi konfederatsiyasi, Haydarobod, Avad va boshqa mustaqil davlatlar paydo bo'ldi. Imperiya faqat nominal ravishda mavjud edi. Bu tartibsizlik Yevropa kompaniyalariga imkoniyat yaratdi.",
+      "keywords": [
+        "Qulash",
+        "XVIII asr",
+        "Nadir Shoh",
+        "Parchalanish"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Qulash",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qulash&go=Go"
+        },
+        {
+          "keyword": "XVIII asr",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=XVIII%20asr&go=Go"
+        },
+        {
+          "keyword": "Nadir Shoh",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Nadir%20Shoh&go=Go"
+        },
+        {
+          "keyword": "Parchalanish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Parchalanish&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Yevropa Kompaniyalarining Kelishi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Portugaliyaliklar birinchi bo'lib keldi (XVI asr)",
+        "Gollandiya Sharqiy Hindiston kompaniyasi (1602)",
+        "Ingliz Sharqiy Hindiston kompaniyasi (1600)",
+        "Fransuz Sharqiy Hindiston kompaniyasi (1664)",
+        "Dastlab faqat savdo punktlari va omborlar",
+        "Vaqt o'tishi bilan harbiy kuch to'plashdi",
+        "Mahalliy hukmdorlar bilan ittifoqlar tuzdilar"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Ingliz Sharqiy Hindiston Kompaniyasi",
+      "content_type": "PARAGRAPH",
+      "content": "Ingliz Sharqiy Hindiston kompaniyasi 1600-yilda tashkil etildi. Dastlab savdo kompaniyasi bo'lib, ziravorlar, ipak va boshqa tovarlar bilan savdo qildi. XVIII asrda Moghullar imperiyasi qulashi bilan kompaniya siyosiy va harbiy kuchga aylandi. O'z armiyasini yaratdi, mahalliy hukmdorlar bilan shartnomalar tuzdi. 1757-yilda Plassi jangida Bengal navvobini mag'lub etib, haqiqiy hokimiyatni qo'lga kiritdi. Kompaniya savdo tashkilotidan mustamlaka hukumatiga aylandi.",
+      "keywords": [
+        "Sharqiy Hindiston",
+        "Kompaniya",
+        "Savdo",
+        "Hokimiyat"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Sharqiy Hindiston",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Sharqiy%20Hindiston&go=Go"
+        },
+        {
+          "keyword": "Kompaniya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Kompaniya&go=Go"
+        },
+        {
+          "keyword": "Savdo",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Savdo&go=Go"
+        },
+        {
+          "keyword": "Hokimiyat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Hokimiyat&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Plassi Jangi (1757) - Burilish Nuqtasi",
+      "content_type": "PARAGRAPH",
+      "content": "1757-yil 23-iyunda Bengal provinsiyasidagi Plassi qishlog'i yaqinida hal qiluvchi jang bo'lib o'tdi. Ingliz Sharqiy Hindiston kompaniyasi qo'mondoni Robert Klayvning 3000 askari Bengal navvobi Sirojuddaulaning 50,000 armiyasiga qarshi kurashdi. Navvobning qo'mondoni Mir Jafar xiyonat qilib, inglizlar tomoniga o'tdi. Inglizlar g'alaba qozondi. Bu jang inglizlarning Hindistonda hukmronligining boshlanishi edi. Klayvni Bengal hokimi qildi.",
+      "keywords": [
+        "Plassi",
+        "1757",
+        "Klayv",
+        "G'alaba"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Plassi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Plassi&go=Go"
+        },
+        {
+          "keyword": "1757",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1757&go=Go"
+        },
+        {
+          "keyword": "Klayv",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Klayv&go=Go"
+        },
+        {
+          "keyword": "G'alaba",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=G%27alaba&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "COMPARISON",
+      "title": "Moghullar va Ingliz Hukmronligi",
+      "left_title": "Moghullar imperiyasi",
+      "left_points": [
+        "Chet ellik mustamlaka hokimiyati",
+        "Yevropa tizimi va qonunlari",
+        "Savdo kompaniyasi orqali boshqaruv",
+        "Boylikni Angliyaga olib ketdi",
+        "XIX asrda mustahkamlandi"
+      ],
+      "right_title": "Ingliz hukmronligi"
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Ingliz Kengayishi (1757-1850)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1757: Bengal egallandi",
+        "1799: Maysor sultoni Tipu mag'lub etildi",
+        "1818: Marathi urushlar - Marathi konfederatsiyasi mag'lub bo'ldi",
+        "1849: Panjob anneksiya qilindi - Sikh imperiyasi quladi",
+        "1856: Avad qirolligi anneksiya qilindi",
+        "XIX asr o'rtasiga kelib butun Hindiston ingliz nazoratida",
+        "'Subsidiary alliance' va 'Doctrine of lapse' siyosatlari"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Ingliz Mustamlaka Siyosati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Iqtisodiy ekspluatatsiya - xom ashyo eksporti, tayyor mahsulot importi",
+        "Hindiston to'qimachilik sanoati vayron qilindi",
+        "Zamindari tizimi - yangi yer soliq tizimi",
+        "Ingliz tili va ta'lim tizimi joriy etildi",
+        "Temir yo'l va telegraf qurildi - nazorat uchun",
+        "Mahalliy sanoat rivojlanishi to'sildi",
+        "Hindiston Angliya uchun xom ashyo manbai va bozorga aylandi"
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "XIX Asr I Yarmida Hindistonning Iqtisodiy Ahvoli",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "An'anaviy hunarmandchilik va to'qimachilik quladi",
+        "Qishloq xo'jaligi xom ashyo ishlab chiqarishga yo'naltirildi",
+        "Dehqonlar og'ir soliqlar ostida ezildi",
+        "Ochlik va qashshoqlik keng tarqaldi",
+        "Boylik Angliyaga oqib ketdi",
+        "Mahalliy savdo va sanoat tanazzulga yuz tutdi",
+        "Hindiston iqtisodiy jihatdan orqada qola boshladi"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Ingliz Mustamlakachiligi Haqida",
+      "quote_text": "Hindiston inglizlar uchun eng qimmatbaho marvarid edi.",
+      "quote_author": "Britaniya Bosh vaziri Benjamin Disraeli",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "XVII asrda Moghullar imperiyasi cho'qqida edi, ammo XVIII asrda tez quladi",
+        "Yevropa kompaniyalari, ayniqsa Ingliz Sharqiy Hindiston kompaniyasi kuchaydi",
+        "1757-yilda Plassi jangidan keyin inglizlar Hindistonda hokimiyatni boshladi",
+        "XIX asr I yarmida butun Hindiston ingliz mustamlaka hukmronligiga tushdi",
+        "Mustamlaka siyosati Hindiston iqtisodiyotini vayron qildi va xalqni qashshoqlashtirdi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

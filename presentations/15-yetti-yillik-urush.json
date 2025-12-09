@@ -1,0 +1,327 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "Jahon tarixi",
+    "topic": "XVIII Asr I Yarmida Yetti Yillik Urush va Davlatlarning Qayta Guruhlarga Bo'linishi",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Yetti Yillik Urush",
+      "subtitle": "XVIII Asr I Yarmi: Diplomatik Inqilob va Global Mojaro (1756-1763)",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "Jahon tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#1A1A2E",
+          "#16213E",
+          "#0F3460"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Urushdan oldingi Yevropa siyosiy vaziyati",
+        "Diplomatik inqilob va ittifoqlarning o'zgarishi",
+        "Urushning sabablari va boshlangichi",
+        "Yevropada urush: asosiy janglar",
+        "Global mojaro: mustamlakalar uchun kurash",
+        "Urushning natijalari va Parij sulhi"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Urushdan Oldingi Yevropa",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Avstriya va Fransiya - an'anaviy dushmanlar (asrlar davomida)",
+        "Angliya va Fransiya - mustamlakalar uchun raqobat",
+        "Prussiya - yangi kuchaygan davlat, Fridrix II boshchiligida",
+        "Rossiya - Yevropaga faol kirib kelmoqda",
+        "Avstriya Silesiyani Prussiyadan qaytarib olishni istaydi",
+        "Angliya va Fransiya Shimoliy Amerika va Hindistonda to'qnashmoqda",
+        "Ittifoqlar tizimi o'zgarish arafasida"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Diplomatik Inqilob (1756)",
+      "content_type": "PARAGRAPH",
+      "content": "1756-yilda Yevropada 'Diplomatik inqilob' sodir bo'ldi - an'anaviy ittifoqlar keskin o'zgardi. Avstriya kansler Kaunits tashabbusi bilan Avstriya va Fransiya asrlik dushmanlıkni tugatib, ittifoq tuzdilar. Maqsad - Prussiyani zaiflashtirish va Silesiyani qaytarish. Shu bilan birga, Angliya Prussiya bilan ittifoq tuzdi. Rossiya Avstriya-Fransiya tomoniga qo'shildi. Shunday qilib, Yevropa ikki katta lagerga bo'lindi.",
+      "keywords": [
+        "Diplomatik inqilob",
+        "1756",
+        "Ittifoqlar",
+        "O'zgarish"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Diplomatik inqilob",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Diplomatik%20inqilob&go=Go"
+        },
+        {
+          "keyword": "1756",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1756&go=Go"
+        },
+        {
+          "keyword": "Ittifoqlar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Ittifoqlar&go=Go"
+        },
+        {
+          "keyword": "O'zgarish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=O%27zgarish&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "COMPARISON",
+      "title": "Urushda Qarama-Qarshi Ittifoqlar",
+      "left_title": "Avstriya Ittifoqi",
+      "left_points": [
+        "Avstriya",
+        "Fransiya",
+        "Rossiya",
+        "Saksoniya",
+        "Shvetsiya",
+        "Ba'zi nemis knyazliklari"
+      ],
+      "right_title": "Prussiya-Angliya Ittifoqi",
+      "right_points": [
+        "Prussiya",
+        "Angliya (Buyuk Britaniya)",
+        "Gannover",
+        "Gessen",
+        "Braunshveyg",
+        "Ba'zi nemis knyazliklari"
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TIMELINE",
+      "title": "Yetti Yillik Urush Xronologiyasi",
+      "timeline_items": [
+        {
+          "year": "1756",
+          "event": "Urush boshlandi - Prussiya Saksoniyaga bostirib kirdi"
+        },
+        {
+          "year": "1757",
+          "event": "Rossborn va Loytgen janglari - Fridrix g'alabalari"
+        },
+        {
+          "year": "1759",
+          "event": "Kunersdorf - Fridrix mag'lubiyati"
+        },
+        {
+          "year": "1762",
+          "event": "Rossiya urushdan chiqdi - Pyotr III"
+        },
+        {
+          "year": "1763",
+          "event": "Parij va Gubertusburg sulhlari"
+        }
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Fridrix II Buyuk (1712-1786)",
+      "content_type": "PARAGRAPH",
+      "content": "Fridrix II - Prussiya qiroli, buyuk sarkarda va ma'rifatparvar hukmdor. 'Buyuk Fridrix' va 'Qirol-askar' deb ataladi. Yetti yillik urushda Prussiyani uch kuchli davlatga qarshi himoya qildi. Harbiy iste'dod, tezkor harakatlar va qat'iyat ko'rsatdi. Bir necha marta mag'lubiyatga uchradi, ammo taslim bo'lmadi. Rossiyaning urushdan chiqishi uni qutqardi. Urushdan keyin Prussiyani mustahkamladi va rivojlantirdi. Ma'rifat davri g'oyalarini qo'llab-quvvatladi.",
+      "keywords": [
+        "Fridrix II",
+        "Prussiya",
+        "Buyuk",
+        "Sarkarda"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Fridrix II",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Fridrix%20II&go=Go"
+        },
+        {
+          "keyword": "Prussiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Prussiya&go=Go"
+        },
+        {
+          "keyword": "Buyuk",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Buyuk&go=Go"
+        },
+        {
+          "keyword": "Sarkarda",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Sarkarda&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Yevropada Asosiy Janglar",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Lobosits (1756) - Prussiya g'alabasi",
+        "Praga (1757) - Prussiya g'alabasi",
+        "Rossborn (1757) - Fridrixning eng buyuk g'alabasi",
+        "Loytgen (1757) - Prussiya g'alabasi",
+        "Kunersdorf (1759) - Rossiya-Avstriya g'alabasi, Fridrix deyarli halok",
+        "Torgau (1760) - qattiq jang, aniqmas natija",
+        "Prussiya bir necha marta yo'q bo'lish arafasida turdi"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Global Mojaro: Mustamlakalar Uchun Kurash",
+      "content_type": "PARAGRAPH",
+      "content": "Yetti yillik urush faqat Yevropada emas, balki butun dunyoda bo'lib o'tdi - Shimoliy Amerika, Karib dengizi, Hindiston, Filippinlar. Angliya va Fransiya mustamlakalar uchun kurashdi. Shimoliy Amerikada bu 'Fransuz va hind urushi' deb ataladi. Angliya kuchli dengiz floti tufayli ustunlikka erishdi. Kanada, Missisipi sharqidagi hududlar, Hindistondagi fransuz qal'alari Angliyaga o'tdi. Bu urush birinchi haqiqiy 'jahon urushi' edi.",
+      "keywords": [
+        "Global",
+        "Mustamlakalar",
+        "Angliya",
+        "Fransiya"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Global",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Global&go=Go"
+        },
+        {
+          "keyword": "Mustamlakalar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Mustamlakalar&go=Go"
+        },
+        {
+          "keyword": "Angliya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Angliya&go=Go"
+        },
+        {
+          "keyword": "Fransiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Fransiya&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Shimoliy Amerikada Urush",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Angliya va Fransiya mustamlakalar to'qnashdi",
+        "Asosiy jang hududi: Kanada va Ogayo vodiysi",
+        "1759: Kvebekni egallash - hal qiluvchi jang",
+        "General Vulf va Monkalm ikkalasi ham halok bo'ldi",
+        "1760: Monreal tushdi - Kanada Angliyaga",
+        "Fransiya Shimoliy Amerikadagi imperiyasini yo'qotdi",
+        "Bu Amerika mustaqillik urushiga yo'l ochdi"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Hindistonda Urush",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Angliya va Fransiya Sharqiy Hindiston kompaniyalari to'qnashdi",
+        "Asosiy jang hududi: Janubiy Hindiston",
+        "Plassi jangi (1757) - inglizlar Bengalni nazorat qildi",
+        "Pondisheri qal'asi (1761) - fransuz asosiy bazasi tushdi",
+        "Angliya Hindistonda ustunlikka erishdi",
+        "Fransiya Hindistondagi kuchini yo'qotdi",
+        "Bu ingliz Hindiston imperiyasining asosini qo'ydi"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "'Brandenburg uyining mo'jizasi' (1762)",
+      "content_type": "PARAGRAPH",
+      "content": "1762-yil boshida Prussiya yo'q bo'lish arafasida turardi. Armiya charchagan, moliyaviy resurslar tugagan, Fridrix umidsizlikka tushgan edi. Ammo 1762-yil yanvarda Rossiya imperatori Yelizaveta vafot etdi. Uning vorisi Pyotr III Fridrixning ashaddiy muxlisi edi. U zudlik bilan Rossiyani urushdan chiqardi va hatto Prussiya bilan ittifoq tuzdi. Bu 'Brandenburg uyining mo'jizasi' deb ataladi. Fridrix qutqarildi va urushni davom ettirdi.",
+      "keywords": [
+        "Mo'jiza",
+        "1762",
+        "Pyotr III",
+        "Rossiya"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Mo'jiza",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Mo%27jiza&go=Go"
+        },
+        {
+          "keyword": "1762",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1762&go=Go"
+        },
+        {
+          "keyword": "Pyotr III",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Pyotr%20III&go=Go"
+        },
+        {
+          "keyword": "Rossiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Rossiya&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Parij Sulhi (1763)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1763-yil 10-fevralda Parij va Gubertusburgda imzolandi",
+        "Angliya va Fransiya o'rtasida: Angliya katta g'olib",
+        "Angliya oldi: Kanada, Missisipi sharqidagi hududlar, Hindistonda ustunlik",
+        "Fransiya saqlab qoldi: Karib dengizidagi ba'zi orollar, Gviana",
+        "Ispaniya Floridani Angliyaga berdi, Luizianani Fransiyadan oldi",
+        "Prussiya va Avstriya o'rtasida: status quo - hech narsa o'zgarmadi",
+        "Angliya jahon mustamlaka imperiyasiga aylandi"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Urushning Natijalari va Ahamiyati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Angliya jahonning eng kuchli mustamlaka imperiyasiga aylandi",
+        "Fransiya mustamlaka imperiyasini yo'qotdi",
+        "Prussiya Yevropaning kuchli davlati sifatida tan olindi",
+        "Avstriya Silesiyani qaytara olmadi",
+        "Rossiya Yevropada muhim kuch sifatida namoyon bo'ldi",
+        "Birinchi haqiqiy 'jahon urushi' - to'rtta qit'ada",
+        "Angliya g'alabasi Amerika mustaqillik urushiga olib keldi (qarzlar)"
+      ]
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "Yetti yillik urush (1756-1763) Yevropada diplomatik inqilob bilan boshlandi",
+        "Urush Yevropada va butun dunyoda - Shimoliy Amerika, Hindistonda bo'lib o'tdi",
+        "Fridrix II Prussiyani uch kuchli davlatga qarshi himoya qildi",
+        "Angliya mustamlakalar uchun kurashda Fransiyani mag'lub etdi",
+        "Parij sulhi (1763) Angliyani jahon mustamlaka imperiyasiga aylantirdi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

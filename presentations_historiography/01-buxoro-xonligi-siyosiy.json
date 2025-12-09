@@ -1,0 +1,217 @@
+{
+    "metadata": {
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+        "group": "777-guruh",
+        "student": "Qanchar Quyon",
+        "subject": "O'zbekiston tarixshunosligi",
+        "topic": "XVI-XIX Asr Buxoro Xonligi Siyosiy Tarixining Tarixshunosligi",
+        "min_slides": 10,
+        "language": "uz"
+    },
+    "slides": [
+        {
+            "slide_number": 1,
+            "layout_type": "TITLE_SLIDE",
+            "title": "Buxoro Xonligi Siyosiy Tarixi",
+            "subtitle": "XVI-XIX Asrlarda Tarixshunoslik Tadqiqotlari",
+            "author_block": {
+                "student": "Qanchar Quyon",
+                "group": "777-guruh",
+                "subject": "O'zbekiston tarixshunosligi",
+                "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+            },
+            "background_style": {
+                "type": "gradient",
+                "colors": [
+                    "#1A237E",
+                    "#283593",
+                    "#3949AB"
+                ]
+            }
+        },
+        {
+            "slide_number": 2,
+            "layout_type": "SECTION_HEADER",
+            "title": "Mavzu Rejasi",
+            "content_type": "ORDERED_LIST",
+            "content": [
+                "Buxoro xonligi: umumiy ma'lumot",
+                "Tarixshunoslik manbalar va tadqiqotlar",
+                "Shaybaniylar sulolasi davri (XVI asr)",
+                "Ashtarxoniylar davri (XVII-XVIII asr)",
+                "Mangitlar davri (XVIII-XIX asr)",
+                "Zamonaviy tarixshunoslikda Buxoro xonligi"
+            ]
+        },
+        {
+            "slide_number": 3,
+            "layout_type": "TITLE_AND_CONTENT",
+            "title": "Buxoro Xonligi: Umumiy Ma'lumot",
+            "content_type": "BULLET_POINTS",
+            "content": [
+                "1500-1920 yillar - Buxoro xonligi (keyinchalik amirlik) davri",
+                "Markaziy Osiyoning eng kuchli davlatlaridan biri",
+                "Poytaxti - Buxoro shahri",
+                "Uch sulola hukmronlik qildi: Shaybaniylar, Ashtarxoniylar, Mangitlar",
+                "Islom madaniyati va ilm-fan markazi",
+                "Keng hududiy chegaralar - Movarounnahrning katta qismi"
+            ],
+            "keywords": [
+                "Buxoro",
+                "Xonlik",
+                "Markaziy Osiy",
+                "Tarix"
+            ]
+        },
+        {
+            "slide_number": 4,
+            "layout_type": "TITLE_AND_CONTENT",
+            "title": "Tarixshunoslik Manbalar",
+            "content_type": "PARAGRAPH",
+            "content": "Buxoro xonligi siyosiy tarixini o'rganishda turli xil manbalardan foydalaniladi. Asosiy manbalar: vaqa'nomalar (tarixiy yozuvlar), hujjatlar, farmонlar, bitiklar, sayohatnomalar. Muhim vaqa'nomalar: Mahmud ibn Vali 'Bahr al-asror', Abdullo Nasrulloxo'ja 'Tuhfat uz-zoyirin', Muhammad Yusuf Munshi 'Muqim xoniy tarix'. Rus tadqiqotchilari: V.V.Bartold, A.A.Semyonov. O'zbek olimlar: Sadriddin Ayni, B.Ahmedov, O.Burieva.",
+            "keywords": [
+                "Manbalar",
+                "Vaqa'noma",
+                "Tadqiqot",
+                "Tarixshunoslik"
+            ]
+        },
+        {
+            "slide_number": 5,
+            "layout_type": "TIMELINE",
+            "title": "Buxoro Xonligi Sulolalari",
+            "timeline_items": [
+                {
+                    "year": "1500-1599",
+                    "event": "Shaybaniylar sulolasi - xonlik asosi qo'yildi"
+                },
+                {
+                    "year": "1599-1753",
+                    "event": "Ashtarxoniylar (Janiylar) sulolasi"
+                },
+                {
+                    "year": "1753-1920",
+                    "event": "Mangitlar sulolasi - amirlik davri"
+                },
+                {
+                    "year": "1868",
+                    "event": "Rossiya protektorati o'rnatildi"
+                },
+                {
+                    "year": "1920",
+                    "event": "Buxoro amirligi tugatildi"
+                }
+            ]
+        },
+        {
+            "slide_number": 6,
+            "layout_type": "TITLE_AND_CONTENT",
+            "title": "Shaybaniylar Davri Tarixshunosligi",
+            "content_type": "BULLET_POINTS",
+            "content": [
+                "Muhammad Shayboniyxon (1500-1510) - xonlik asoschisi",
+                "Abdullaxon II (1557-1598) - eng kuchli hukmdor",
+                "Asosiy manbalar: Fazlulloh ibn Ruzbixon 'Mihmonnomai Buxoro'",
+                "Hafiz Tanish 'Abdullonoma' - Abdullaxon II davri",
+                "Zamonaviy tadqiqotlar: B.Ahmedov, O.Burieva",
+                "Davlat tuzilishi, harbiy islohotlar, madaniyat rivojlanishi"
+            ],
+            "keywords": [
+                "Shaybaniylar",
+                "Muhammad Shayboniyxon",
+                "XVI asr"
+            ]
+        },
+        {
+            "slide_number": 7,
+            "layout_type": "TITLE_AND_CONTENT",
+            "title": "Ashtarxoniylar Davri Tarixshunosligi",
+            "content_type": "PARAGRAPH",
+            "content": "Ashtarxoniylar (Janiylar) sulolasi 1599-1753 yillarda hukmronlik qildi. Bu davr tarixshunosligi murakkab, chunki ko'plab ichki mojaro va tashqi bosqinlar bo'lgan. Asosiy manbalar: Mahmud ibn Vali 'Bahr al-asror', Muhammad Yusuf Munshi asarlari. Davr xususiyatlari: markaziy hokimiyatning zaiflashuvi, viloyatlar mustaqilligi, eron va qozoq bosqinlari. Zamonaviy tadqiqotchilar: V.V.Bartold, A.A.Semyonov, O.Burieva bu davrni chuqur tahlil qilganlar.",
+            "keywords": [
+                "Ashtarxoniylar",
+                "XVII-XVIII asr",
+                "Ichki mojaro"
+            ]
+        },
+        {
+            "slide_number": 8,
+            "layout_type": "COMPARISON",
+            "title": "Tarixshunoslik Yondashuvlar",
+            "left_title": "An'anaviy yondashuv",
+            "left_points": [
+                "Vaqa'nomalar asosida",
+                "Hukmdorlar tarixi",
+                "Urushlar va g'alabalar",
+                "Siyosiy voqealar"
+            ],
+            "right_title": "Zamonaviy yondashuv",
+            "right_points": [
+                "Turli manbalarni taqqoslash",
+                "Ijtimoiy-iqtisodiy tahlil",
+                "Madaniyat va fan tarixi",
+                "Xalq hayoti tadqiqoti"
+            ]
+        },
+        {
+            "slide_number": 9,
+            "layout_type": "TITLE_AND_CONTENT",
+            "title": "Mangitlar Davri Tarixshunosligi",
+            "content_type": "BULLET_POINTS",
+            "content": [
+                "1753-1920 - Mangitlar sulolasi, amirlik davri",
+                "Muhim hukmdorlar: Shohmurod (1785-1800), Nasrullo (1827-1860)",
+                "1868 - Rossiya protektorati, yangi davr",
+                "Manbalar: Sadriddin Ayni 'Buxoro inqilobi tarixi'",
+                "Rus arxiv hujjatlari va tadqiqotlar",
+                "Zamonaviy o'zbek tarixshunosligi: keng qamrovli tadqiqotlar"
+            ],
+            "keywords": [
+                "Mangitlar",
+                "Amirlik",
+                "XIX asr",
+                "Rossiya"
+            ]
+        },
+        {
+            "slide_number": 10,
+            "layout_type": "TITLE_AND_CONTENT",
+            "title": "Zamonaviy Tarixshunoslik",
+            "content_type": "PARAGRAPH",
+            "content": "Mustaqillikdan keyin O'zbekiston tarixshunosligi yangi bosqichga kirdi. Buxoro xonligi tarixi qayta baholanmoqda. Yangi arxiv hujjatlari ochildi. Obyektiv tarixiy tadqiqotlar olib borilmoqda. Asosiy yo'nalishlar: davlat tuzilishi, iqtisodiyot, madaniyat, xalqaro munosabatlar. Muhim tadqiqotchilar: B.Ahmedov, O.Burieva, A.Urinboyev, R.Nabiyev. Xalqaro hamkorlik rivojlanmoqda.",
+            "keywords": [
+                "Zamonaviy",
+                "Tadqiqot",
+                "Mustaqillik",
+                "Tarixshunoslik"
+            ]
+        },
+        {
+            "slide_number": 11,
+            "layout_type": "QUOTE",
+            "title": "Tarixshunoslik Ahamiyati",
+            "quote_text": "Tarixni bilmasdan, kelajakni qurib bo'lmaydi. Buxoro xonligi tarixi - bu bizning milliy xotiramiz.",
+            "quote_author": "O'zbek tarixchilari",
+            "background_style": {
+                "type": "solid",
+                "color": "#F5F5F5"
+            }
+        },
+        {
+            "slide_number": 12,
+            "layout_type": "SUMMARY",
+            "title": "Xulosa",
+            "summary_points": [
+                "Buxoro xonligi XVI-XIX asrlarda Markaziy Osiyoning eng kuchli davlatlaridan biri edi",
+                "Tarixshunoslik manbalar: vaqa'nomalar, hujjatlar, arxivlar, tadqiqotlar",
+                "Uch sulola hukmronlik qildi: Shaybaniylar, Ashtarxoniylar, Mangitlar",
+                "Zamonaviy tarixshunoslik yangi yondashuvlar va obyektiv baholashlarni taqdim etadi",
+                "Buxoro xonligi tarixi O'zbekiston milliy tarixining muhim qismi"
+            ],
+            "background_style": {
+                "type": "solid",
+                "color": "#F9F9F9"
+            }
+        }
+    ]
+}

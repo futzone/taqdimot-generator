@@ -1,0 +1,311 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "O'zbekiston tarixi",
+    "topic": "O'rta Osiyoda Milliy-Hududiy Chegaralash va O'zSSRning Tashkil Topishi",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Milliy-Hududiy Chegaralash",
+      "subtitle": "O'zSSRning Tashkil Topishi (1924)",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "O'zbekiston tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#1565C0",
+          "#1976D2",
+          "#1E88E5"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Chegaralashning sabablari va maqsadlari",
+        "1924-yilgacha O'rta Osiyoning siyosiy tuzilishi",
+        "Milliy-hududiy chegaralash jarayoni",
+        "O'zSSRning tashkil topishi",
+        "Boshqa respublikalarning yaratilishi",
+        "Chegaralashning natijalari va ahamiyati"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Chegaralashning Sabablari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "O'rta Osiyoda murakkab milliy-hududiy vaziyat",
+        "Turkiston ASSR, Xorazm va Buxoro XSR - sun'iy tuzilmalar",
+        "Milliy printsip asosida davlatchilik yaratish g'oyasi",
+        "Mahalliy xalqlarning milliy talablari",
+        "Sovet hokimiyatini mustahkamlash maqsadi",
+        "Lenin milliyatlar siyosati",
+        "Markazdan boshqarishni osonlashtirish"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "title": "Milliy-Hududiy Chegaralash Jarayoni",
+      "timeline_items": [
+        {
+          "year": "1924-06",
+          "event": "Chegaralash to'g'risida qaror qabul qilindi"
+        },
+        {
+          "year": "1924-07-09",
+          "event": "Maxsus komissiya tuzildi"
+        },
+        {
+          "year": "1924-09",
+          "event": "Chegaralash loyihasi tayyorlandi"
+        },
+        {
+          "year": "1924-10-27",
+          "event": "O'zSSR e'lon qilindi"
+        },
+        {
+          "year": "1925-02",
+          "event": "O'zSSR I Qurultayi"
+        },
+        {
+          "year": "1925-05",
+          "event": "O'zSSR SSSR tarkibiga kirdi"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "1924-Yilgacha O'rta Osiyoning Tuzilishi",
+      "content_type": "PARAGRAPH",
+      "content": "1924-yilgacha O'rta Osiyoda uchta davlat mavjud edi: Turkiston ASSR (RSFSR tarkibida), Xorazm Xalq Sovet Respublikasi va Buxoro Xalq Sovet Respublikasi. Bu tuzilma milliy printsipga emas, balki tarixiy-geografik printsipga asoslangan edi. Har bir respublikada turli millatlar aralash yashardi. Bu boshqaruvni qiyinlashtirdi va milliy ziddiyatlarni keltirib chiqardi. Shuning uchun milliy printsip asosida qayta tashkil etish zarur edi.",
+      "keywords": [
+        "Turkiston ASSR",
+        "Xorazm",
+        "Buxoro",
+        "1924"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Turkiston ASSR",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Turkiston%20ASSR&go=Go"
+        },
+        {
+          "keyword": "Xorazm",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Xorazm&go=Go"
+        },
+        {
+          "keyword": "Buxoro",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Buxoro&go=Go"
+        },
+        {
+          "keyword": "1924",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1924&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Chegaralash Jarayoni",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1924-yil iyunda Sovet hukumati qaror qabul qildi",
+        "Maxsus komissiya tuzildi - Moskva va mahalliy vakillar",
+        "Aholi ro'yxatga olindi va milliy tarkibi aniqlandi",
+        "Iqtisodiy va geografik omillar hisobga olindi",
+        "Milliy chegaralar belgilandi",
+        "Ammo jarayon to'liq demokratik bo'lmadi",
+        "Ba'zi hududlar noto'g'ri taqsimlandi"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "O'zSSRning Tashkil Topishi",
+      "content_type": "PARAGRAPH",
+      "content": "1924-yil 27-oktyabrda O'zbek Sovet Sotsialistik Respublikasi rasmiy ravishda e'lon qilindi. O'zSSR Turkiston ASSR, Xorazm va Buxoro XSRlarining o'zbek hududlaridan tashkil topdi. Poytaxti Samarqand (1930-yildan Toshkent) bo'ldi. O'zSSR tarkibiga Tojik ASSR ham kirdi (1929-yilda alohida respublikaga aylandi). O'zSSR SSSR tarkibiga ittifoqdosh respublika sifatida kirdi. Bu o'zbek xalqining milliy davlatchiligining rasmiy e'tirof etilishi edi.",
+      "keywords": [
+        "O'zSSR",
+        "27-oktyabr 1924",
+        "Samarqand",
+        "Milliy davlat"
+      ],
+      "image_urls": [
+        {
+          "keyword": "O'zSSR",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=O%27zSSR&go=Go"
+        },
+        {
+          "keyword": "27-oktyabr 1924",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=27-oktyabr%201924&go=Go"
+        },
+        {
+          "keyword": "Samarqand",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Samarqand&go=Go"
+        },
+        {
+          "keyword": "Milliy davlat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Milliy%20davlat&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "COMPARISON",
+      "title": "Yaratilgan Respublikalar",
+      "left_title": "Ittifoqdosh respublikalar",
+      "left_points": [
+        "Qoraqalpoq AV (dastlab Qozoq ASSR da)",
+        "Qozoq ASSR (1936-dan SSR)",
+        "Qirg'iz AV (1926-dan ASSR, 1936-dan SSR)"
+      ],
+      "right_title": "Avtonom respublikalar"
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "O'zSSRning Tarkibi va Hududlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Samarqand, Buxoro, Farg'ona, Xorazm viloyatlari",
+        "Toshkent va atrofi",
+        "Qashqadaryo, Surxondaryo hududlari",
+        "Tojik ASSR (1929-yilgacha)",
+        "Jami aholi taxminan 5 million",
+        "Hudud taxminan 360,000 km²",
+        "Ko'p millat va madaniyatlar"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Turkman SSR va Tojik ASSR",
+      "content_type": "PARAGRAPH",
+      "content": "Milliy-hududiy chegaralashda Turkman SSR ham yaratildi. U Xorazm va Buxoro XSRlarining turkman hududlaridan hamda Turkiston ASSRning bir qismidan tashkil topdi. Tojik ASSR O'zSSR tarkibida avtonom respublika sifatida yaratildi. 1929-yilda Tojik ASSR alohida ittifoqdosh respublika - Tojik SSRga aylantirildi. Qirg'izlar va qozoqlar esa dastlab avtonom viloyat va respublikalar sifatida tashkil topdilar.",
+      "keywords": [
+        "Turkman SSR",
+        "Tojik ASSR",
+        "Milliy respublikalar"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Turkman SSR",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Turkman%20SSR&go=Go"
+        },
+        {
+          "keyword": "Tojik ASSR",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Tojik%20ASSR&go=Go"
+        },
+        {
+          "keyword": "Milliy respublikalar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Milliy%20respublikalar&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Chegaralashning Muammolari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Ba'zi hududlar noto'g'ri taqsimlandi",
+        "Farg'ona vodiysi bir necha respublika o'rtasida bo'lindi",
+        "Samarqand va Buxoro masalasi",
+        "Milliy ozchiliklar muammosi",
+        "Iqtisodiy aloqalar uzildi",
+        "Tarixiy va madaniy bog'lanishlar buzildi",
+        "Keyinchalik chegara nizolari paydo bo'ldi"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "O'zSSR I Qurultayi (1925)",
+      "content_type": "PARAGRAPH",
+      "content": "1925-yil 13-17 fevralda Buxoroda O'zSSRning I Qurultayi bo'lib o'tdi. Qurultayda respublikaning birinchi Konstitutsiyasi qabul qilindi. Oliy davlat organlari saylandi. Fayzulla Xo'jayev hukumat rahbari etib saylandi. Akmal Ikromov partiya rahbari bo'ldi. Qurultay O'zSSRning SSSR tarkibiga kirishi to'g'risida qaror qabul qildi. 1925-yil mayda O'zSSR rasmiy ravishda SSSR tarkibiga qabul qilindi.",
+      "keywords": [
+        "I Qurultay",
+        "1925",
+        "Konstitutsiya",
+        "SSSR"
+      ],
+      "image_urls": [
+        {
+          "keyword": "I Qurultay",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=I%20Qurultay&go=Go"
+        },
+        {
+          "keyword": "1925",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1925&go=Go"
+        },
+        {
+          "keyword": "Konstitutsiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Konstitutsiya&go=Go"
+        },
+        {
+          "keyword": "SSSR",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=SSSR&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Chegaralashning Natijalari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "O'rta Osiyoda milliy respublikalar yaratildi",
+        "Har bir xalq o'z milliy davlatchiligiga ega bo'ldi",
+        "Milliy til va madaniyat rivojlanish imkoniyati",
+        "Milliy kadrlar tayyorlandi",
+        "Ammo respublikalar to'liq mustaqil emas edi",
+        "Moskva markaziy nazorati saqlanib qoldi",
+        "Ba'zi muammolar hal qilinmadi"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Tarixiy Ahamiyat",
+      "quote_text": "Milliy-hududiy chegaralash O'rta Osiyoda milliy davlatchilik shakllanishining muhim bosqichi bo'ldi.",
+      "quote_author": "O'zbekiston tarixi",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "1924-yilda O'rta Osiyoda milliy-hududiy chegaralash o'tkazildi",
+        "O'zbek SSR, Turkman SSR va boshqa milliy respublikalar yaratildi",
+        "O'zSSR 1924-yil 27-oktyabrda rasmiy e'lon qilindi",
+        "Bu o'zbek xalqining milliy davlatchiligining rasmiy e'tirof etilishi edi",
+        "Ammo jarayon ba'zi muammolar va ziddiyatlarni ham keltirib chiqardi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

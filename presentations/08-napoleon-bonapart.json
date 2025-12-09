@@ -1,0 +1,344 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "Jahon tarixi",
+    "topic": "Napoleon Bonapart va Birinchi Imperiya",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Napoleon Bonapart",
+      "subtitle": "Birinchi Imperiya Davrida Fransiya (1804-1814/1815)",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "Jahon tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#141E30",
+          "#243B55"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Napoleonning hokimiyatga kelishi",
+        "Birinchi imperiyaning e'lon qilinishi",
+        "Ichki islohotlar va Napoleon kodeksi",
+        "Napoleon urushlar va Yevropa istilosi",
+        "Imperiyaning cho'qqisi va inqirozi",
+        "Qulash va tarixiy ahamiyat"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Napoleon Bonapart (1769-1821)",
+      "content_type": "PARAGRAPH",
+      "content": "Napoleon Bonapart - Korsika orolida tug'ilgan, Fransiya imperatori, buyuk sarkarda va davlat arbobi. Harbiy maktabni tugatib, inqilob davrida tez ko'tarildi. 1799-yilda davlat to'ntarishini amalga oshirib, Birinchi konsul bo'ldi. 1804-yilda o'zini imperator deb e'lon qildi. Yevropa tarixini o'zgartirgan, ko'plab islohotlar amalga oshirgan, ammo oxir-oqibat mag'lubiyatga uchragan. Uning ta'siri bugungi kungacha seziladi.",
+      "keywords": [
+        "Napoleon",
+        "Imperator",
+        "Korsika",
+        "1769-1821"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Napoleon",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Napoleon&go=Go"
+        },
+        {
+          "keyword": "Imperator",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Imperator&go=Go"
+        },
+        {
+          "keyword": "Korsika",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Korsika&go=Go"
+        },
+        {
+          "keyword": "1769-1821",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1769-1821&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "title": "Napoleonning Siyosiy Martabasi",
+      "timeline_items": [
+        {
+          "year": "1795",
+          "event": "Parij qo'zg'olonini bostirib, mashhur bo'ldi"
+        },
+        {
+          "year": "1796-1797",
+          "event": "Italiya kampaniyasi - harbiy shon-shuhrat"
+        },
+        {
+          "year": "1799",
+          "event": "18-Bryumer to'ntarishi - Birinchi konsul"
+        },
+        {
+          "year": "1802",
+          "event": "Umrbod konsul"
+        },
+        {
+          "year": "1804",
+          "event": "Fransiya imperatori"
+        },
+        {
+          "year": "1814/1815",
+          "event": "Taxtdan ag'darildi va surgun qilindi"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "18-Bryumer To'ntarishi (1799)",
+      "content_type": "PARAGRAPH",
+      "content": "1799-yil 9-noyabr (18-Bryumer) kuni Napoleon harbiy to'ntarishni amalga oshirdi. Direktoria hukumati ag'darildi. Napoleon, Sieyes va Dyuko uch konsul bo'ldilar, ammo Napoleon Birinchi konsul sifatida haqiqiy hokimiyatga ega bo'ldi. 1802-yilda o'zini umrbod konsul deb e'lon qildi. 1804-yilda esa xalq ovozi bilan imperator unvonini oldi. Bu Fransiya inqilobi yakunining boshlanishi edi.",
+      "keywords": [
+        "18-Bryumer",
+        "1799",
+        "To'ntarish",
+        "Konsul"
+      ],
+      "image_urls": [
+        {
+          "keyword": "18-Bryumer",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=18-Bryumer&go=Go"
+        },
+        {
+          "keyword": "1799",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1799&go=Go"
+        },
+        {
+          "keyword": "To'ntarish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=To%27ntarish&go=Go"
+        },
+        {
+          "keyword": "Konsul",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Konsul&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Birinchi Imperiya (1804-1814)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1804-yil 2-dekabrda Napoleon o'zini imperator deb tojladi",
+        "Toj marosimi Notr-Dam soborida bo'lib o'tdi",
+        "Papa Rim VII ishtirok etdi, ammo Napoleon o'zi tojni kiydi",
+        "Imperator unvoni irsiy bo'ldi",
+        "Yangi zodagonlar tabaqa yaratildi",
+        "Markazlashgan va kuchli davlat tuzildi",
+        "Fransiya Yevropaning eng kuchli davlatiga aylandi"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Napoleon Kodeksi (1804)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Fuqarolik kodeksi - zamonaviy huquq tizimining asosi",
+        "Qonun oldida barcha fuqarolar tengligi",
+        "Mulk huquqining himoyasi",
+        "Diniy erkinlik",
+        "Feodal imtiyozlarning bekor qilinishi",
+        "Oila va nikoh qonunlari",
+        "Ko'plab mamlakatlar uchun namuna bo'ldi"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Ichki Islohotlar",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Markazlashgan boshqaruv tizimi",
+        "Fransiya banki tashkil etildi (1800)",
+        "Yagona pul birligi - frank",
+        "Ta'lim tizimi isloh qilindi - litsey va universitetlar",
+        "Yo'llar va ko'priklar qurildi",
+        "Soliq tizimi tartibga solinди",
+        "Cherkov bilan kelishuv (Konkordat, 1801)"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TIMELINE",
+      "title": "Napoleon Urushlarining Asosiy Janglari",
+      "timeline_items": [
+        {
+          "year": "1805",
+          "event": "Austerlis jangi - 'Uch imperator jangi' g'alabasi"
+        },
+        {
+          "year": "1806",
+          "event": "Yena va Auershtadt - Prussiyani mag'lub etdi"
+        },
+        {
+          "year": "1807",
+          "event": "Fridland - Rossiya bilan sulh"
+        },
+        {
+          "year": "1809",
+          "event": "Vagram - Avstriyani mag'lub etdi"
+        },
+        {
+          "year": "1812",
+          "event": "Rossiya kampaniyasi - fojiali mag'lubiyat"
+        },
+        {
+          "year": "1813",
+          "event": "Leypsig - 'Xalqlar jangi' mag'lubiyati"
+        }
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Austerlis Jangi (1805) - Eng Buyuk G'alaba",
+      "content_type": "PARAGRAPH",
+      "content": "1805-yil 2-dekabrda Austerlis yaqinida (hozirgi Chexiya) Napoleon Rossiya va Avstriya qo'shma armiyasini tor-mor etdi. Bu jang 'Uch imperator jangi' deb ataladi - Napoleon, Aleksandr I (Rossiya) va Fransis II (Avstriya) ishtirok etdi. Napoleon 73,000 askar bilan 85,000 qo'shma armiyani mag'lub etdi. Bu Napoleonning eng buyuk harbiy g'alabasi hisoblanadi. Natijada Uchinchi koalitsiya parchalanди.",
+      "keywords": [
+        "Austerlis",
+        "1805",
+        "Uch imperator",
+        "G'alaba"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Austerlis",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Austerlis&go=Go"
+        },
+        {
+          "keyword": "1805",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1805&go=Go"
+        },
+        {
+          "keyword": "Uch imperator",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Uch%20imperator&go=Go"
+        },
+        {
+          "keyword": "G'alaba",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=G%27alaba&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "COMPARISON",
+      "title": "Napoleonning Cho'qqisi va Qulashi",
+      "left_title": "Cho'qqi (1807-1810)",
+      "left_points": [
+        "Yevropaning ko'p qismini nazorat qildi",
+        "Kontinental blokadasini joriy etdi",
+        "Oila a'zolarini qirol qildi",
+        "Avstriya imperatorining qiziga uylandi",
+        "Fransiya imperiyasi eng katta"
+      ],
+      "right_title": "Qulash (1812-1815)",
+      "right_points": [
+        "Rossiya kampaniyasi mag'lubiyati",
+        "Yevropa koalitsiyasi kuchaydi",
+        "Leypsig jangida yengildi",
+        "Parij bosib olindi",
+        "Elba oroliga surgun qilindi"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Rossiya Kampaniyasi (1812) - Fojia",
+      "content_type": "PARAGRAPH",
+      "content": "1812-yilda Napoleon 600,000 kishilik 'Buyuk armiya' bilan Rossiyaga bostirib kirdi. Rossiyalar chekinish taktikasini qo'lladilar, hamma narsani yoqib ketishdi. Napoleon Moskvani egalladi, ammo shahar yonib ketgan edi. Qish boshlanди, oziq-ovqat yo'q, Napoleon chekinishga majbur bo'ldi. Sovuq, ochlik va rossiyalarning hujumlari tufayli armiyaning 90% halok bo'ldi. Faqat 30,000 kishi qaytib keldi. Bu Napoleonning boshlanishi oxiri edi.",
+      "keywords": [
+        "Rossiya",
+        "1812",
+        "Moskva",
+        "Mag'lubiyat"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Rossiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Rossiya&go=Go"
+        },
+        {
+          "keyword": "1812",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1812&go=Go"
+        },
+        {
+          "keyword": "Moskva",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Moskva&go=Go"
+        },
+        {
+          "keyword": "Mag'lubiyat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Mag%27lubiyat&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Yuz Kun va Vaterlo (1815)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1814-yilda Napoleon Elba oroliga surgun qilindi",
+        "1815-yil martda Fransiyaga qaytdi",
+        "Xalq va armiya uni qo'llab-quvvatladi",
+        "Lyudovik XVIII qochib ketdi",
+        "Napoleon yana imperator bo'ldi - 'Yuz kun'",
+        "1815-yil 18-iyunda Vaterlo jangida mag'lub bo'ldi",
+        "Sent-Yelena oroliga abadiy surgun qilindi"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Napoleonning Tarixiy Merosi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Napoleon kodeksi - zamonaviy huquq tizimi asosi",
+        "Milliy davlatlar g'oyasini tarqatdi",
+        "Feodalizm qoldiqlarini yo'q qildi",
+        "Ta'lim va ma'muriyat tizimlarini modernizatsiya qildi",
+        "Yevropaning siyosiy xaritasini o'zgartirdi",
+        "Harbiy san'atni yangi bosqichga olib chiqdi",
+        "Milliy ozodlik harakatlariga ilhom berdi"
+      ]
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "Napoleon Bonapart Fransiya tarixidagi eng ta'sirli shaxslardan biri",
+        "Birinchi imperiya (1804-1814) Fransiyani Yevropa hegemoniga aylantirdi",
+        "Ichki islohotlar, ayniqsa Napoleon kodeksi, uzoq muddatli ta'sir ko'rsatdi",
+        "Rossiya kampaniyasi (1812) imperiyaning qulashiga olib keldi",
+        "Napoleonning merosi bugungi kungacha Yevropa va dunyoga ta'sir qilmoqda"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

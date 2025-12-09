@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "Jahon tarixi",
+    "topic": "Angliyada Burjua Inqilobi Uchun Zamin Yaratilishi",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Angliyada Burjua Inqilobi",
+      "subtitle": "Inqilob Uchun Zamin Yaratilishi va Tayyorgarlik",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "Jahon tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#1A237E",
+          "#283593",
+          "#3F51B5"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "XVI-XVII asrlarda Angliyaning iqtisodiy rivojlanishi",
+        "Ijtimoiy sinflarning o'zgarishi",
+        "Styuartlar sulolasi va absolyutizm",
+        "Diniy qarama-qarshiliklar",
+        "Parlamentning roli va qirol bilan to'qnashuvi",
+        "Inqilob arafasidagi vaziyat"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "XVI-XVII Asrlarda Angliya Iqtisodiyoti",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Jun ishlab chiqarish va to'qimachilik rivojlanishi",
+        "Enklojer harakati - dehqonlarni yerdan haydash",
+        "Savdo va dengiz flotining kuchayishi",
+        "Manufakturalarning paydo bo'lishi",
+        "Yangi burjuaziya sinfining shakllanishi",
+        "Mustamlakalardan boylik oqimi",
+        "Kapitalistik munosabatlarning rivojlanishi"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Enklojer - Yer Muammosi",
+      "content_type": "PARAGRAPH",
+      "content": "Enklojer (inglizcha 'enclosure' - to'sish) - XVI-XVII asrlarda Angliyada dehqon yerlarini to'sib, qo'y boqish uchun yaylovlarga aylantirish jarayoni. Jun narxining oshishi tufayli zodagonlar dehqonlarni yerlaridan haydab, qo'y boqishni boshlashdi. 'Qo'ylar odamlarni yeb qo'ydi' degan mashhur ibora shu davrga tegishli. Minglab dehqonlar uysiz qolib, shaharlarga oqib keldi va arzon ishchi kuchiga aylandi.",
+      "keywords": [
+        "Enklojer",
+        "Qo'y",
+        "Dehqonlar",
+        "Jun"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Enklojer",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Enklojer&go=Go"
+        },
+        {
+          "keyword": "Qo'y",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qo%27y&go=Go"
+        },
+        {
+          "keyword": "Dehqonlar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Dehqonlar&go=Go"
+        },
+        {
+          "keyword": "Jun",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Jun&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Yangi Ijtimoiy Sinflar",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Burjuaziya - savdogarlar, manufaktura egalari",
+        "Yangi dvoryanlar (djentri) - kapitalistik usulda ishlaydigan zodagonlar",
+        "Yomenlər - boy dehqonlar",
+        "Ishsiz va yersiz dehqonlar - kelajakdagi ishchilar",
+        "Eski feodal zodagonlar - qirolni qo'llab-quvvatlovchilar",
+        "Sinfiy qarama-qarshiliklarning kuchayishi"
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TIMELINE",
+      "title": "Styuartlar Sulolasi Davrida Asosiy Voqealar",
+      "timeline_items": [
+        {
+          "year": "1603",
+          "event": "Yakov I taxtga o'tirdi - Styuartlar sulolasi boshlandi"
+        },
+        {
+          "year": "1625",
+          "event": "Karl I hukmronligi boshlandi"
+        },
+        {
+          "year": "1628",
+          "event": "Huquqlar petitsiyasi qabul qilindi"
+        },
+        {
+          "year": "1629-1640",
+          "event": "Karl I parlamentsiz boshqarish davri"
+        },
+        {
+          "year": "1640",
+          "event": "Uzoq parlament chaqirildi"
+        }
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Styuartlar va Absolyutizm",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Yakov I (1603-1625) - 'qirollarning ilohiy huquqi' nazariyasi",
+        "Karl I (1625-1649) - parlamentga qarshi kurash",
+        "Parlamentsiz boshqarish urinishlari",
+        "Yangi soliqlar joriy etish",
+        "Qirolning cheksiz hokimiyatga intilishi",
+        "Burjuaziya va parlamentning qarshiligi",
+        "Konstitutsiyaviy mojaroning kuchayishi"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "COMPARISON",
+      "title": "Qirol va Parlament Qarama-Qarshiligi",
+      "left_title": "Qirol Karl I",
+      "left_points": [
+        "Absolyut hokimiyat istagі",
+        "Parlamentsiz boshqarish",
+        "Yangi soliqlar joriy etish",
+        "Anglikan cherkovini qo'llab-quvvatlash",
+        "Eski feodal zodagonlarga tayanish"
+      ],
+      "right_title": "Parlament",
+      "right_points": [
+        "Qirol hokimiyatini cheklash",
+        "Qonun chiqarish huquqi",
+        "Soliqlarni tasdiqlash huquqi",
+        "Puritanlarni qo'llab-quvvatlash",
+        "Burjuaziya va djentrining manfaatlari"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Diniy Qarama-Qarshiliklar",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Anglikan cherkovi - rasmiy cherkov, qirol boshchiligida",
+        "Puritanlar - radikal protestantlar, cherkovni isloh qilish tarafdorlari",
+        "Katoliklar - ozchilik, quvg'inga uchragan",
+        "Puritanlar burjuaziya va djentri orasida keng tarqalgan",
+        "Diniy masala siyosiy kurashning bir qismi",
+        "Karl I puritanlarga qarshi bosim o'tkazdi"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Huquqlar Petitsiyasi (1628)",
+      "content_type": "PARAGRAPH",
+      "content": "1628-yilda parlament Karl I ga Huquqlar petitsiyasini taqdim etdi. Bu hujjat qirolning hokimiyatini cheklashga qaratilgan edi. Petitsiya parlamentning roziligisiz soliq yig'ishni, harbiy holat e'lon qilishni va odamlarni o'zboshimchalik bilan qamoqqa olishni man etdi. Karl I majburan imzoladi, ammo keyinchalik bu shartlarga rioya qilmadi. Bu mojaro inqilobning yaqinlashayotganini ko'rsatdi.",
+      "keywords": [
+        "Petitsiya",
+        "1628",
+        "Parlament",
+        "Huquqlar"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Petitsiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Petitsiya&go=Go"
+        },
+        {
+          "keyword": "1628",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1628&go=Go"
+        },
+        {
+          "keyword": "Parlament",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Parlament&go=Go"
+        },
+        {
+          "keyword": "Huquqlar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Huquqlar&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Parlamentsiz Boshqarish (1629-1640)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Karl I parlamentni tarqatdi (1629)",
+        "11 yil davomida parlamentsiz boshqardi",
+        "Qadimgi soliqlarni qayta joriy etdi",
+        "Puritanlarga qarshі qatag'on kuchaydi",
+        "Xalq noroziligi ortdi",
+        "Shotlandiya bilan urush moliyaviy inqirozga olib keldi",
+        "Karl I majburan parlamentni chaqirdi (1640)"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Shotlandiya Qo'zg'oloni va Uning Ahamiyati",
+      "content_type": "PARAGRAPH",
+      "content": "1637-yilda Karl I Shotlandiyada anglikan ibodat tartibini joriy etishga urinib, shotlandiyalik presviterianlarda qo'zg'olon keltirib chiqardi. 1639-1640 yillarda Shotlandiya bilan urush boshlandi. Qirolning moliyaviy ahvoli yomon bo'lgani uchun urush uchun pul kerak edi. Faqat parlament yangi soliqlarni tasdiqlashi mumkin edi. Shu sababli Karl I 1640-yilda parlamentni chaqirishga majbur bo'ldi. Bu Uzoq parlament deb ataladi va inqilobning boshlanishi hisoblanadi.",
+      "keywords": [
+        "Shotlandiya",
+        "1640",
+        "Uzoq parlament"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Shotlandiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Shotlandiya&go=Go"
+        },
+        {
+          "keyword": "1640",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1640&go=Go"
+        },
+        {
+          "keyword": "Uzoq parlament",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Uzoq%20parlament&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Inqilob Arafasidagi Vaziyat",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Iqtisodiy: kapitalizm rivojlanmoqda, feodalizm to'siq bo'lmoqda",
+        "Ijtimoiy: burjuaziya va djentri kuchaymoqda",
+        "Siyosiy: qirol va parlament o'rtasida keskin mojaro",
+        "Diniy: puritanlar va anglikanlar qarama-qarshiligi",
+        "Xalq orasida norozilik kuchaymoqda",
+        "Moliyaviy inqiroz va urush",
+        "Inqilob muqarrar bo'lib qoldi"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Tarixchilarning Bahosi",
+      "quote_text": "Angliya inqilobi tasodifiy voqea emas, balki uzoq tarixiy jarayonning natijasi edi.",
+      "quote_author": "Zamonaviy tarixchilar xulosasi",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "XVI-XVII asrlarda Angliyada kapitalizm rivojlanib, yangi ijtimoiy sinflar shakllandi",
+        "Styuartlar sulolasi absolyutizm o'rnatishga urinib, parlament bilan to'qnashdi",
+        "Iqtisodiy, ijtimoiy, siyosiy va diniy qarama-qarshiliklar to'plandi",
+        "1640-yilda Uzoq parlamentning chaqirilishi inqilob boshlanishini anglatdi",
+        "Burjua inqilobi uchun barcha sharoitlar yaratilgan edi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

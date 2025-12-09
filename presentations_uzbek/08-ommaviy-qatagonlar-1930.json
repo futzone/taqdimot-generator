@@ -1,0 +1,337 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "O'zbekiston tarixi",
+    "topic": "1930-Yillarda Ommaviy Qatag'onlar va O'zbekistonga Ta'siri",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "1930-Yillarda Ommaviy Qatag'onlar",
+      "subtitle": "O'zbekistonda Qora Kunlar (1930-1938)",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "O'zbekiston tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#212121",
+          "#424242",
+          "#616161"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Qatag'onlarning sabablari",
+        "Stalin repressiyalari davri",
+        "O'zbekistonda qatag'onlar bosqichlari",
+        "Milliy ziyolilar va rahbarlar qurbonlari",
+        "Xalq orasida qatag'onlar",
+        "Qatag'onlarning oqibatlari"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Qatag'onlarning Sabablari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Stalin shaxsiy hokimiyatini mustahkamlash",
+        "Har qanday qarshilikni yo'q qilish",
+        "Milliy harakatlarni bosish",
+        "Partiya va davlatda raqiblardan qutilish",
+        "Xalqni qo'rquv ostida ushlab turish",
+        "Iqtisodiy muammolar uchun 'ayb'dorlar topish",
+        "'Xalq dushmanlari' konsepsiyasi"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "title": "Qatag'onlar Xronologiyasi",
+      "timeline_items": [
+        {
+          "year": "1929-1932",
+          "event": "Kuloklar va 'burjua millatchilarga' qarshi"
+        },
+        {
+          "year": "1933-1934",
+          "event": "Partiya tozalash kampaniyasi"
+        },
+        {
+          "year": "1936-1938",
+          "event": "Buyuk terror - eng qonli davr"
+        },
+        {
+          "year": "1937",
+          "event": "Fayzulla Xo'jayev va Akmal Ikromov hibsga olindi"
+        },
+        {
+          "year": "1938",
+          "event": "Qatag'onlar cho'qqisi"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Stalin Repressiyalari",
+      "content_type": "PARAGRAPH",
+      "content": "1930-yillarda Sovet Ittifoqida Stalin shaxsiy diktaturasini o'rnatdi. U har qanday qarshilik va tanqidni yo'q qilish uchun ommaviy qatag'onlarni boshladi. 'Xalq dushmanlari', 'trotsistlar', 'millatchillar', 'shpionlar' deb ayblanganlar hibsga olindi va qatl qilindi. Butun SSSR bo'ylab millionlab odam qurbon bo'ldi. O'zbekiston ham bu fojiali jarayondan chetda qolmadi. Respublikaning eng yaxshi ziyolilari, rahbarlari va oddiy fuqarolari qatag'onga uchradi.",
+      "keywords": [
+        "Stalin",
+        "Repressiya",
+        "1930-yillar",
+        "Terror"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Stalin",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Stalin&go=Go"
+        },
+        {
+          "keyword": "Repressiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Repressiya&go=Go"
+        },
+        {
+          "keyword": "1930-yillar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1930-yillar&go=Go"
+        },
+        {
+          "keyword": "Terror",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Terror&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Milliy Ziyolilar Qurbonlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Fayzulla Xo'jayev - O'zSSR rahbari (1938-da qatl qilindi)",
+        "Akmal Ikromov - partiya rahbari (1938-da qatl qilindi)",
+        "Abdulla Qodiriy - yozuvchi (1938-da qatl qilindi)",
+        "Cho'lpon (Abdulhamid Sulaymon o'g'li) - shoir (1938-da qatl qilindi)",
+        "Fitrat - olim va yozuvchi (1938-da qatl qilindi)",
+        "Minglab boshqa ziyolilar, olimlar, yozuvchilar",
+        "O'zbek madaniyati va ilm-faniga katta zarba"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Fayzulla Xo'jayev (1896-1938)",
+      "content_type": "PARAGRAPH",
+      "content": "Fayzulla Xo'jayev - O'zSSRning birinchi rahbari, jadid harakatining faol a'zosi. 1920-yildan O'zbekiston rahbarligida. Respublika qurilishi va rivojlanishida katta hissa qo'shdi. Ammo 1937-yilda 'millatchil' va 'xalq dushmani' deb ayblanib hibsga olindi. 1938-yil martda Moskvada sud qilindi va o'sha yili qatl qilindi. 1966-yilda oqlandi. Uning xotirasi bugungi kunda hurmat bilan eslanadi.",
+      "keywords": [
+        "Xo'jayev",
+        "Rahbar",
+        "Qatag'on",
+        "Oqlandi"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Xo'jayev",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Xo%27jayev&go=Go"
+        },
+        {
+          "keyword": "Rahbar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Rahbar&go=Go"
+        },
+        {
+          "keyword": "Qatag'on",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qatag%27on&go=Go"
+        },
+        {
+          "keyword": "Oqlandi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Oqlandi&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Abdulla Qodiriy (1894-1938)",
+      "content_type": "PARAGRAPH",
+      "content": "Abdulla Qodiriy - o'zbek adabiyotining buyuk yozuvchisi, 'O'tkan kunlar' va 'Mehrobdan chayon' romanlarining muallifi. Jadidchilik harakatida ishtirok etgan. O'zbek milliy adabiyotini rivojlantirishda katta hissa qo'shgan. 1937-yilda 'millatchil' va 'panturkist' deb ayblanib hibsga olindi. 1938-yil 4-oktyabrda otib o'ldirildi. 1957-yilda oqlandi. Uning asarlari o'zbek adabiyotining durdonalari hisoblanadi.",
+      "keywords": [
+        "Qodiriy",
+        "Yozuvchi",
+        "O'tkan kunlar",
+        "Qatag'on"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Qodiriy",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qodiriy&go=Go"
+        },
+        {
+          "keyword": "Yozuvchi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Yozuvchi&go=Go"
+        },
+        {
+          "keyword": "O'tkan kunlar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=O%27tkan%20kunlar&go=Go"
+        },
+        {
+          "keyword": "Qatag'on",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qatag%27on&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "COMPARISON",
+      "title": "Qatag'on Qurbonlari",
+      "left_title": "Ziyolilar va rahbarlar",
+      "left_points": [
+        "Davlat va partiya rahbarlari",
+        "Yozuvchi va shoirlar",
+        "Olim va o'qituvchilar",
+        "Diniy arboblar",
+        "San'atkorlar"
+      ],
+      "right_title": "Oddiy fuqarolar",
+      "right_points": [
+        "Kuloklar va boy dehqonlar",
+        "Savdogarlar va hunarmandlar",
+        "Harbiy xizmatchilar",
+        "Partiya a'zolari",
+        "Ularning oila a'zolari"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Qatag'onlar Usullari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Tunda hibsga olish - NKVD operatsiyalari",
+        "Soxta ayblovlar va majburiy iqrorliklar",
+        "Qiynoqlar va zo'ravonlik",
+        "Sud jarayonlari rasmiy xarakterda",
+        "O'lim jazosi yoki uzoq muddatli qamoq",
+        "Oilalar ham ta'qibga uchradi",
+        "Mulk musodara qilindi"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Xalq Orasida Qatag'onlar",
+      "content_type": "PARAGRAPH",
+      "content": "Qatag'onlar faqat ziyolilar va rahbarlarga qarshi emas edi. Oddiy xalq ham qurbon bo'ldi. Kuloklar va ularning oilalari Sibir va Qozog'istonga surgun qilindi. 'Shubhali' deb hisoblangan odamlar hibsga olindi. Diniy arboblar qatag'onga uchradi. Masjidlar yopildi. Hatto oddiy dehqonlar ham 'sabotaj' yoki 'tashviqot' aybida jazolandi. Xalq qo'rquv va noaniqlik ichida yashadi. Hech kim o'zini xavfsiz his qilmadi.",
+      "keywords": [
+        "Xalq",
+        "Surgun",
+        "Qo'rquv",
+        "Jazolash"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Xalq",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Xalq&go=Go"
+        },
+        {
+          "keyword": "Surgun",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Surgun&go=Go"
+        },
+        {
+          "keyword": "Qo'rquv",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qo%27rquv&go=Go"
+        },
+        {
+          "keyword": "Jazolash",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Jazolash&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Qatag'onlarning O'zbekistonga Ta'siri",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Minglab eng yaxshi ziyolilar yo'qotildi",
+        "Milliy madaniyat va ilm-fan rivojlanishi to'xtatildi",
+        "Xalq orasida qo'rquv va ishonchsizlik",
+        "Ijtimoiy va ma'naviy inqiroz",
+        "Iqtisodiy rivojlanishga salbiy ta'sir",
+        "Milliy o'zligini yo'qotish xavfi",
+        "Uzoq muddatli salbiy oqibatlar"
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Qatag'onlarning Tugatilishi va Oqlash",
+      "content_type": "PARAGRAPH",
+      "content": "1938-yil oxiridan qatag'onlar bosqichma-bosqich kamaydi. 1953-yilda Stalinning o'limidan keyin jarayon to'xtadi. 1956-yilda XX partiya s'ezdida Xrushchev Stalin shaxsiy kultini tanqid qildi. Qurbonlarni oqlash jarayoni boshlandi. 1950-1960-yillarda ko'plab odamlar oqlandi. Ammo to'liq haqiqat faqat 1980-yillarning oxirida ma'lum bo'ldi. Bugungi kunda qatag'on qurbonlari xotirasi hurmat bilan eslanadi.",
+      "keywords": [
+        "Tugatilish",
+        "Oqlash",
+        "Xrushchev",
+        "Xotira"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Tugatilish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Tugatilish&go=Go"
+        },
+        {
+          "keyword": "Oqlash",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Oqlash&go=Go"
+        },
+        {
+          "keyword": "Xrushchev",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Xrushchev&go=Go"
+        },
+        {
+          "keyword": "Xotira",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Xotira&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Qatag'onlar Haqida",
+      "quote_text": "1930-yillar qatag'onlari O'zbekiston tarixidagi eng qora sahifalardan biri. Biz bu fojiani unutmasligimiz va takrorlanishiga yo'l qo'ymasligimiz kerak.",
+      "quote_author": "O'zbekiston Respublikasi Prezidenti",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "1930-yillarda O'zbekistonda ommaviy qatag'onlar bo'ldi",
+        "Minglab ziyoli, rahbar va oddiy fuqarolar qurbon bo'ldi",
+        "Fayzulla Xo'jayev, Abdulla Qodiriy va boshqalar qatl qilindi",
+        "Bu O'zbekiston madaniyati va ilm-faniga katta zarba bo'ldi",
+        "Qurbonlar keyinchalik oqlandi va ularning xotirasi hurmat bilan eslanadi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

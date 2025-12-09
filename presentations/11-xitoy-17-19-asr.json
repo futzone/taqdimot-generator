@@ -1,0 +1,311 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "Jahon tarixi",
+    "topic": "XVII-XIX Asr I Yarmida Xitoyning Siyosati va Iqtisodiy Ahvoli",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Xitoy: Sin va Qing Sulolalari",
+      "subtitle": "XVII-XIX Asr I Yarmi: Siyosat va Iqtisodiyot",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "Jahon tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#8B0000",
+          "#B22222",
+          "#DC143C"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Sin sulolasining qulashi va Qing sulolasining o'rnatilishi",
+        "Qing sulolasi davrida Xitoyning siyosiy tuzumi",
+        "XVII-XVIII asrlarda iqtisodiy rivojlanish",
+        "Yopiq eshiklar siyosati",
+        "XIX asr boshida Xitoyning ahvoli",
+        "G'arb bilan birinchi to'qnashuvlar"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Sin Sulolasidan Qing Sulolasiga O'tish",
+      "content_type": "PARAGRAPH",
+      "content": "XVII asr boshida Sin sulolasi (1368-1644) inqirozga tushdi. Korruptsiya, dehqon qo'zg'olonlari va moliyaviy muammolar kuchaydi. 1644-yilda dehqon qo'zg'olonchilari Pekinga bostirib kirishdi. Shu paytda shimoldan manchjurlar (Qing sulolasi) Xitoyga bostirib kirib, hokimiyatni qo'lga kiritdilar. Qing sulolasi (1644-1912) Xitoyning oxirgi imperator sulolasi bo'ldi. Manchjurlar xitoyliklarni bosib oldi, ammo xitoy madaniyati va boshqaruv tizimini saqlab qoldi.",
+      "keywords": [
+        "Sin",
+        "Qing",
+        "1644",
+        "Manchjurlar"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Sin",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Sin&go=Go"
+        },
+        {
+          "keyword": "Qing",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qing&go=Go"
+        },
+        {
+          "keyword": "1644",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1644&go=Go"
+        },
+        {
+          "keyword": "Manchjurlar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Manchjurlar&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "title": "Qing Sulolasi Tarixidan Muhim Sanalar",
+      "timeline_items": [
+        {
+          "year": "1644",
+          "event": "Qing sulolasi hokimiyatni qo'lga kiritdi"
+        },
+        {
+          "year": "1661-1722",
+          "event": "Kangxi imperatori - oltin davr"
+        },
+        {
+          "year": "1735-1796",
+          "event": "Qianlong imperatori - cho'qqi"
+        },
+        {
+          "year": "1839-1842",
+          "event": "Birinchi afyun urushi"
+        },
+        {
+          "year": "1850-1864",
+          "event": "Tayping qo'zg'oloni"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Qing Sulolasi Siyosiy Tuzumi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Absolyut monarxiya - imperator cheksiz hokimiyat",
+        "Markazlashgan byurokratik boshqaruv",
+        "Konfutsiychilik - rasmiy ideologiya",
+        "Imtihon tizimi - davlat xizmatiga kirish",
+        "Manchjurlar hukmron sinf, ammo xitoylilar ko'pchilik",
+        "Xitoylilar manchjur kiyimi va soch turmagi majburiyati",
+        "Qat'iy ijtimoiy ierarxiya"
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Kangxi Imperatori (1661-1722)",
+      "content_type": "PARAGRAPH",
+      "content": "Kangxi - Qing sulolasining eng buyuk imperatorlaridan biri, 61 yil hukmronlik qildi. U Xitoyni birlashtirdi, Tayvan, Tibet va Mongoliyani bosib oldi. Ilm-fan va san'atni qo'llab-quvvatladi, katta ensiklopediyalar yaratildi. Iqtisodiyot gullab-yashnadi, aholi o'sdi. Yevropa missionerlari bilan muloqot qildi, ammo xitoy madaniyatini himoya qildi. Uning davri Qing sulolasining oltin davri hisoblanadi.",
+      "keywords": [
+        "Kangxi",
+        "1661-1722",
+        "Oltin davr"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Kangxi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Kangxi&go=Go"
+        },
+        {
+          "keyword": "1661-1722",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1661-1722&go=Go"
+        },
+        {
+          "keyword": "Oltin davr",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Oltin%20davr&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "XVII-XVIII Asrlarda Iqtisodiy Rivojlanish",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Qishloq xo'jaligi: guruch, bug'doy, paxta ishlab chiqarish o'sdi",
+        "Aholi keskin oshdi: 100 milliondan 300 millionga (XVIII asr)",
+        "Hunarmandchilik rivojlandi: chinni, ipak, choy",
+        "Ichki savdo faol bo'ldi",
+        "Tashqi savdo cheklangan - faqat Kanton porti orqali",
+        "Xitoy jahonning eng boy mamlakati edi",
+        "Ammo texnologik jihatdan orqada qola boshladi"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Yopiq Eshiklar Siyosati",
+      "content_type": "PARAGRAPH",
+      "content": "Qing hukumati 'yopiq eshiklar' siyosatini yuritdi - tashqi dunyo bilan aloqalarni cheklash. Xitoy o'zini dunyoning markazi va eng yuksak sivilizatsiya deb hisobladi. Chet elliklar 'barbarlar' deb qaraldi. Tashqi savdo faqat Kanton shahrida, nazorat ostida ruxsat etildi. Missionerlar cheklandi. Bu siyosat Xitoyni izolyatsiya qildi va zamonaviy texnologiyadan mahrum qildi. XIX asrda bu zaiflik sababiga aylandi.",
+      "keywords": [
+        "Yopiq eshiklar",
+        "Izolyatsiya",
+        "Kanton"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Yopiq eshiklar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Yopiq%20eshiklar&go=Go"
+        },
+        {
+          "keyword": "Izolyatsiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Izolyatsiya&go=Go"
+        },
+        {
+          "keyword": "Kanton",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Kanton&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "COMPARISON",
+      "title": "Xitoy va Yevropa: XVIII Asr Oxiri",
+      "left_title": "Xitoy",
+      "left_points": [
+        "Eng katta aholi va iqtisodiyot",
+        "An'anaviy qishloq xo'jaligi",
+        "Yopiq va izolyatsiya qilingan",
+        "Texnologik jihatdan turg'un",
+        "Konfutsiychilik ideologiyasi"
+      ],
+      "right_title": "Yevropa",
+      "right_points": [
+        "Kichikroq, ammo rivojlanayotgan",
+        "Sanoat inqilobi boshlandi",
+        "Ochiq va kengayayotgan",
+        "Texnologik jihatdan oldinda",
+        "Ilmiy inqilob va ma'rifat"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "XIX Asr Boshida Xitoyning Muammolari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Aholi haddan tashqari ko'paydi - yer va resurslar yetishmovchiligi",
+        "Korruptsiya kuchaydi",
+        "Dehqonlar qashshoqlashdi",
+        "Qo'zg'olonlar ko'paydi",
+        "G'arb davlatlari bosim o'tkaza boshladi",
+        "Harbiy texnologiya eskirgan",
+        "Sulola zaiflab, inqiroz yaqinlashdi"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "G'arb bilan Birinchi To'qnashuvlar",
+      "content_type": "PARAGRAPH",
+      "content": "XVIII asr oxiri va XIX asr boshida Angliya va boshqa Yevropa davlatlari Xitoy bilan savdoni kengaytirmoqchi bo'ldilar. Ammo Xitoy cheklangan savdoni saqlab qoldi. Angliyaliklar Xitoydan choy, chinni va ipak sotib olishdi, ammo Xitoy yevropa tovarlariga qiziqmadi. Savdo balansi Xitoy foydasiga edi. Angliyaliklar bu muammoni hal qilish uchun Hindistondan afyun (giyohvand modda) olib kirishni boshlashdi. Bu afyun urushlariga olib keldi.",
+      "keywords": [
+        "G'arb",
+        "Savdo",
+        "Afyun",
+        "To'qnashuv"
+      ],
+      "image_urls": [
+        {
+          "keyword": "G'arb",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=G%27arb&go=Go"
+        },
+        {
+          "keyword": "Savdo",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Savdo&go=Go"
+        },
+        {
+          "keyword": "Afyun",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Afyun&go=Go"
+        },
+        {
+          "keyword": "To'qnashuv",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=To%27qnashuv&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Xitoy Madaniyati va Ilm-Fani",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Konfutsiychilik - ijtimoiy va axloqiy tizim",
+        "Adabiyot va she'riyat gullab-yashnadi",
+        "Chinni va ipak ishlab chiqarish san'ati",
+        "Katta ensiklopediyalar va kitoblar",
+        "Ammo ilmiy tadqiqot cheklangan",
+        "An'anaviy tibbiyot rivojlangan",
+        "Me'morchilik va rassomchilik yuqori darajada"
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Xitoy Jamiyatining Tuzilishi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Imperator - eng yuqori hokimiyat",
+        "Zodagonlar va amaldorlar - hukmron sinf",
+        "Olimlar va imtihon tizimi orqali amaldorlar",
+        "Dehqonlar - aholining 80-90%",
+        "Hunarmandlar va savdogarlar",
+        "Qat'iy ijtimoiy ierarxiya",
+        "Oila va urug' muhim ahamiyatga ega"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Qianlong Imperatorining Javоbi",
+      "quote_text": "Bizning Osmon imperiyasi hamma narsaga ega. Biz sizning mamlakatlaringizning mahsulotlariga muhtoj emasmiz.",
+      "quote_author": "Qianlong imperatori, Angliya elchisiga, 1793",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "XVII asrda Qing sulolasi (manchjurlar) Xitoyda hokimiyatni o'rnatdi",
+        "XVIII asrda Xitoy iqtisodiy jihatdan gullab-yashnadi va aholi ko'paydi",
+        "Yopiq eshiklar siyosati Xitoyni izolyatsiya qildi va zamonaviy rivojlanishdan mahrum qildi",
+        "XIX asr boshida ichki muammolar va G'arb bosimi kuchaydi",
+        "Xitoy inqiroz va katta o'zgarishlar arafasida turardi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

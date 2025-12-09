@@ -1,0 +1,283 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "Jahon tarixi",
+    "topic": "Martin Lyuter va Reformatsiya Harakati",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Martin Lyuter va Reformatsiya",
+      "subtitle": "95 Tezis: Cherkovga Qarshi Inqilob",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "Jahon tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#2C3E50",
+          "#4CA1AF"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "XVI asr boshida cherkovning ahvoli",
+        "Martin Lyuterning hayoti va faoliyati",
+        "95 tezisning mazmuni va ahamiyati",
+        "Reformatsiya harakatining tarqalishi",
+        "Protestantizm va uning yo'nalishlari",
+        "Reformatsiyaning oqibatlari"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "XVI Asr Boshida Katolik Cherkovi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Cherkovning haddan tashqari boyligi va hokimiyati",
+        "Ruhoniylarning axloqsizligi va korruptsiyasi",
+        "Indulgensiyalar (gunohlardan kechirim xatlari) savdosi",
+        "Papa Lev X tomonidan Rim cherkovini qurish uchun pul yig'ish",
+        "Xalqning cherkovga ishonchini yo'qotishi",
+        "Diniy islohotga bo'lgan ehtiyoj kuchayishi"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Martin Lyuter (1483-1546)",
+      "content_type": "PARAGRAPH",
+      "content": "Nemis ilohiyotchisi, ruhoniy va Reformatsiya harakatining asoschisi. Vitenberg universitetida professor bo'lib ishlagan. 1517-yil 31-oktyabrda Vitenberg cherkovining eshigiga 95 ta tezis ilgan. Bu tezislar cherkovning indulgensiyalar savdosini va boshqa suiiste'molliklarini tanqid qilgan. Lyuterning harakati butun Yevropaga tarqalib, diniy va ijtimoiy inqilobga olib keldi.",
+      "keywords": [
+        "Lyuter",
+        "Reformatsiya",
+        "1517",
+        "Vitenberg"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Lyuter",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Lyuter&go=Go"
+        },
+        {
+          "keyword": "Reformatsiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Reformatsiya&go=Go"
+        },
+        {
+          "keyword": "1517",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1517&go=Go"
+        },
+        {
+          "keyword": "Vitenberg",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Vitenberg&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TIMELINE",
+      "title": "Martin Lyuter Hayoti va Faoliyati",
+      "timeline_items": [
+        {
+          "year": "1483",
+          "event": "Germaniyada tug'ildi"
+        },
+        {
+          "year": "1505",
+          "event": "Monastirga kirdi, ruhoniy bo'ldi"
+        },
+        {
+          "year": "1517",
+          "event": "95 tezisni e'lon qildi"
+        },
+        {
+          "year": "1521",
+          "event": "Vorms riychagida sudlandi, quvg'inga uchradi"
+        },
+        {
+          "year": "1534",
+          "event": "Muqaddas Kitobni nemis tiliga tarjima qildi"
+        },
+        {
+          "year": "1546",
+          "event": "Vafot etdi"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "95 Tezisning Asosiy G'oyalari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Indulgensiyalar savdosi Muqaddas Kitobga zid",
+        "Najot faqat imon orqali erishiladi, pul orqali emas",
+        "Papa gunohlarni kechira olmaydi, faqat Xudo kechiradi",
+        "Haqiqiy tavba ichki, ruhiy jarayon",
+        "Cherkovning boyligi kambag'allarga berilishi kerak",
+        "Muqaddas Kitob - yagona diniy manba",
+        "Har bir mo'min Xudo bilan to'g'ridan-to'g'ri muloqot qilishi mumkin"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "QUOTE",
+      "title": "Lyuterning Mashhur Bayonoti",
+      "quote_text": "Men bu yerda turaman, boshqacha qila olmayman. Xudo menga yordam bersin!",
+      "quote_author": "Martin Lyuter, Vorms riychagida, 1521",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "95 Tezisning Tarqalishi",
+      "content_type": "PARAGRAPH",
+      "content": "Lyuterning 95 tezisi bosma texnologiyasi yordamida tezda butun Germaniya va Yevropaga tarqaldi. Ikki hafta ichida Germaniyaning barcha shaharlarida, ikki oy ichida esa butun Yevropada ma'lum bo'ldi. Bu davrda yangi ixtiro qilingan bosma mashinalari tufayli g'oyalar juda tez tarqalardi. Lyuterning tezislari xalq orasida katta qo'llab-quvvatlashga ega bo'ldi.",
+      "keywords": [
+        "Bosma",
+        "Tarqalish",
+        "Xalq qo'llab-quvvatlashi"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Bosma",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Bosma&go=Go"
+        },
+        {
+          "keyword": "Tarqalish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Tarqalish&go=Go"
+        },
+        {
+          "keyword": "Xalq qo'llab-quvvatlashi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Xalq%20qo%27llab-quvvatlashi&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "COMPARISON",
+      "title": "Katoliklik va Protestantizm",
+      "left_title": "Katolik cherkovi",
+      "left_points": [
+        "Papa - cherkovning boshlig'i",
+        "Muqaddas Kitob va an'analar",
+        "7 ta muqaddas marosim",
+        "Ruhoniylar vositachiligi zarur",
+        "Lotin tilida ibodat",
+        "Cherkovning boyligi"
+      ],
+      "right_title": "Protestant cherkovi",
+      "right_points": [
+        "Papa hokimiyatini rad etish",
+        "Faqat Muqaddas Kitob",
+        "2 ta muqaddas marosim",
+        "To'g'ridan-to'g'ri Xudo bilan aloqa",
+        "Milliy tillarda ibodat",
+        "Soddalik va tejamkorlik"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Reformatsiyaning Tarqalishi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Germaniyada tez sur'atda qabul qilindi",
+        "Shveytsariyada Ulrix Tsvingili va Jan Kalvin",
+        "Angliyada Genrix VIII tomonidan qo'llab-quvvatlandi",
+        "Skandinaviya mamlakatlarida rasmiy din bo'ldi",
+        "Fransiyada gugenotlar harakati",
+        "Sharqiy Yevropada cheklangan tarqalish",
+        "Katolik cherkovi Kontr-reformatsiya bilan javob berdi"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Protestantizmning Asosiy Yo'nalishlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Lyuteranizm - Germaniya va Skandinaviyada",
+        "Kalvinizm - Shveytsariya, Gollandiya, Shotlandiyada",
+        "Anglikanizm - Angliyada",
+        "Anabaptizm - radikal reformatorlar",
+        "Prezbiterian - Shotlandiya va Amerika",
+        "Har bir yo'nalish o'ziga xos xususiyatlarga ega"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Lyuterning Boshqa Hissalari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Muqaddas Kitobni nemis tiliga tarjima qildi (1534)",
+        "Nemis adabiy tilining rivojiga katta hissa qo'shdi",
+        "Ko'plab diniy asarlar va maqolalar yozdi",
+        "Ta'lim tizimini isloh qilishni targ'ib qildi",
+        "Cherkov musiqasini rivojlantirdi",
+        "Oilaviy hayotni qo'llab-quvvatladi (o'zi turmush qurdi)"
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Reformatsiyaning Oqibatlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Yevropaning diniy bo'linishi",
+        "Diniy urushlar (O'ttiz yillik urush)",
+        "Milliy cherkovlarning paydo bo'lishi",
+        "Ta'lim va savodxonlikning oshishi",
+        "Milliy tillarning rivojlanishi",
+        "Cherkovning siyosiy hokimiyatining susayishi",
+        "Shaxsiy erkinlik g'oyalarining kuchayishi",
+        "Kapitalizm rivojiga yordam berdi"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Tarixiy Ahamiyat",
+      "quote_text": "Lyuterning 95 tezisi faqat diniy emas, balki ijtimoiy va siyosiy inqilobning boshlanishi edi.",
+      "quote_author": "Zamonaviy tarixchilar bahosi",
+      "background_style": {
+        "type": "solid",
+        "color": "#EFEFEF"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "Martin Lyuterning 95 tezisi Yevropada Reformatsiya harakatini boshladi",
+        "Cherkovning suiiste'molliklari va korruptsiyasiga qarshi kurash olib borildi",
+        "Protestantizm yangi xristian yo'nalishi sifatida shakllandi",
+        "Reformatsiya Yevropaning diniy, siyosiy va madaniy hayotini o'zgartirdi",
+        "Bu harakat zamonaviy Yevropaning shakllanishida muhim rol o'ynadi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

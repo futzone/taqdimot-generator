@@ -1,0 +1,306 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "O'zbekiston tarixi",
+    "topic": "Yangi Iqtisodiy Siyosat (NEP): Yutuq va Ziddiyatlar",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Yangi Iqtisodiy Siyosat (NEP)",
+      "subtitle": "1921-1928 Yillar: Yutuqlar va Ziddiyatlar",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "O'zbekiston tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#1B5E20",
+          "#388E3C",
+          "#66BB6A"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "NEPning joriy etilishi va maqsadlari",
+        "NEPning asosiy choralari",
+        "O'zbekistonda NEP: iqtisodiy tiklanish",
+        "Xususiy sektor va davlat sektori",
+        "NEPning yutuqlari",
+        "Ziddiyatlar va muammolar",
+        "NEPning tugatilishi"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "NEPning Joriy Etilishi",
+      "content_type": "PARAGRAPH",
+      "content": "1921-yil martda Rossiya Kommunistik Partiyasining X s'ezdi bo'lib o'tdi. Lenin harbiy kommunizm siyosatining muvaffaqiyatsizligini tan oldi va Yangi iqtisodiy siyosat (NEP)ni taklif qildi. Bu iqtisodiyotda qisman bozor munosabatlarini qayta tiklash edi. Maqsad - iqtisodiyotni tiklantirib, xalq turmush darajasini yaxshilash. NEP 'kommunizmga qadam orqaga, keyinchalik ikki qadam oldinga' deb ta'riflandi. O'zbekistonda ham NEP 1921-yil oxiridan joriy etila boshlandi.",
+      "keywords": [
+        "NEP",
+        "1921",
+        "Lenin",
+        "Iqtisodiy siyosat"
+      ],
+      "image_urls": [
+        {
+          "keyword": "NEP",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=NEP&go=Go"
+        },
+        {
+          "keyword": "1921",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1921&go=Go"
+        },
+        {
+          "keyword": "Lenin",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Lenin&go=Go"
+        },
+        {
+          "keyword": "Iqtisodiy siyosat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Iqtisodiy%20siyosat&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "title": "NEP Davri O'zbekistonda",
+      "timeline_items": [
+        {
+          "year": "1921",
+          "event": "NEPning boshlanishi"
+        },
+        {
+          "year": "1922-1923",
+          "event": "Iqtisodiy tiklanish boshlandi"
+        },
+        {
+          "year": "1924",
+          "event": "O'zSSR tashkil topdi"
+        },
+        {
+          "year": "1925-1927",
+          "event": "NEPning eng yaxshi yillari"
+        },
+        {
+          "year": "1928",
+          "event": "NEPning tugatilishi boshlandi"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "NEPning Asosiy Choralari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Prodrazvyorstka o'rniga prodnalog (soliq) joriy etildi",
+        "Dehqonlar ortiqcha mahsulotni bozorda sotish huquqiga ega bo'ldi",
+        "Kichik va o'rta korxonalarda xususiy mulk ruxsat etildi",
+        "Xususiy savdo qayta tiklandi",
+        "Yirik sanoat davlat qo'lida qoldi",
+        "Pul tizimi mustahkamlandi",
+        "Xorijiy kapital jalb qilish imkoniyati"
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "O'zbekistonda Iqtisodiy Tiklanish",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Qishloq xo'jaligi tez tiklanди - dehqonlar motivatsiyasi oshdi",
+        "Paxta ishlab chiqarish ko'paydi",
+        "Kichik sanoat va hunarmandchilik rivojlandi",
+        "Savdo jonlandi - bozorlar ochildi",
+        "Ishsizlik kamaydi",
+        "Xalq turmush darajasi yaxshilandi",
+        "1926-yilga kelib urushgacha darajaga yetildi"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "COMPARISON",
+      "title": "Davlat va Xususiy Sektor",
+      "left_title": "Davlat sektori",
+      "left_points": [
+        "Yirik sanoat korxonalari",
+        "Temir yo'l va transport",
+        "Bank tizimi",
+        "Tashqi savdo",
+        "Strategik tarmoqlar"
+      ],
+      "right_title": "Xususiy sektor",
+      "right_points": [
+        "Kichik va o'rta korxonalar",
+        "Hunarmandchilik",
+        "Ichki savdo",
+        "Qishloq xo'jaligi",
+        "Xizmat ko'rsatish"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "NEPning Yutuqlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Iqtisodiyot tez tiklanди",
+        "Ochlik va qashshoqlik kamaydi",
+        "Ishlab chiqarish o'sdi",
+        "Xalq turmush darajasi yaxshilandi",
+        "Ijtimoiy barqarorlik qaror topdi",
+        "Madaniyat va ta'lim rivojlandi",
+        "Shahar va qishloq o'rtasidagi aloqalar yaxshilandi"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "NEPning Ziddiyatlari",
+      "content_type": "PARAGRAPH",
+      "content": "NEP yutuqlari bilan birga bir qator ziddiyatlar ham keltirib chiqardi. Xususiy savdogarlar va tadbirkorlar (nepmаnlar) boyib ketishdi, bu ijtimoiy tengsizlikni kuchaytirdi. Qishloqda boy dehqonlar (kuloklar) paydo bo'ldi. Partiya ichida NEP to'g'risida keskin munozaralar bo'ldi. Ba'zilar NEPni kommunizmdan chetlanish deb hisoblashdi. Shaharda ishsizlik muammosi to'liq hal qilinmadi. Sanoat rivojlanishi sekin edi. Bu ziddiyatlar NEPning tugatilishiga olib keldi.",
+      "keywords": [
+        "Ziddiyatlar",
+        "Nepmanlar",
+        "Kuloklar",
+        "Tengsizlik"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Ziddiyatlar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Ziddiyatlar&go=Go"
+        },
+        {
+          "keyword": "Nepmanlar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Nepmanlar&go=Go"
+        },
+        {
+          "keyword": "Kuloklar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Kuloklar&go=Go"
+        },
+        {
+          "keyword": "Tengsizlik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Tengsizlik&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Nepmanlar va Kuloklar",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Nepmanlar - xususiy savdogarlar va tadbirkorlar",
+        "Ular NEP sharoitida boyib ketishdi",
+        "Kuloklar - boy dehqonlar, yollanma ishchi ishlatganlar",
+        "Ular qishloqda katta ta'sirga ega bo'ldilar",
+        "Kommunistlar ularni 'yangi burjuaziya' deb hisoblashdi",
+        "Partiya ularni cheklash siyosatini boshladi",
+        "1928-yildan ularга qarshi qatag'on kuchaydi"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Madaniyat va Ta'lim NEP Davrida",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Maktablar va o'quv yurtlari ochildi",
+        "Savodxonlik kampaniyasi boshlandi",
+        "Milliy madaniyat rivojlanishiga imkoniyat",
+        "O'zbek tili va adabiyoti rivojlandi",
+        "Teatr va kino san'ati paydo bo'ldi",
+        "Ammo ideologik nazorat kuchaydi",
+        "Diniy ta'lim va muassasalar cheklandi"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "NEPning Tugatilishi",
+      "content_type": "PARAGRAPH",
+      "content": "1928-yildan boshlab NEP bosqichma-bosqich tugatila boshlandi. Stalin hokimiyatga keldi va tez sur'atli industrializatsiya va kolxozlashtirish siyosatini e'lon qildi. Xususiy sektor bostirildi, nepmanlar va kuloklar qatag'onga uchradi. Bozor munosabatlari yana cheklandi. Markazlashgan rejali iqtisodiyot qayta tiklandi. 1929-yilga kelib NEP to'liq tugatildi. O'zbekistonda ham bu jarayon xuddi shunday kechdi.",
+      "keywords": [
+        "Tugatilish",
+        "1928",
+        "Stalin",
+        "Kolxozlashtirish"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Tugatilish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Tugatilish&go=Go"
+        },
+        {
+          "keyword": "1928",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1928&go=Go"
+        },
+        {
+          "keyword": "Stalin",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Stalin&go=Go"
+        },
+        {
+          "keyword": "Kolxozlashtirish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Kolxozlashtirish&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "NEPning O'zbekiston Uchun Ahamiyati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Urush va harbiy kommunizmdan keyin tiklanish imkoniyati",
+        "Iqtisodiyot va xalq turmushi yaxshilandi",
+        "Milliy madaniyat rivojlanish imkoniyatiga ega bo'ldi",
+        "Ammo qisqa muddatli bo'ldi - faqat 7 yil",
+        "Keyinchalik qattiq siyosatlar qaytdi",
+        "NEP tajribasi muhim tarixiy saboq",
+        "Bozor iqtisodiyoti imkoniyatlarini ko'rsatdi"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "NEP Haqida Baho",
+      "quote_text": "NEP Sovet iqtisodiyotining eng muvaffaqiyatli davri edi, ammo siyosiy sabablarga ko'ra tugatildi.",
+      "quote_author": "Zamonaviy tarixchilar xulosasi",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "NEP (1921-1928) harbiy kommunizmdan keyin joriy etilgan iqtisodiy siyosat edi",
+        "Qisman bozor munosabatlari va xususiy mulk ruxsat etildi",
+        "O'zbekistonda iqtisodiyot tez tiklanди va xalq turmushi yaxshilandi",
+        "Ammo ijtimoiy ziddiyatlar va partiya ichidagi munozaralar mavjud edi",
+        "1928-yildan NEP tugatildi va rejali iqtisodiyotga qaytildi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

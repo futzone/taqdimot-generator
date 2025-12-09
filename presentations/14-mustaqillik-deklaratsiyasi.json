@@ -1,0 +1,309 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "Jahon tarixi",
+    "topic": "Mustaqillik Deklaratsiyasi va Uning Tarixiy Ahamiyati",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Mustaqillik Deklaratsiyasi",
+      "subtitle": "1776-yil 4-iyul: Demokratiya va Erkinlik Manifestі",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "Jahon tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#1C2841",
+          "#2E4057",
+          "#5C6B7C"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Deklaratsiya yaratilish tarixi",
+        "Tomas Jefferson va boshqa mualliflar",
+        "Deklaratsiyaning tuzilishi va mazmuni",
+        "Asosiy g'oyalar va tamoyillar",
+        "Deklaratsiyaning qabul qilinishi",
+        "Tarixiy ahamiyati va ta'siri"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Deklaratsiya Yaratilish Tarixi",
+      "content_type": "PARAGRAPH",
+      "content": "1776-yil iyun oyida Ikkinchi Kontinental Kongress Angliyadan mustaqillik e'lon qilish to'g'risida qaror qabul qildi. Deklaratsiya yozish uchun maxsus qo'mita tuzildi: Tomas Jefferson, Jon Adams, Benjamin Franklin, Rojer Sherman va Robert Livingston. Asosiy muallif Tomas Jefferson tayinlandi. U 17 kun davomida Deklaratsiyaning dastlabki loyihasini yozdi. Qo'mita va Kongress bir necha o'zgartirish kiritdi. 1776-yil 4-iyulda Deklaratsiya rasmiy ravishda qabul qilindi.",
+      "keywords": [
+        "1776",
+        "Jefferson",
+        "Kongress",
+        "Mustaqillik"
+      ],
+      "image_urls": [
+        {
+          "keyword": "1776",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1776&go=Go"
+        },
+        {
+          "keyword": "Jefferson",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Jefferson&go=Go"
+        },
+        {
+          "keyword": "Kongress",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Kongress&go=Go"
+        },
+        {
+          "keyword": "Mustaqillik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Mustaqillik&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Tomas Jefferson (1743-1826)",
+      "content_type": "PARAGRAPH",
+      "content": "Tomas Jefferson - Mustaqillik Deklaratsiyasining asosiy muallifi, AQShning uchinchi prezidenti. Virginiya shtatidagi plantator oilasidan. Huquqshunos, faylasuf, me'mor va davlat arbobi. Ma'rifat davri g'oyalari - Jon Lokk, Russo - ta'sirida bo'lgan. Deklaratsiyada tabiiy huquqlar, xalq suverenitetі va qo'zg'olon huquqi g'oyalarini ifodaladi. Uning yozgan so'zlari jahon tarixidagi eng ta'sirli so'zlardan biri bo'ldi.",
+      "keywords": [
+        "Jefferson",
+        "Muallif",
+        "Prezident",
+        "Faylasuf"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Jefferson",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Jefferson&go=Go"
+        },
+        {
+          "keyword": "Muallif",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Muallif&go=Go"
+        },
+        {
+          "keyword": "Prezident",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Prezident&go=Go"
+        },
+        {
+          "keyword": "Faylasuf",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Faylasuf&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TIMELINE",
+      "title": "Deklaratsiya Tarixidan",
+      "timeline_items": [
+        {
+          "year": "1776-06-07",
+          "event": "Richard Genri Li mustaqillik taklifini berdi"
+        },
+        {
+          "year": "1776-06-11",
+          "event": "Deklaratsiya yozish qo'mitasi tuzildi"
+        },
+        {
+          "year": "1776-06-28",
+          "event": "Jefferson loyihasini taqdim etdi"
+        },
+        {
+          "year": "1776-07-02",
+          "event": "Kongress mustaqillik to'g'risida ovoz berdi"
+        },
+        {
+          "year": "1776-07-04",
+          "event": "Deklaratsiya rasmiy qabul qilindi"
+        },
+        {
+          "year": "1776-08-02",
+          "event": "Deklaratsiya imzolandi"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Deklaratsiyaning Tuzilishi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Kirish qismi: Umumiy tamoyillar va falsafa",
+        "Tabiiy huquqlar: hayot, erkinlik, baxt izlash",
+        "Hukumat nazariyasi: xalq suverenitetі",
+        "Shikoyatlar ro'yxati: Jorj III ga qarshi 27 ta ayblov",
+        "Mustamlakalarning urinishlari: tinch yo'l bilan hal qilish",
+        "Mustaqillik e'lon qilish: rasmiy ajralish",
+        "Imzolovchilarning majburiyati: hayot, mulk, sharafni bag'ishlash"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "QUOTE",
+      "title": "Deklaratsiyaning Eng Mashhur Qatori",
+      "quote_text": "Biz bu haqiqatlarni o'z-o'zidan ravshan deb hisoblaymiz: barcha odamlar teng yaratilgan, Yaratuvchi tomonidan ajralmas huquqlar bilan taqdirlangan, ular orasida Hayot, Erkinlik va Baxt izlash bor.",
+      "quote_author": "Mustaqillik Deklaratsiyasi, 1776",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Deklaratsiyaning Asosiy G'oyalari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Tabiiy huquqlar: har bir inson tug'ilishidan huquqlarga ega",
+        "Odamlar tengligi: barcha odamlar teng yaratilgan",
+        "Xalq suverenitetі: hokimiyat xalqdan keladi",
+        "Hukumat maqsadi: odamlarning huquqlarini himoya qilish",
+        "Qo'zg'olon huquqi: zolim hukumatni ag'darish huquqi",
+        "Rozilikning hukmronligi: hukumat xalq roziligiga asoslangan",
+        "Mustaqillik va o'z taqdirini belgilash"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Jorj III ga Qarshi Shikoyatlar",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Qonunlarni veto qilish va foydali qonunlarni rad etish",
+        "Vakillar palatalarini tarqatish",
+        "Sudyalarni o'zboshimchalik bilan tayinlash va ishdan bo'shatish",
+        "Mustamlakalar roziligisiz armiya joylashtirish",
+        "Mustamlakalarni vakilliksiz soliqqa tortish",
+        "Dengiz savdosini cheklash",
+        "Mustamlakalar aholisiga qarshi urush olib borish",
+        "Jami 27 ta aniq ayblov"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Deklaratsiyaning Qabul Qilinishi",
+      "content_type": "PARAGRAPH",
+      "content": "1776-yil 4-iyulda Ikkinchi Kontinental Kongress Filadelfiyada Deklaratsiyani qabul qildi. 12 mustamlaka 'ha' deb ovoz berdi (Nyu-York keyinroq qo'shildi). Kongress prezidenti Jon Xankok birinchi bo'lib imzoladi - katta va qalin imzo bilan. Avgust oyida 56 ta delegat Deklaratsiyani imzoladi. Ular o'z hayoti, mulki va sharafini xavf ostiga qo'ydilar. Deklaratsiya Amerika Qo'shma Shtatlarining tug'ilish hujjati bo'ldi.",
+      "keywords": [
+        "4-iyul",
+        "Qabul",
+        "Imzo",
+        "Jon Xankok"
+      ],
+      "image_urls": [
+        {
+          "keyword": "4-iyul",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=4-iyul&go=Go"
+        },
+        {
+          "keyword": "Qabul",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qabul&go=Go"
+        },
+        {
+          "keyword": "Imzo",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Imzo&go=Go"
+        },
+        {
+          "keyword": "Jon Xankok",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Jon%20Xankok&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Imzolovchilarning Taqdiri",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "56 ta delegat Deklaratsiyani imzoladi",
+        "Ular xiyonat aybida qidirildi",
+        "Ko'plari o'z mulklarini yo'qotdi",
+        "Ba'zilari qamoqqa tashlandi yoki qiynoqqa solinди",
+        "Ammo ko'pchilik urushdan omon qoldi",
+        "Ko'plari keyinchalik davlat lavozimlarida ishladi",
+        "Ularning jasorati va qurbonligi esda qoladi"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "COMPARISON",
+      "title": "Deklaratsiyaning Ta'siri",
+      "left_title": "AQShda",
+      "left_points": [
+        "Mustaqillik asosi",
+        "Konstitutsiya uchun g'oyaviy asos",
+        "Demokratik tamoyillar",
+        "Milliy bayram - 4-iyul",
+        "Milliy identifikatsiya"
+      ],
+      "right_title": "Dunyoda",
+      "right_points": [
+        "Fransiya inqilobiga ilhom",
+        "Lotin Amerikasi mustaqillik harakatlari",
+        "Inson huquqlari deklaratsiyalari",
+        "Demokratiya tarqalishi",
+        "Mustamlaka xalqlar uchun namuna"
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Deklaratsiyaning Tarixiy Ahamiyati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Birinchi marta xalq suverenitetі rasmiy e'lon qilindi",
+        "Inson huquqlari g'oyasi jahon miqyosida tarqaldi",
+        "Demokratik hukumat tamoyillari shakllandi",
+        "Mustamlaka xalqlarning mustaqillik harakatlariga ilhom berdi",
+        "Zamonaviy konstitutsiyalar uchun namuna bo'ldi",
+        "Inson qadr-qimmati va erkinligi e'tirof etildi",
+        "Jahon tarixidagi eng muhim hujjatlardan biri"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Deklaratsiyaning Cheklovlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "'Barcha odamlar teng' - ammo qullar istisno qilindi",
+        "Ayollar huquqlari e'tiborga olinmadi",
+        "Tubjoy amerikaliklar 'vahshiy' deb ataldi",
+        "Qullik masalasi hal qilinmadi - keyinroq fuqarolar urushiga olib keldi",
+        "Amalda tenglik erishish uchun asrlar kerak bo'ldi",
+        "Ammo g'oyalar kelajak o'zgarishlar uchun asos yaratdi"
+      ]
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "Mustaqillik Deklaratsiyasi 1776-yil 4-iyulda qabul qilindi",
+        "Tomas Jefferson asosiy muallif bo'lib, tabiiy huquqlar va xalq suverenitetі g'oyalarini ifodaladi",
+        "Deklaratsiya Amerika Qo'shma Shtatlarining tug'ilish hujjati bo'ldi",
+        "U demokratiya, inson huquqlari va erkinlik g'oyalarini butun dunyoga tarqatdi",
+        "Deklaratsiya jahon tarixidagi eng muhim va ta'sirli hujjatlardan biri hisoblanadi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "Jahon tarixi",
+    "topic": "Shimoliy Amerikada Mustaqillik Uchun Kurash",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Amerika Mustaqillik Urushi",
+      "subtitle": "Shimoliy Amerikada Mustaqillik Uchun Kurash (1775-1783)",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "Jahon tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#1C1C3C",
+          "#2E4057",
+          "#3D5A80"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Shimoliy Amerika mustamlakalarining ahvoli",
+        "Angliya va mustamlakalar o'rtasidagi qarama-qarshilik",
+        "Mustaqillik urushining boshlanishi",
+        "Mustaqillik Deklaratsiyasi (1776)",
+        "Urushning asosiy bosqichlari va janglari",
+        "G'alaba va mustaqillikning e'tirof etilishi"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Shimoliy Amerika Mustamlakalarining Ahvoli",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "13 ta ingliz mustamlakasi Atlantika sohilida",
+        "Aholi 2.5 million (1775-yilda)",
+        "Rivojlangan iqtisodiyot: qishloq xo'jaligi, savdo, hunarmandchilik",
+        "O'z-o'zini boshqarish an'analari",
+        "Angliyadan uzoqlik va mustaqillik hissi",
+        "Yetti yillik urushdan keyin (1756-1763) Angliya soliqlarni oshirdi",
+        "Mustamlakalar noroziligi kuchaydi"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Angliya va Mustamlakalar Mojarosi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1765: Marka akti - hujjatlarga soliq",
+        "1767: Taunsend aktlari - import tovarlariga soliq",
+        "1773: Choy akti - Sharqiy Hindiston kompaniyasiga monopoliya",
+        "Mustamlakalar shiori: 'Vakilliksiz soliq yo'q!'",
+        "1773: Boston choy partiyasi - choyni dengizga tashlash",
+        "1774: Jazolash aktlari - Boston portini yopish",
+        "1774: Birinchi Kontinental Kongress"
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TIMELINE",
+      "title": "Mustaqillik Urushi Xronologiyasi",
+      "timeline_items": [
+        {
+          "year": "1775-04-19",
+          "event": "Leksington va Konkord janglari - urush boshlandi"
+        },
+        {
+          "year": "1775-06-17",
+          "event": "Banker-Xill jangi"
+        },
+        {
+          "year": "1776-07-04",
+          "event": "Mustaqillik Deklaratsiyasi e'lon qilindi"
+        },
+        {
+          "year": "1777-10-17",
+          "event": "Saratoga g'alabasi - burilish nuqtasi"
+        },
+        {
+          "year": "1781-10-19",
+          "event": "Yorktown - hal qiluvchi g'alaba"
+        },
+        {
+          "year": "1783-09-03",
+          "event": "Parij sulhi - mustaqillik e'tirof etildi"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Urushning Boshlanishi: Leksington va Konkord (1775)",
+      "content_type": "PARAGRAPH",
+      "content": "1775-yil 19-aprelda Massachusets shtatida Leksington va Konkord qishloqlarida birinchi qurolli to'qnashuvlar bo'lib o'tdi. Ingliz askarlari mustamlakalarning qurol omborini musodara qilish uchun yuborildi. Mahalliy militsiya (minutmenlar) qarshilik ko'rsatdi. Birinchi o'q otildi - 'butun dunyo eshitgan o'q'. Bu Amerika mustaqillik urushining boshlanishi edi. Inglizlar Bostonga qaytishda yo'lda doimiy hujumlarga uchrashdi.",
+      "keywords": [
+        "Leksington",
+        "Konkord",
+        "1775",
+        "Birinchi o'q"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Leksington",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Leksington&go=Go"
+        },
+        {
+          "keyword": "Konkord",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Konkord&go=Go"
+        },
+        {
+          "keyword": "1775",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1775&go=Go"
+        },
+        {
+          "keyword": "Birinchi o'q",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Birinchi%20o%27q&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Ikkinchi Kontinental Kongress va Jorj Vashington",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1775-yil mayda Filadelfiyada yig'ildi",
+        "Kontinental armiyani tashkil etdi",
+        "Jorj Vashingtoni bosh qo'mondon etib tayinladi",
+        "Dastlab Angliya bilan yarashuv umidida",
+        "1776-yilda mustaqillik yo'lini tanladi",
+        "Urush davomida hukumat vazifasini bajarди",
+        "Mustaqillik Deklaratsiyasini qabul qildi"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Mustaqillik Deklaratsiyasi (1776-yil 4-iyul)",
+      "content_type": "PARAGRAPH",
+      "content": "1776-yil 4-iyulda Ikkinchi Kontinental Kongress Mustaqillik Deklaratsiyasini qabul qildi. Asosiy muallif - Tomas Jefferson. Deklaratsiya inson tabiiy huquqlari (hayot, erkinlik, baxt izlash), xalq suverenitetі va zolim hukumatga qarshi qo'zg'olon huquqi g'oyalarini e'lon qildi. Bu jahon tarixidagi eng muhim hujjatlardan biri bo'lib, keyingi demokratik harakatlarga ilhom berdi.",
+      "keywords": [
+        "Deklaratsiya",
+        "1776",
+        "Jefferson",
+        "Huquqlar"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Deklaratsiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Deklaratsiya&go=Go"
+        },
+        {
+          "keyword": "1776",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1776&go=Go"
+        },
+        {
+          "keyword": "Jefferson",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Jefferson&go=Go"
+        },
+        {
+          "keyword": "Huquqlar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Huquqlar&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Saratoga Jangi (1777) - Burilish Nuqtasi",
+      "content_type": "PARAGRAPH",
+      "content": "1777-yil oktyabrda Nyu-York shtatidagi Saratoga yaqinida amerikaliklar general Burgoyn boshchiligidagi ingliz armiyasini to'liq mag'lub etdilar va taslimga majbur qildilar. Bu urushning burilish nuqtasi bo'ldi. Saratoga g'alabasi Fransiyani ishontirdi va 1778-yilda Fransiya amerikaliklar tomonida urushga kirdi. Keyinchalik Ispaniya va Gollandiya ham qo'shildi. Xalqaro qo'llab-quvvatlash amerikaliklar g'alabasida hal qiluvchi rol o'ynadi.",
+      "keywords": [
+        "Saratoga",
+        "1777",
+        "G'alaba",
+        "Fransiya"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Saratoga",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Saratoga&go=Go"
+        },
+        {
+          "keyword": "1777",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1777&go=Go"
+        },
+        {
+          "keyword": "G'alaba",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=G%27alaba&go=Go"
+        },
+        {
+          "keyword": "Fransiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Fransiya&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "COMPARISON",
+      "title": "Urushda Qarama-Qarshi Tomonlar",
+      "left_title": "Angliya",
+      "left_points": [
+        "Kuchli armiya va dengiz floti",
+        "Boy va tashkil topgan",
+        "Professional askarlar",
+        "Ammo uzoq masofa muammosi",
+        "Xalq qo'llab-quvvatlamadi"
+      ],
+      "right_title": "Mustamlakalar",
+      "right_points": [
+        "Zaif va tashkilsiz armiya",
+        "Moliyaviy qiyinchiliklar",
+        "Militsiya va ko'ngillilar",
+        "Ammo o'z yerida jang qildi",
+        "Xalq qo'llab-quvvatladi"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Jorj Vashington (1732-1799)",
+      "content_type": "PARAGRAPH",
+      "content": "Jorj Vashington - Amerika mustaqillik urushining bosh qo'mondoni, AQShning birinchi prezidenti. Virginiya plantatorlari oilasidan. Yetti yillik urushda harbiy tajriba to'pladi. 1775-yilda Kontinental armiya bosh qo'mondoni etib tayinlandi. Og'ir sharoitlarda armiyani birlashtirdi va g'alabaga olib keldi. Uning rahbarligi, sabr-toqati va xarakteri amerikaliklar g'alabasida muhim rol o'ynadi. 'Vatanning otasi' deb ataladi.",
+      "keywords": [
+        "Vashington",
+        "Bosh qo'mondon",
+        "Prezident"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Vashington",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Vashington&go=Go"
+        },
+        {
+          "keyword": "Bosh qo'mondon",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Bosh%20qo%27mondon&go=Go"
+        },
+        {
+          "keyword": "Prezident",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Prezident&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Yorktown Jangi (1781) - Hal Qiluvchi G'alaba",
+      "content_type": "PARAGRAPH",
+      "content": "1781-yil oktyabrda Virginiya shtatidagi Yorktown shahrida hal qiluvchi jang bo'lib o'tdi. Amerika-fransuz qo'shma kuchlari (Vashington va Rochambeau) general Kornuollis boshchiligidagi ingliz armiyasini qurshab oldilar. Fransuz dengiz floti inglizlarning dengizdan yordamini to'sdi. 19-oktyabrda Kornuollis 8000 askar bilan taslim bo'ldi. Bu amalda urushning oxiri edi, garchi rasmiy sulh 1783-yilda imzolangan bo'lsa ham.",
+      "keywords": [
+        "Yorktown",
+        "1781",
+        "Taslim",
+        "G'alaba"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Yorktown",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Yorktown&go=Go"
+        },
+        {
+          "keyword": "1781",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1781&go=Go"
+        },
+        {
+          "keyword": "Taslim",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Taslim&go=Go"
+        },
+        {
+          "keyword": "G'alaba",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=G%27alaba&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Parij Sulhi (1783)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1783-yil 3-sentyabrda Parijda imzolandi",
+        "Angliya Amerika Qo'shma Shtatlarining mustaqilligini tan oldi",
+        "AQSh hududi: Atlantika okeanidan Missisipi daryosigacha",
+        "Shimolda Kanada, janubda Floridan chegaralandi",
+        "Missisipi daryosida erkin suzish huquqi",
+        "Qarzlar va loyalistlar mulki masalalari hal qilindi",
+        "Amerika g'alabasi rasmiy ravishda e'tirof etildi"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Mustaqillik Urushining Natijalari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Amerika Qo'shma Shtatlari mustaqil davlat bo'ldi",
+        "Respublika shaklidagi hukumat o'rnatildi",
+        "Demokratik tamoyillar joriy etildi",
+        "Inson huquqlari g'oyalari tarqaldi",
+        "Mustamlaka tizimiga zarba berildi",
+        "Fransiya inqilobiga ilhom berdi",
+        "Yangi davlat qurilishi tajribasi yaratildi"
+      ]
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "Amerika mustaqillik urushi (1775-1783) mustamlakalar va Angliya o'rtasidagi mojaro edi",
+        "Mustaqillik Deklaratsiyasi (1776) demokratiya va inson huquqlari g'oyalarini e'lon qildi",
+        "Jorj Vashington rahbarligida amerikaliklar g'alaba qozondilar",
+        "Fransiya va boshqa davlatlarning yordami hal qiluvchi bo'ldi",
+        "Parij sulhi (1783) bilan AQSh mustaqilligi e'tirof etildi va yangi davlat tug'ildi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

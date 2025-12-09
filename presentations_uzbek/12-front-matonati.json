@@ -1,0 +1,325 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "O'zbekiston tarixi",
+    "topic": "O'zbek Xalqining Frontdagi va Front Ortidagi Matonati",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "O'zbek Xalqining Matonati",
+      "subtitle": "Frontda va Front Ortida Qahramonlik (1941-1945)",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "O'zbekiston tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#E65100",
+          "#F57C00",
+          "#FF9800"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Frontdagi qahramonlik namunalari",
+        "Sovet Ittifoqi Qahramonlari",
+        "Front ortida ayollarning mehnati",
+        "Yoshlar va o'smirlarning hissasi",
+        "Mehribonlik va insonparvarlik",
+        "Xalqning birlik va jasorati"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Frontdagi Qahramonlik",
+      "content_type": "PARAGRAPH",
+      "content": "O'zbekistonlik jangchilar barcha frontlarda qahramonlik ko'rsatdilar. Ular Moskva, Leningrad, Stalingrad mudofaasida ishtirok etdilar. Berlin, Varshava, Praga, Budapesht ozod qilishda jang qildilar. Ko'plab o'zbekistonliklar o'z hayotlarini qurbon qilib, yoldoshlarini qutqardilar. Ularning jasorati va matonati dushmanni mag'lub etishda muhim rol o'ynadi. 120 dan ortiq o'zbekistonlik Sovet Ittifoqi Qahramoni unvoniga sazovor bo'ldi.",
+      "keywords": [
+        "Qahramonlik",
+        "Front",
+        "Jangchilar",
+        "Jasorat"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Qahramonlik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qahramonlik&go=Go"
+        },
+        {
+          "keyword": "Front",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Front&go=Go"
+        },
+        {
+          "keyword": "Jangchilar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Jangchilar&go=Go"
+        },
+        {
+          "keyword": "Jasorat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Jasorat&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Sovet Ittifoqi Qahramonlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Sobir Rahimov - Stalingrad jangida qahramonlik",
+        "Tohir Sodiqov - tankchi, ikki marta Qahramon",
+        "Zebo Ganieva - tibbiy hamshira, ko'plab jangchilarni qutqardi",
+        "Halima Xudoyberdieva - snayper, 100 dan ortiq dushmanni yo'q qildi",
+        "Shaymardon Shoymardonov - aviator, ko'plab parvozlar",
+        "Minglab boshqa qahramonlar",
+        "Ularning nomi abadiy yashaydi"
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Sobir Rahimov (1910-1945)",
+      "content_type": "PARAGRAPH",
+      "content": "Sobir Rahimov - Sovet Ittifoqi Qahramoni, o'zbekistonlik jangovar. Stalingrad jangida qahramonlik ko'rsatdi. 1943-yilda Dnepr daryosini kesib o'tishda birinchilardan bo'ldi. 1945-yil yanvarda Polshada jangda og'ir yaralandi va vafot etdi. Uning xotirasi Toshkentda abadiylashtrilgan - ko'cha va metro stantsiyasi uning nomi bilan ataladi. O'zbek xalqining faxri.",
+      "keywords": [
+        "Sobir Rahimov",
+        "Qahramon",
+        "Stalingrad",
+        "Dnepr"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Sobir Rahimov",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Sobir%20Rahimov&go=Go"
+        },
+        {
+          "keyword": "Qahramon",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qahramon&go=Go"
+        },
+        {
+          "keyword": "Stalingrad",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Stalingrad&go=Go"
+        },
+        {
+          "keyword": "Dnepr",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Dnepr&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Ayollarning Frontdagi Hissasi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Minglab o'zbek ayollari frontga ketdi",
+        "Tibbiy hamshiralar - yaralangan jangchilarni davoladi",
+        "Snayperlar - dushmanga qarshi jang qildi",
+        "Aloqa xodimlari - muhim xizmat",
+        "Aviatorlar va tankchilar",
+        "Zebo Ganieva, Halima Xudoyberdieva - qahramonlar",
+        "Ayollarning jasorati erkaklar bilan teng"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Front Ortida Ayollarning Mehnati",
+      "content_type": "PARAGRAPH",
+      "content": "Erkaklar frontga ketgach, ayollar front ortida barcha ishlarni o'z zimmasiga oldilar. Ular zavodlarda, fabrikalarda, qishloqda ishlashdi. Traktorchi, zavod ishchisi, qurilishchi bo'ldilar. Kuniga 12-16 soat mehnat qildilar. Bir vaqtning o'zida bolalarni tarbiyaladilar va uy ishlarini qildilar. Ayollarning mehnati g'alabaga katta hissa qo'shdi. 'Front ortidagi qahramonlar' deb ataldilar.",
+      "keywords": [
+        "Ayollar",
+        "Front orti",
+        "Mehnat",
+        "Qahramonlik"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Ayollar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Ayollar&go=Go"
+        },
+        {
+          "keyword": "Front orti",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Front%20orti&go=Go"
+        },
+        {
+          "keyword": "Mehnat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Mehnat&go=Go"
+        },
+        {
+          "keyword": "Qahramonlik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qahramonlik&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "COMPARISON",
+      "title": "Frontda va Front Ortida Matonat",
+      "left_title": "Frontda",
+      "left_points": [
+        "Jangchilar qahramonlik ko'rsatdi",
+        "O'z hayotini qurbon qildilar",
+        "Dushmanni mag'lub etdilar",
+        "Jasorat va sadoqat",
+        "G'alaba uchun jang"
+      ],
+      "right_title": "Front ortida",
+      "right_points": [
+        "Mehnatkorlar qahramonona ishladi",
+        "Kecha-kunduz mehnat qildi",
+        "Frontni ta'minladi",
+        "Sabr va matonat",
+        "G'alaba uchun ishlab chiqarish"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Yoshlar va O'smirlarning Hissasi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "14-16 yoshli o'smirlar zavodlarda ishladi",
+        "Qishloqda traktor haydadilar",
+        "Harbiy-sport mashg'ulotlarida qatnashdilar",
+        "Yaralangan jangchilarga yordam berdilar",
+        "Maktabda o'qish bilan birga mehnat qildilar",
+        "Ko'plari 18 yoshga to'lgach frontga ketdi",
+        "Yoshlarning vatanparvarlik ruhi yuqori"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Mehribonlik va Insonparvarlik",
+      "content_type": "PARAGRAPH",
+      "content": "O'zbek xalqi urush davomida mehribonlik va insonparvarlik namunasini ko'rsatdi. 1 million dan ortiq evakuatsiya qilingan odamni qabul qildi. Ularni o'z uylariga joylashtirdi, ovqat va kiyim berdi. Minglab yetim bolalar o'zbek oilalariga asrab olindi. 'O'zbek xalqining mehribonligi' butun SSSR bo'ylab mashhur bo'ldi. Bu o'zbek xalqining insoniy fazilatlari haqida guvohlik beradi.",
+      "keywords": [
+        "Mehribonlik",
+        "Insonparvarlik",
+        "Evakuatsiya",
+        "Yetimlar"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Mehribonlik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Mehribonlik&go=Go"
+        },
+        {
+          "keyword": "Insonparvarlik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Insonparvarlik&go=Go"
+        },
+        {
+          "keyword": "Evakuatsiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Evakuatsiya&go=Go"
+        },
+        {
+          "keyword": "Yetimlar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Yetimlar&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Sharaf Rashidov - Yosh Jangchi",
+      "content_type": "PARAGRAPH",
+      "content": "Sharaf Rashidov - kelajakda O'zbekiston rahbari bo'lgan, urushda yosh jangchi sifatida qatnashdi. U jurnalist va siyosiy xodim sifatida frontda ishladi. Jangchilarning ruhini ko'tarish uchun maqolalar yozdi. Urushdan keyin O'zbekiston rahbarligida ishladi. Uning urush tajribasi keyinchalik rahbarlik faoliyatida muhim rol o'ynadi. Urush faxriylari orasida.",
+      "keywords": [
+        "Sharaf Rashidov",
+        "Jangchi",
+        "Jurnalist",
+        "Rahbar"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Sharaf Rashidov",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Sharaf%20Rashidov&go=Go"
+        },
+        {
+          "keyword": "Jangchi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Jangchi&go=Go"
+        },
+        {
+          "keyword": "Jurnalist",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Jurnalist&go=Go"
+        },
+        {
+          "keyword": "Rahbar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Rahbar&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Xalqning Birlik va Jasorati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Barcha millatlar birlashib dushmanga qarshi kurashdi",
+        "O'zbek, rus, tojik, qozoq - birga jang qildi",
+        "Milliy farqlar unutildi",
+        "Umumiy maqsad - g'alaba",
+        "Xalqlar do'stligi mustahkamlandi",
+        "Birlik kuchi dushmanni mag'lub etdi",
+        "Bu tajriba bugungi kun uchun ham muhim"
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Xotira va Minnatdorchilik",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Qahramonlar xotirasi abadiy yashaydi",
+        "Yodgorliklar va muzeylar qurildi",
+        "Har yili 9-may - G'alaba kuni nishonlanadi",
+        "Veteranlar hurmat bilan eslanadi",
+        "Yoshlarga vatanparvarlik tarbiyasi beriladi",
+        "Urush tarixi o'rganiladi",
+        "Biz qahramonlarimizni unutmaymiz"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Xalq Matonati Haqida",
+      "quote_text": "O'zbek xalqining frontdagi va front ortidagi matonati, jasorati va mehribonligi Buyuk G'alabaga katta hissa qo'shdi. Biz bu qahramonlarni faxr bilan eslaymiz.",
+      "quote_author": "O'zbekiston Respublikasi Prezidenti",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "O'zbek xalqi frontda qahramonlik va jasorat ko'rsatdi",
+        "120 dan ortiq o'zbekistonlik Sovet Ittifoqi Qahramoni bo'ldi",
+        "Front ortida ayollar, yoshlar va qariyalar qahramonona mehnat qildilar",
+        "O'zbek xalqi evakuatsiya qilinganlarni mehribonlik bilan qabul qildi",
+        "Xalqning matonati va birligi g'alabaga katta hissa qo'shdi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

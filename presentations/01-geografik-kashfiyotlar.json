@@ -1,0 +1,252 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "Jahon tarixi",
+    "topic": "Geografik Kashfiyotlar va Mustamlakachilik Tuzumi",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Geografik Kashfiyotlar va Mustamlakachilik Tuzumi",
+      "subtitle": "XV-XVI Asrlar: Dunyo Xaritasini O'zgartirgan Davr",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "Jahon tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#0F2027",
+          "#203A43",
+          "#2C5364"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Geografik kashfiyotlarning sabablari",
+        "Asosiy tadqiqotchilar va ularning sayohatlari",
+        "Kashfiyotlarning oqibatlari",
+        "Mustamlakachilik tuzumining shakllanishi",
+        "Jahon iqtisodiyotiga ta'siri"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Geografik Kashfiyotlarning Sabablari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Sharq bilan savdo yo'llarining Usmonlilar tomonidan nazorat qilinishi",
+        "Ziravorlar va qimmatbaho tovarlarning yuqori narxi",
+        "Kompas va karavella kemalarining ixtiro qilinishi",
+        "Yevropada oltin va kumushga bo'lgan talab ortishi",
+        "Geografiya va navigatsiya fanlarining rivojlanishi",
+        "Xristian dinini tarqatish g'oyasi"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "title": "Asosiy Geografik Kashfiyotlar Xronologiyasi",
+      "timeline_items": [
+        {
+          "year": "1488",
+          "event": "Bartolomeu Dias Umid burni aylanib o'tdi"
+        },
+        {
+          "year": "1492",
+          "event": "Xristofor Kolumb Amerika qit'asiga yetib keldi"
+        },
+        {
+          "year": "1497-1499",
+          "event": "Vasko da Gama Hindistonga dengiz yo'lini ochdi"
+        },
+        {
+          "year": "1519-1522",
+          "event": "Fernando Magellan dunyo bo'ylab birinchi sayohat"
+        },
+        {
+          "year": "1498",
+          "event": "Kolumbning uchinchi sayohati - Janubiy Amerika"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Xristofor Kolumb (1451-1506)",
+      "content_type": "PARAGRAPH",
+      "content": "Italyan dengizchi va tadqiqotchi. Ispaniya qiroli va qirolichasi homiyligida 1492-yilda g'arbga yo'l olib, Hindistonga yangi yo'l topish maqsadida suzib ketdi. Natijada Amerika qit'asini kashf etdi, garchi o'zi oxirigacha bu Osiyoning bir qismi deb hisoblagan. Uning kashfiyoti jahon tarixida yangi davr boshlanishiga sabab bo'ldi.",
+      "keywords": [
+        "Kolumb",
+        "Amerika",
+        "1492",
+        "Ispaniya"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Kolumb",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Kolumb&go=Go"
+        },
+        {
+          "keyword": "Amerika",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Amerika&go=Go"
+        },
+        {
+          "keyword": "1492",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1492&go=Go"
+        },
+        {
+          "keyword": "Ispaniya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Ispaniya&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Vasko da Gama va Hindiston Yo'li",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1497-yilda Portugaliya qirolining buyrug'i bilan ekspeditsiya boshlanadi",
+        "Afrika qit'asini aylanib, Hindiston okeaniga chiqadi",
+        "1498-yil 20-mayda Kalikut shahriga yetib keladi",
+        "Portugaliyaga ziravorlar va qimmatbaho tovarlar olib keladi",
+        "Sharq bilan to'g'ridan-to'g'ri dengiz savdosi yo'lini ochadi",
+        "Portugaliyaning dengiz imperiyasi asosini qo'yadi"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "COMPARISON",
+      "title": "Kashfiyotgacha va Kashfiyotdan Keyingi Dunyo",
+      "left_title": "XV asr boshigacha",
+      "left_points": [
+        "Yevropaliklar faqat Yevropa, Afrika va Osiyoni bilgan",
+        "Sharq savdosi vositachilar orqali amalga oshgan",
+        "Cheklangan geografik bilimlar",
+        "Mahalliy iqtisodiyot va savdo"
+      ],
+      "right_title": "XVI asr",
+      "right_points": [
+        "Yangi qit'alar kashf etildi",
+        "To'g'ridan-to'g'ri dengiz savdo yo'llari",
+        "Dunyo xaritasi to'liq shakllandi",
+        "Global iqtisodiyot va savdo tizimi"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Fernando Magellan va Dunyo Bo'ylab Sayohat",
+      "content_type": "PARAGRAPH",
+      "content": "1519-1522 yillarda amalga oshirilgan birinchi dunyo bo'ylab dengiz sayohati. Magellan Ispaniya qiroli homiyligida g'arbga yo'l olib, Sharqqa erishish maqsadini qo'ydi. Janubiy Amerikaning janubidan o'tib (hozirgi Magellan bo'g'ozi), Tinch okeanini kesib o'tdi. O'zi Filippinda halok bo'ldi, ammo uning kemasi Xuan Sebastian Elkano boshchiligida Ispaniyaga qaytib keldi. Bu sayohat Yerning shar ekanligini amalda isbotladi.",
+      "keywords": [
+        "Magellan",
+        "Dunyo bo'ylab sayohat",
+        "1519-1522",
+        "Tinch okeani"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Magellan",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Magellan&go=Go"
+        },
+        {
+          "keyword": "Dunyo bo'ylab sayohat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Dunyo%20bo%27ylab%20sayohat&go=Go"
+        },
+        {
+          "keyword": "1519-1522",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1519-1522&go=Go"
+        },
+        {
+          "keyword": "Tinch okeani",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Tinch%20okeani&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Konkista Harakati - Yangi Dunyoni Bosib Olish",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Konkista - ispan so'zi, 'bosib olish' ma'nosini anglatadi",
+        "Ernan Kortes Asteklar imperiyasini yo'q qildi (1519-1521)",
+        "Fransisko Pisarro Inka imperiyasini zabt etdi (1532-1533)",
+        "Mahalliy aholining katta qismi kasalliklar va zo'ravonlikdan halok bo'ldi",
+        "Ispaniya va Portugaliya ulkan hududlarni nazorat qildi",
+        "Oltin va kumush Yevropaga oqib keldi"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Mustamlakachilik Tuzumining Shakllanishi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Ispaniya va Portugaliya - birinchi mustamlaka imperiyalari",
+        "Mahalliy xalqlarning qulga aylantirilishi",
+        "Plantatsiya xo'jaliklari tizimining joriy etilishi",
+        "Afrikadan qullar savdosi boshlanishi",
+        "Yevropa davlatlarining boylik to'plashi",
+        "Mahalliy madaniyat va sivilizatsiyalarning yo'q qilinishi"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "QUOTE",
+      "title": "Tarixiy Baho",
+      "quote_text": "Geografik kashfiyotlar Yevropaga boy-boylik keltirdi, ammo millionlab mahalliy aholining fojiali taqdirini belgiladi.",
+      "quote_author": "Zamonaviy tarixchilar fikri",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Geografik Kashfiyotlarning Oqibatlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Jahon savdo tizimining shakllanishi",
+        "Yevropada 'narx inqilobi' - oltin va kumush oqimi tufayli",
+        "Yangi mahsulotlarning tarqalishi (kartoshka, pomidor, kakao)",
+        "Atlantika okeani savdo markaziga aylandi",
+        "Kapitalizm rivojlanishiga turtki berdi",
+        "Ilmiy bilimlarning kengayishi",
+        "Mahalliy sivilizatsiyalarning yo'q bo'lishi"
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "XV-XVI asrlardagi geografik kashfiyotlar jahon tarixida yangi davr ochdi",
+        "Yevropaliklar yangi qit'alar va dengiz yo'llarini kashf etdilar",
+        "Mustamlakachilik tuzumi shakllanib, asrlar davomida davom etdi",
+        "Bu jarayonlar zamonaviy jahon iqtisodiyoti va siyosatining asosini qo'ydi",
+        "Geografik kashfiyotlar ijobiy va salbiy oqibatlarga ega bo'ldi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

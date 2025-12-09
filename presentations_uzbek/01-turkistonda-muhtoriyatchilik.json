@@ -1,0 +1,331 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "O'zbekiston tarixi",
+    "topic": "Turkistonda Muhtoriyatchilik Harakatlari",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Turkistonda Muhtoriyatchilik Harakatlari",
+      "subtitle": "1917-1918 Yillar: Milliy Ozodlik Harakati",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "O'zbekiston tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#1A4D2E",
+          "#2D6A4F",
+          "#40916C"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "1917-yil fevral inqilobi va Turkiston",
+        "Muhtoriyat g'oyasining paydo bo'lishi",
+        "Turkiston muhtoriyatining e'lon qilinishi",
+        "Muhtoriyat hukumatining tuzilishi",
+        "Muhtoriyatning faoliyati va dasturi",
+        "Bolsheviklar tomonidan tugatilishi"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "1917-Yil Fevral Inqilobi va Turkiston",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1917-yil fevralda Rossiyada monarxiya ag'darildi",
+        "Turkistonda ham o'zgarishlar boshlandi",
+        "Vaqtinchalik hukumat hokimiyatni qo'lga kiritdi",
+        "Mahalliy aholi siyosiy faollikni oshirdi",
+        "Milliy ziyolilar mustaqillik haqida o'ylashdi",
+        "Turkiston general-gubernatorligi saqlanib qoldi",
+        "Demokratik erkinliklar kengaydi"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "title": "Muhtoriyatchilik Harakati Xronologiyasi",
+      "timeline_items": [
+        {
+          "year": "1917-03",
+          "event": "Fevral inqilobi - yangi imkoniyatlar"
+        },
+        {
+          "year": "1917-04",
+          "event": "Birinchi musulmon qurultaylari"
+        },
+        {
+          "year": "1917-09",
+          "event": "Umummilliy musulmon qurultayi"
+        },
+        {
+          "year": "1917-11-27",
+          "event": "Turkiston muhtoriyati e'lon qilindi"
+        },
+        {
+          "year": "1917-12",
+          "event": "Muhtoriyat hukumati faoliyati"
+        },
+        {
+          "year": "1918-02",
+          "event": "Bolsheviklar tomonidan tugatildi"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Muhtoriyat G'oyasining Shakllanishi",
+      "content_type": "PARAGRAPH",
+      "content": "1917-yil bahorida Turkiston musulmon ziyolilari milliy mustaqillik haqida o'ylashdi. Ular Rossiya Federativ Respublikasi tarkibida muhtoriyat (avtonоmiya) yaratishni maqsad qildilar. Aprel-may oylarida bir necha musulmon qurultaylari o'tkazildi. Ziyolilar, ulamo va savdogarlar ishtirok etdi. Mustafo Cho'qay, Ubaydullo Xo'jayev, Abdurauf Fitrat kabi yetakchilar faol bo'ldilar. Ular demokratik tamoyillar asosida milliy davlat qurishni istashdi.",
+      "keywords": [
+        "Muhtoriyat",
+        "Ziyolilar",
+        "Qurultay",
+        "1917"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Muhtoriyat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Muhtoriyat&go=Go"
+        },
+        {
+          "keyword": "Ziyolilar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Ziyolilar&go=Go"
+        },
+        {
+          "keyword": "Qurultay",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qurultay&go=Go"
+        },
+        {
+          "keyword": "1917",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1917&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Turkiston Muhtoriyatining E'lon Qilinishi",
+      "content_type": "PARAGRAPH",
+      "content": "1917-yil 27-noyabrda Qo'qonda to'rtinchi favqulodda umummilliy musulmon qurultayi bo'lib o'tdi. Qurultayda 200 dan ortiq delegat ishtirok etdi. Ular Turkiston muhtoriyatini e'lon qilishga qaror qildilar. Muhtoriyat Rossiya Federativ Respublikasi tarkibida bo'lishi kerak edi. Vaqtinchalik muhtoriyat hukumati tuzildi. Mustafo Cho'qay bosh vazir etib saylandi. Bu Turkiston tarixida muhim voqea edi - birinchi milliy hukumat.",
+      "keywords": [
+        "Qo'qon",
+        "27-noyabr",
+        "Qurultay",
+        "Mustafo Cho'qay"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Qo'qon",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qo%27qon&go=Go"
+        },
+        {
+          "keyword": "27-noyabr",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=27-noyabr&go=Go"
+        },
+        {
+          "keyword": "Qurultay",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qurultay&go=Go"
+        },
+        {
+          "keyword": "Mustafo Cho'qay",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Mustafo%20Cho%27qay&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Muhtoriyat Hukumatining Tuzilishi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Bosh vazir: Mustafo Cho'qay",
+        "Ichki ishlar vaziri: Ubaydullo Xo'jayev",
+        "Harbiy vazir: Irgash Xo'jayev",
+        "Moliya vaziri: Muhammadjon Tinishboyev",
+        "Tashqi ishlar vaziri: Usman Xo'jayev",
+        "Ma'orif vaziri: Abdulla Muhtarov",
+        "Jami 12 ta vazirlik tashkil etildi",
+        "Shariat va adat qonunlari asosida boshqaruv"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Mustafo Cho'qay (1890-1941)",
+      "content_type": "PARAGRAPH",
+      "content": "Mustafo Cho'qay - Turkiston muhtoriyatining bosh vaziri, milliy harakat yetakchisi. Qo'qonda tug'ilgan, Toshkent va Rossiyada ta'lim olgan. Jadidchilik harakatida faol ishtirok etgan. Gazetachi, yozuvchi va siyosatchi. 1917-yilda Turkiston muhtoriyati bosh vaziri etib saylandi. Muhtoriyat tugatilgandan keyin Rossiyadan chiqib ketdi. Parij va Istanbulda yashadi, Turkiston mustaqilligi uchun kurashni davom ettirdi. 1941-yilda Parijda vafot etdi.",
+      "keywords": [
+        "Cho'qay",
+        "Bosh vazir",
+        "Jadid",
+        "Ziyoli"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Cho'qay",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Cho%27qay&go=Go"
+        },
+        {
+          "keyword": "Bosh vazir",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Bosh%20vazir&go=Go"
+        },
+        {
+          "keyword": "Jadid",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Jadid&go=Go"
+        },
+        {
+          "keyword": "Ziyoli",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Ziyoli&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Muhtoriyatning Dasturi va Maqsadlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Turkistonda demokratik boshqaruv o'rnatish",
+        "Milliy madaniyat va ta'limni rivojlantirish",
+        "Iqtisodiyotni modernizatsiya qilish",
+        "Shariat va adat qonunlarini saqlab qolish",
+        "Rossiya bilan federativ munosabatlar",
+        "Barcha millatlar va dinlar tengligini ta'minlash",
+        "Yer va suv masalalarini hal qilish",
+        "Turkiston xalqlarining birligi"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "COMPARISON",
+      "title": "Muhtoriyat va Bolsheviklar",
+      "left_title": "Turkiston muhtoriyati",
+      "left_points": [
+        "Milliy davlat qurilishi",
+        "Demokratik tamoyillar",
+        "Islom va an'analarni hurmat",
+        "Rossiya bilan federatsiya",
+        "Tinch yo'l bilan islohotlar"
+      ],
+      "right_title": "Bolsheviklar",
+      "right_points": [
+        "Sovet hokimiyati",
+        "Kommunistik ideologiya",
+        "Din va an'analarga qarshi",
+        "Markazlashgan boshqaruv",
+        "Zo'ravonlik va inqilob"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Muhtoriyatning Faoliyati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Qo'qonda markaziy hukumat tashkil etildi",
+        "Mahalliy boshqaruv organlari yaratildi",
+        "O'zbek tilida rasmiy hujjatlar chiqarildi",
+        "Milliy armiya tuzish boshlandi",
+        "Ma'orif va madaniyat ishlari olib borildi",
+        "Ammo moliyaviy qiyinchiliklar katta edi",
+        "Faqat ikki oy faoliyat ko'rsata oldi"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Bolsheviklar va Muhtoriyat",
+      "content_type": "PARAGRAPH",
+      "content": "1917-yil oktyabrda bolsheviklar Rossiyada hokimiyatni qo'lga kiritdilar. Turkistonda ham Toshkent Sovetlari hokimiyat o'rnatdi. Bolsheviklar Turkiston muhtoriyatini tan olmadilar. Ular muhtoriyatni 'burjua-millatchil' harakat deb hisoblashdi. 1918-yil fevralda bolsheviklar Qo'qonga hujum qildilar. Qattiq janglardan keyin muhtoriyat hukumati ag'darildi. Qo'qon shahri vayron qilindi, minglab odam halok bo'ldi. Muhtoriyat yetakchilari qochib ketishdi yoki hibsga olindi.",
+      "keywords": [
+        "Bolsheviklar",
+        "1918",
+        "Qo'qon",
+        "Tugatildi"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Bolsheviklar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Bolsheviklar&go=Go"
+        },
+        {
+          "keyword": "1918",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1918&go=Go"
+        },
+        {
+          "keyword": "Qo'qon",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qo%27qon&go=Go"
+        },
+        {
+          "keyword": "Tugatildi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Tugatildi&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Qo'qon Fojiasi (1918-Yil Fevral)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Bolshevik qo'shinlari Qo'qonga hujum qildi",
+        "Uch kun davom etgan qattiq janglar",
+        "Muhtoriyat qo'shinlari qarshilik ko'rsatdi",
+        "Shahar vayron qilindi va yondirildi",
+        "10,000-25,000 odam halok bo'ldi",
+        "Muhtoriyat hukumati tarqatildi",
+        "Bu Turkiston tarixidagi qora kunlardan biri"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Muhtoriyatning Tarixiy Ahamiyati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Turkistonda birinchi milliy hukumat tajribasi",
+        "Milliy mustaqillik g'oyasining kuchayishi",
+        "Demokratik boshqaruv tamoyillarini sinash",
+        "Milliy ziyolilarning siyosiy faolligi",
+        "Turkiston xalqlarining birlashish urinishi",
+        "Keyingi milliy harakatlarga ilhom berdi",
+        "Mustaqillik yo'lidagi muhim qadam"
+      ]
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "1917-yilda Turkiston muhtoriyati e'lon qilindi - birinchi milliy hukumat",
+        "Mustafo Cho'qay boshchiligida demokratik davlat qurilishga urinildi",
+        "Muhtoriyat Rossiya tarkibida avtonоmiya maqsadini ko'zladi",
+        "1918-yil fevralda bolsheviklar tomonidan zo'ravonlik bilan tugatildi",
+        "Muhtoriyat tajribasi Turkiston milliy harakatida muhim o'rin tutadi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

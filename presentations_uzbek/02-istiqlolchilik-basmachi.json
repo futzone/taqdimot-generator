@@ -1,0 +1,326 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "O'zbekiston tarixi",
+    "topic": "Turkistonda Istiqlolchilik Harakatlari va Bolsheviklarga Qarshi Kurash",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Turkistonda Istiqlolchilik Harakatlari",
+      "subtitle": "Bolsheviklar Tuzumiga Qarshi Kurash (1918-1924)",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "O'zbekiston tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#8B0000",
+          "#A52A2A",
+          "#CD5C5C"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Bolshevik hokimiyatining o'rnatilishi",
+        "Basmachi harakati: sabablari va boshlanishi",
+        "Basmachi harakatining yetakchilari",
+        "Asosiy qo'zg'olonlar va janglar",
+        "Enver poshoning roli",
+        "Bolsheviklar strategiyasi va qatag'onlar",
+        "Harakatning tugatilishi va oqibatlari"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Bolshevik Hokimiyatining O'rnatilishi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1917-yil oktyabrda bolsheviklar Rossiyada hokimiyatni oldi",
+        "1918-yilda Turkistonda Sovet hokimiyati o'rnatildi",
+        "Muhtoriyat hukumati zo'ravonlik bilan tugatildi",
+        "Mahalliy aholining noroziligi kuchaydi",
+        "Yer, mulk va din masalalarida ziddiyatlar",
+        "Harbiy kommunizm siyosati qo'llanildi",
+        "Xalq orasida qarshilik harakati boshlandi"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Basmachi Harakati: Sabablari",
+      "content_type": "PARAGRAPH",
+      "content": "Basmachi harakati - Turkistonda bolshevik hokimiyatiga qarshi milliy ozodlik harakati. Harakatning asosiy sabablari: bolsheviklar tomonidan zo'ravonlik, diniy va milliy ta'qiblar, yer va mulkning majburiy tortib olinishi, mahalliy an'ana va urf-odatlarga hujum, harbiy kommunizm siyosatining og'irligi. Xalq orasida 'basmachi' (bosqinchi, qaroqchi) deb atalgan, ammo aslida bu milliy qarshilik harakati edi. 1918-yildan 1924-yilgacha davom etdi.",
+      "keywords": [
+        "Basmachi",
+        "Qarshilik",
+        "Milliy harakat",
+        "1918-1924"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Basmachi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Basmachi&go=Go"
+        },
+        {
+          "keyword": "Qarshilik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qarshilik&go=Go"
+        },
+        {
+          "keyword": "Milliy harakat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Milliy%20harakat&go=Go"
+        },
+        {
+          "keyword": "1918-1924",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1918-1924&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TIMELINE",
+      "title": "Basmachi Harakati Xronologiyasi",
+      "timeline_items": [
+        {
+          "year": "1918",
+          "event": "Harakatning boshlanishi - Farg'ona vodiysi"
+        },
+        {
+          "year": "1919-1920",
+          "event": "Harakatning kengayishi - butun Turkiston"
+        },
+        {
+          "year": "1921",
+          "event": "Enver poshoning kelishi - harakatning cho'qqisi"
+        },
+        {
+          "year": "1922",
+          "event": "Enver poshoning halok bo'lishi"
+        },
+        {
+          "year": "1923-1924",
+          "event": "Harakatning bostirilishi"
+        },
+        {
+          "year": "1926-1931",
+          "event": "Qoldiq qo'zg'olonlar"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Basmachi Harakatining Yetakchilari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Madaminbek - Farg'ona basmachilari rahbari",
+        "Irgash - Shimoliy Farg'ona yetakchisi",
+        "Qurshirmat - Sharqiy Buxoro sardori",
+        "Enver posha - Turkiston islom armiyasi qo'mondoni",
+        "Junaid xon - Xorazm basmachilari rahbari",
+        "Ibragimbek - Farg'ona qo'mondoni",
+        "Har bir yetakchi o'z hududida faoliyat ko'rsatdi"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Madaminbek (1886-1931)",
+      "content_type": "PARAGRAPH",
+      "content": "Madaminbek - basmachi harakatining eng mashhur yetakchilaridan biri. Farg'ona vodiysida tug'ilgan, harbiy ta'lim olgan. 1918-yildan bolsheviklarga qarshi kurashni boshladi. Farg'ona va Andijon atrofida faoliyat ko'rsatdi. Minglab qo'shinni boshqardi. Gerilya urushi taktikasini qo'lladi. 1920-1921 yillarda katta hududlarni nazorat qildi. Enver posha bilan hamkorlik qildi. 1931-yilda Afg'onistonda hibsga olinib, Sovet Ittifoqiga topshirildi va qatl qilindi.",
+      "keywords": [
+        "Madaminbek",
+        "Farg'ona",
+        "Basmachi",
+        "Yetakchi"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Madaminbek",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Madaminbek&go=Go"
+        },
+        {
+          "keyword": "Farg'ona",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Farg%27ona&go=Go"
+        },
+        {
+          "keyword": "Basmachi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Basmachi&go=Go"
+        },
+        {
+          "keyword": "Yetakchi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Yetakchi&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Enver Posha va Turkiston (1921-1922)",
+      "content_type": "PARAGRAPH",
+      "content": "Enver posha - turk harbiy arbobi, Turkistonga 1921-yilda keldi. U Turkiston islom armiyasini tashkil qildi va basmachi harakatini birlashtirdi. Enver poshaning maqsadi - Turkistonda mustaqil islom davlati yaratish. U zamonaviy harbiy taktika va tashkilotni joriy etdi. 1921-yil oxiri va 1922-yil boshida basmachi harakati eng kuchli davrini boshdan kechirdi. Ammo 1922-yil 4-avgustda Boljon yaqinida qizil armiya bilan jangda halok bo'ldi. Uning o'limi harakatni zaiflashtirdi.",
+      "keywords": [
+        "Enver posha",
+        "1921-1922",
+        "Islom armiyasi",
+        "Turk"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Enver posha",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Enver%20posha&go=Go"
+        },
+        {
+          "keyword": "1921-1922",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1921-1922&go=Go"
+        },
+        {
+          "keyword": "Islom armiyasi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Islom%20armiyasi&go=Go"
+        },
+        {
+          "keyword": "Turk",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Turk&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "COMPARISON",
+      "title": "Basmachi va Qizil Armiya",
+      "left_title": "Basmachi qo'shinlari",
+      "left_points": [
+        "Gerilya urushi taktikasi",
+        "Mahalliy aholining qo'llab-quvvatlashi",
+        "Tog'li va cho'l hududlarni bilish",
+        "Diniy va milliy g'oyalar",
+        "Ammo zaif qurollanish va tashkilot"
+      ],
+      "right_title": "Qizil armiya",
+      "right_points": [
+        "Zamonaviy harbiy taktika",
+        "Kuchli qurollanish",
+        "Markazlashgan qo'mondonlik",
+        "Kommunistik ideologiya",
+        "Ammo mahalliy sharoitni bilmaslik"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Asosiy Qo'zg'olon Hududlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Farg'ona vodiysi - harakatning markazi",
+        "Sharqiy Buxoro (Tojikiston) - Qurshirmat faoliyati",
+        "Xorazm - Junaid xon qo'zg'oloni",
+        "Samarqand va Qashqadaryo - mahalliy qo'zg'olonlar",
+        "Surxondaryo - Ibragimbek harakati",
+        "Tog'li hududlar - basmachilarga qo'rg'on",
+        "Afg'oniston chegarasi - qochish yo'li"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Bolsheviklar Strategiyasi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Harbiy qatag'on - qizil armiya yuborish",
+        "Mahalliy aholini basmachilarga qarshi jalb qilish",
+        "Iqtisodiy bosim - oziq-ovqat blokadasі",
+        "Siyosiy manеvrlar - ba'zi yetakchilarni razil qilish",
+        "Yangi iqtisodiy siyosat (NEP) - iqtisodiy yengilliklar",
+        "Milliy kadrlar tayyorlash - mahalliy kommunistlar",
+        "Diniy va madaniy ta'qiblar"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Harakatning Bostirilishi",
+      "content_type": "PARAGRAPH",
+      "content": "1922-yildan keyin basmachi harakati bosqichma-bosqich zaiflab bordi. Enver poshaning o'limi, qizil armiyaning kuchayishi, NEP siyosatining qisman yengillik berishi, mahalliy aholining charchashi - bularning barchasi harakatni zaiflashtirdi. 1924-yilga kelib asosiy qo'zg'olonlar bostirildi. Ammo ayrim hududlarda 1930-yillargacha qarshilik davom etdi. Ko'plab basmachi yetakchilari Afg'oniston, Eron va Turkiyaga qochib ketishdi. Minglab odam qatl qilindi yoki surgun qilindi.",
+      "keywords": [
+        "Bostirish",
+        "1924",
+        "Zaiflanish",
+        "Qochish"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Bostirish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Bostirish&go=Go"
+        },
+        {
+          "keyword": "1924",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1924&go=Go"
+        },
+        {
+          "keyword": "Zaiflanish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Zaiflanish&go=Go"
+        },
+        {
+          "keyword": "Qochish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qochish&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Basmachi Harakatining Oqibatlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Minglab odam halok bo'ldi - harbchilar va tinch aholi",
+        "Iqtisodiyot vayron bo'ldi - qishloqlar yondirildi",
+        "Ko'plab odamlar Afg'onistonga qochdi",
+        "Sovet hokimiyati mustahkamlandi",
+        "Milliy ziyolilar qatag'onga uchradi",
+        "Diniy va madaniy hayot cheklandi",
+        "Ammo milliy qarshilik ruhi saqlanib qoldi"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Tarixiy Baho",
+      "quote_text": "Basmachi harakati Turkiston xalqlarining erkinlik va mustaqillik uchun kurashi edi.",
+      "quote_author": "Zamonaviy o'zbek tarixchilari",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "Basmachi harakati (1918-1924) bolshevik hokimiyatiga qarshi milliy qarshilik edi",
+        "Madaminbek, Enver posha va boshqalar harakatni boshqardilar",
+        "Gerilya urushi taktikasi qo'llanildi, ammo qizil armiya kuchliroq edi",
+        "1924-yilga kelib harakat asosan bostirildi",
+        "Bu Turkiston tarixida milliy ozodlik uchun kurashning muhim sahifasi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

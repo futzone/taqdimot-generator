@@ -1,0 +1,316 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "Jahon tarixi",
+    "topic": "Xitoyda Taypinlarning Dehqon Urushi",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Tayping Qo'zg'oloni",
+      "subtitle": "Xitoyda Taypinlarning Dehqon Urushi (1850-1864)",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "Jahon tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#4A0E0E",
+          "#8B1A1A",
+          "#C62828"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Qo'zg'olon sabablari va zamin",
+        "Xun Syutsyuan va Tayping ideologiyasi",
+        "Qo'zg'olonning boshlanishi va tarqalishi",
+        "Tayping davlati va islohotlari",
+        "Qo'zg'olonning cho'qqisi",
+        "Mag'lubiyat va oqibatlar"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Qo'zg'olon Sabablari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Dehqonlarning og'ir ahvoli - yuqori soliqlar va yer yetishmovchiligi",
+        "Aholi haddan tashqari ko'payishi - 300 million dan ortiq",
+        "Qing sulolasining zaiflanishi va korruptsiya",
+        "Afyun urushlaridan keyin (1839-1842) milliy xo'rlanish",
+        "Tabiiy ofatlar - toshqinlar va qurg'oqchilik",
+        "Manchjur hukmronligiga norozilik",
+        "Ijtimoiy adolatsizlik va qashshoqlik"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Xun Syutsyuan (1814-1864)",
+      "content_type": "PARAGRAPH",
+      "content": "Xun Syutsyuan - Tayping qo'zg'olonining rahbari va asoschisi. Kambag'al dehqon oilasidan chiqqan, davlat xizmatiga kirish imtihonlarida muvaffaqiyatsiz bo'lgan. Xristian missionerlarining ta'limotidan ta'sirlandi va o'ziga xos diniy tizim yaratdi - o'zini Iso Masihning ukasi deb e'lon qildi. Karizmatik shaxs bo'lib, minglab tarafdorlarni jalb qildi. 'Osmon podsholigi' (Tayping Tianguo) davlatini yaratdi. 1864-yilda Nankin qurshovi paytida vafot etdi.",
+      "keywords": [
+        "Xun Syutsyuan",
+        "Rahbar",
+        "Xristianlik",
+        "1814-1864"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Xun Syutsyuan",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Xun%20Syutsyuan&go=Go"
+        },
+        {
+          "keyword": "Rahbar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Rahbar&go=Go"
+        },
+        {
+          "keyword": "Xristianlik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Xristianlik&go=Go"
+        },
+        {
+          "keyword": "1814-1864",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1814-1864&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TIMELINE",
+      "title": "Tayping Qo'zg'oloni Xronologiyasi",
+      "timeline_items": [
+        {
+          "year": "1850",
+          "event": "Guangsi provinsiyasida qo'zg'olon boshlandi"
+        },
+        {
+          "year": "1851",
+          "event": "Osmon podsholigi e'lon qilindi"
+        },
+        {
+          "year": "1853",
+          "event": "Nankin egallandi - poytaxt qilindi"
+        },
+        {
+          "year": "1856-1860",
+          "event": "Ichki mojaro va zaiflanish"
+        },
+        {
+          "year": "1864",
+          "event": "Nankin quladi, qo'zg'olon tugatildi"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Tayping Ideologiyasi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Xristianlik va xitoy an'analarining aralashmasi",
+        "Xun Syutsyuan - Iso Masihning ukasi",
+        "Barcha odamlar aka-uka va opa-singillar",
+        "Mulkning umumiy egaligi",
+        "Erkaklar va ayollar tengligi",
+        "Afyun, tamaki, spirtli ichimliklar man etildi",
+        "Manchjur sulolasini ag'darish maqsadi"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Qo'zg'olonning Tarqalishi (1850-1853)",
+      "content_type": "PARAGRAPH",
+      "content": "1850-yilda Guangsi provinsiyasida boshlanган qo'zg'olon tezda tarqaldi. Minglab qashshoq dehqonlar, ishchilar va norozilар qo'shildi. Taypinlar shimolga yo'l oldilar, bir necha shaharlarni egallashdi. 1853-yilda Yangtszы daryosi bo'yidagi Nankin shahrini egallashdi va uni poytaxt qilishdi. Qo'zg'olon cho'qqisida 30 million odam yashaydigan hududni nazorat qildi. Bu tarixdagi eng katta dehqon qo'zg'olonlaridan biri edi.",
+      "keywords": [
+        "Tarqalish",
+        "Nankin",
+        "1853",
+        "Poytaxt"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Tarqalish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Tarqalish&go=Go"
+        },
+        {
+          "keyword": "Nankin",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Nankin&go=Go"
+        },
+        {
+          "keyword": "1853",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1853&go=Go"
+        },
+        {
+          "keyword": "Poytaxt",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Poytaxt&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Tayping Davlati va Islohotlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Yer reformasi: yerlar dehqonlarga teng taqsimlandi",
+        "Soliq tizimi yengillashtrildi",
+        "Ayollar huquqlari kengaytirildi - harbiy xizmat, ta'lim",
+        "Qullik va oyoq bog'lash bekor qilindi",
+        "Konfutsiychilik rad etildi",
+        "Yangi kalendar va tizimlar joriy etildi",
+        "Ammo amalda ko'p islohotlar amalga oshmadi"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "COMPARISON",
+      "title": "Tayping Davlati va Qing Imperiyasi",
+      "left_title": "Tayping davlati",
+      "left_points": [
+        "Xristian-xitoy ideologiyasi",
+        "Yer tengligi va islohotlar",
+        "Ayollar huquqlari",
+        "Dehqonlar qo'llab-quvvatlashi",
+        "Yangi ijtimoiy tuzum"
+      ],
+      "right_title": "Qing imperiyasi",
+      "right_points": [
+        "Konfutsiychilik",
+        "Feodal yer egaligi",
+        "An'anaviy ayollar maqomi",
+        "Zodagonlar qo'llab-quvvatlashi",
+        "Qadimiy tuzum"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Ichki Mojaro va Zaiflanish (1856-1860)",
+      "content_type": "PARAGRAPH",
+      "content": "1856-yilda Tayping rahbariyatida kuchli ichki mojaro boshlandi. Xun Syutsyuan va uning yaqin hamkorlari o'rtasida hokimiyat uchun kurash ketdi. Minglab taypinlar ichki qirg'inda halok bo'ldi. Bu mojaro qo'zg'olonni jiddiy zaiflashtirdi. Shu bilan birga, Qing hukumati G'arb davlatlarining yordami va yangi armiyalar (Li Xunchjan va Tseng Guofan rahbarligida) bilan kuchaydi. Taypinlar mudofaaga o'tdi.",
+      "keywords": [
+        "Ichki mojaro",
+        "1856",
+        "Zaiflanish"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Ichki mojaro",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Ichki%20mojaro&go=Go"
+        },
+        {
+          "keyword": "1856",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1856&go=Go"
+        },
+        {
+          "keyword": "Zaiflanish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Zaiflanish&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "G'arb Davlatlarining Roli",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Dastlab taypinlar xristian harakati sifatida qiziqish uyg'otdi",
+        "Ammo taypinlarning g'alati ideologiyasi va tartibsizligi",
+        "G'arb savdo manfaatlari Qing hukumati bilan bog'liq edi",
+        "Angliya va Fransiya Qing hukumatini qo'llab-quvvatladi",
+        "G'arb qurollari va harbiy maslahatchilar",
+        "Shanxay atrofida taypinlarga qarshi kurash",
+        "G'arb yordami Qing g'alabasida muhim rol o'ynadi"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Nankinning Qulashi (1864)",
+      "content_type": "PARAGRAPH",
+      "content": "1864-yil iyulda Qing armiyalari Nankinni qurshab oldi. Shahar ikki yildan ortiq qurshov ostida bo'ldi. Ichida ochlik va kasalliklar tarqaldi. Xun Syutsyuan 1864-yil iyunda vafot etdi (zaharlanish yoki kasallik). Uning o'g'li qisqa vaqt rahbarlik qildi. 1864-yil 19-iyulda Qing askarlari shaharni bosib oldi. Katta qirg'in bo'ldi, 100,000 dan ortiq odam halok bo'ldi. Bu Tayping qo'zg'olonining oxiri edi.",
+      "keywords": [
+        "Nankin",
+        "1864",
+        "Qulash",
+        "Qirg'in"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Nankin",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Nankin&go=Go"
+        },
+        {
+          "keyword": "1864",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1864&go=Go"
+        },
+        {
+          "keyword": "Qulash",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qulash&go=Go"
+        },
+        {
+          "keyword": "Qirg'in",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qirg%27in&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Qo'zg'olonning Oqibatlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "20-30 million odam halok bo'ldi - tarixdagi eng qonli mojarolardan biri",
+        "Janubiy Xitoy vayron bo'ldi - shaharlar, qishloqlar",
+        "Iqtisodiyot qattiq zarar ko'rdi",
+        "Qing sulolasi zaiflab qoldi, ammo saqlanib qoldi",
+        "G'arb ta'siri kuchaydi",
+        "Keyingi islohotlar va o'zgarishlarga yo'l ochdi",
+        "Xitoy tarixida chuqur iz qoldirdi"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Tarixiy Baho",
+      "quote_text": "Tayping qo'zg'oloni dehqonlarning adolat va tenglik uchun kurashi edi, ammo u fojiali mag'lubiyat bilan yakunlandi.",
+      "quote_author": "Zamonaviy xitoy tarixchilari",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "Tayping qo'zg'oloni (1850-1864) Xitoy tarixidagi eng katta dehqon qo'zg'oloni edi",
+        "Xun Syutsyuan rahbarligida taypinlar Nankinni egallashdi va davlat yaratdilar",
+        "Yer reformasi va ijtimoiy tenglik g'oyalari ilgari surildi",
+        "Ichki mojaro va G'arb yordami bilan Qing hukumati g'alaba qozondi",
+        "20-30 million odam halok bo'ldi va Xitoy chuqur inqirozga tushdi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

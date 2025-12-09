@@ -1,0 +1,321 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "O'zbekiston tarixi",
+    "topic": "O'zbekiston Ikkinchi Jahon Urushi Yillarida (1941-1945)",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "O'zbekiston Ikkinchi Jahon Urushida",
+      "subtitle": "Buyuk Vatan Urushi Yillari (1941-1945)",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "O'zbekiston tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#B71C1C",
+          "#C62828",
+          "#D32F2F"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "Urushning boshlanishi va O'zbekiston",
+        "O'zbekistonliklarning frontdagi janglari",
+        "Front ortidagi mehnat",
+        "Evakuatsiya va sanoat",
+        "Qishloq xo'jaligi va oziq-ovqat ta'minoti",
+        "G'alaba va uning narxi"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Urushning Boshlanishi",
+      "content_type": "PARAGRAPH",
+      "content": "1941-yil 22-iyunda fashistik Germaniya Sovet Ittifoqiga hujum qildi. Buyuk Vatan urushi boshlandi. O'zbekiston ham darhol urush holatiga o'tdi. Respublikadan minglab erkaklar frontga chaqirildi. Barcha kuchlar g'alabaga qaratildi. O'zbekiston front va front orti uchun muhim baza bo'ldi. Urush davomida O'zbekistondan 1,5 millionga yaqin odam frontga ketdi. Ularning yarmidan ko'prog'i qaytib kelmadi.",
+      "keywords": [
+        "1941",
+        "Urush",
+        "Front",
+        "O'zbekiston"
+      ],
+      "image_urls": [
+        {
+          "keyword": "1941",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1941&go=Go"
+        },
+        {
+          "keyword": "Urush",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Urush&go=Go"
+        },
+        {
+          "keyword": "Front",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Front&go=Go"
+        },
+        {
+          "keyword": "O'zbekiston",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=O%27zbekiston&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "title": "Urush Yillari O'zbekistonda",
+      "timeline_items": [
+        {
+          "year": "1941-06-22",
+          "event": "Urush boshlandi"
+        },
+        {
+          "year": "1941-1942",
+          "event": "Evakuatsiya - korxonalar va odamlar"
+        },
+        {
+          "year": "1942-1943",
+          "event": "Front ortida ishlab chiqarish cho'qqisi"
+        },
+        {
+          "year": "1944",
+          "event": "O'zbekiston qahramonlari frontda"
+        },
+        {
+          "year": "1945-05-09",
+          "event": "G'alaba kuni"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "O'zbekistonlilar Frontda",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1,5 million o'zbekistonlik frontga ketdi",
+        "120 dan ortiq o'zbekistonlik Sovet Ittifoqi Qahramoni",
+        "Minglab orden va medallar bilan taqdirlandi",
+        "Barcha frontlarda jang qildilar",
+        "Berlin, Varshava, Praga ozod qilishda ishtirok etdilar",
+        "Ko'plab qahramonlik ko'rsatdilar",
+        "800,000 dan ortiq odam qaytib kelmadi"
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "O'zbekiston Qahramonlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Sobir Rahimov - Sovet Ittifoqi Qahramoni",
+        "Zebo Ganieva - ayol-qahramоn, tibbiy hamshira",
+        "Halima Xudoyberdieva - ayol-snayper",
+        "Tohir Sodiqov - tankchi, ikki marta Qahramon",
+        "Shaymardon Shoymardonov - aviator",
+        "Minglab boshqa qahramonlar",
+        "Ularning xotirasi abadiy yashaydi"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Front Ortida Mehnat",
+      "content_type": "PARAGRAPH",
+      "content": "O'zbekiston front orti uchun muhim baza bo'ldi. Respublikada harbiy texnika, qurol, o'q-dorilar, kiyim-kechak, oziq-ovqat ishlab chiqarildi. 'Hamma narsa front uchun, hamma narsa g'alaba uchun!' shiori ostida ishlandi. Ayollar, qariyalar va o'smirlar ishlab chiqarishda ishladilar. Kuniga 12-16 soat mehnat qildilar. O'zbekiston frontga 2,5 milliard rubl qiymatidagi mahsulot yubordi.",
+      "keywords": [
+        "Front orti",
+        "Mehnat",
+        "Ishlab chiqarish",
+        "G'alaba"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Front orti",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Front%20orti&go=Go"
+        },
+        {
+          "keyword": "Mehnat",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Mehnat&go=Go"
+        },
+        {
+          "keyword": "Ishlab chiqarish",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Ishlab%20chiqarish&go=Go"
+        },
+        {
+          "keyword": "G'alaba",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=G%27alaba&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Evakuatsiya va Sanoat",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "100 dan ortiq korxona O'zbekistonga ko'chirildi",
+        "1 million dan ortiq evakuatsiya qilingan odam qabul qilindi",
+        "Yangi zavodlar va fabrikalar qurildi",
+        "Toshkent, Samarqand, Farg'ona - sanoat markazlari",
+        "Samolyot, tank qismlari ishlab chiqarildi",
+        "To'qimachilik va oziq-ovqat sanoati kengaydi",
+        "O'zbekiston sanoat respublikasiga aylandi"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "COMPARISON",
+      "title": "Front va Front Orti",
+      "left_title": "Frontda",
+      "left_points": [
+        "1,5 million o'zbekistonlik jang qildi",
+        "Qahramonlik va jasorat",
+        "Og'ir janglar va qurbonlar",
+        "Dushmanni mag'lub etish",
+        "G'alaba uchun kurash"
+      ],
+      "right_title": "Front ortida",
+      "right_points": [
+        "Ayollar, qariyalar, o'smirlar mehnat qildi",
+        "Ishlab chiqarish va ta'minot",
+        "Og'ir mehnat va qiyinchiliklar",
+        "Frontni qo'llab-quvvatlash",
+        "G'alaba uchun ishlab chiqarish"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Qishloq Xo'jaligi va Oziq-Ovqat",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Qishloqda asosan ayollar va qariyalar qoldi",
+        "Paxta va g'alla ishlab chiqarish davom etdi",
+        "Frontga oziq-ovqat yuborildi",
+        "Og'ir sharoitlarda mehnat qildilar",
+        "Texnika va yoqilg'i tanqisligi",
+        "Ammo rejalar bajarildi",
+        "Qishloq xalqining qurbonligi katta"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Evakuatsiya Qilinganlar va Yetimlar",
+      "content_type": "PARAGRAPH",
+      "content": "Urush davomida O'zbekiston 1 million dan ortiq evakuatsiya qilingan odamni qabul qildi. Ular Rossiya, Ukraina, Belarus va boshqa hududlardan keldilar. O'zbek xalqi ularni mehribonlik bilan qabul qildi. Ko'plab yetim bolalar O'zbek oilalariga asrab olindi. 'O'zbek xalqining mehribonligi' butun SSSR bo'ylab mashhur bo'ldi. Bu o'zbek xalqining insonparvarligini ko'rsatdi.",
+      "keywords": [
+        "Evakuatsiya",
+        "Yetimlar",
+        "Mehribonlik",
+        "Insonparvarlik"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Evakuatsiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Evakuatsiya&go=Go"
+        },
+        {
+          "keyword": "Yetimlar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Yetimlar&go=Go"
+        },
+        {
+          "keyword": "Mehribonlik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Mehribonlik&go=Go"
+        },
+        {
+          "keyword": "Insonparvarlik",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Insonparvarlik&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Madaniyat va San'at Urush Yillarida",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Yozuvchi va shoirlar frontga bag'ishlangan asarlar yaratdilar",
+        "Teatr va kino ishlab chiqarish davom etdi",
+        "Konsertlar va tomoshalar - jangchilarni ruhlantirish",
+        "Ko'plab san'atkorlar frontga ketdi",
+        "Evakuatsiya qilingan san'atkorlar O'zbekistonda ishladi",
+        "Madaniyat g'alabaga hissa qo'shdi",
+        "Xalqning ma'naviyatini mustahkamladi"
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "G'alaba va Uning Narxi",
+      "content_type": "PARAGRAPH",
+      "content": "1945-yil 9-mayda Germaniya taslim bo'ldi. Buyuk Vatan urushi g'alaba bilan yakunlandi. O'zbekiston xalqi ham bu g'alabaga katta hissa qo'shdi. Ammo narx juda qimmat edi: 800,000 dan ortiq o'zbekistonlik qaytib kelmadi. Minglab oilalar otasiz, ukasiz, o'g'ilsiz qoldi. Respublika iqtisodiyoti vayron bo'ldi. Ammo o'zbek xalqi g'urur bilan g'alabani nishonladi. Qahramonlarning xotirasi abadiy yashaydi.",
+      "keywords": [
+        "G'alaba",
+        "1945",
+        "Qurbonlar",
+        "Xotira"
+      ],
+      "image_urls": [
+        {
+          "keyword": "G'alaba",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=G%27alaba&go=Go"
+        },
+        {
+          "keyword": "1945",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1945&go=Go"
+        },
+        {
+          "keyword": "Qurbonlar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qurbonlar&go=Go"
+        },
+        {
+          "keyword": "Xotira",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Xotira&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "QUOTE",
+      "title": "Urush Haqida",
+      "quote_text": "O'zbekiston xalqi Buyuk Vatan urushida qahramonlik va mehnatsevarlik namunasini ko'rsatdi. Biz qahramonlarimizni faxr bilan eslaymiz.",
+      "quote_author": "O'zbekiston Respublikasi Prezidenti",
+      "background_style": {
+        "type": "solid",
+        "color": "#F5F5F5"
+      }
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "1941-1945 yillarda O'zbekiston Buyuk Vatan urushida faol ishtirok etdi",
+        "1,5 million o'zbekistonlik frontda jang qildi, 800,000 dan ortiq qaytib kelmadi",
+        "Front ortida ayollar, qariyalar va o'smirlar qahramonona mehnat qildilar",
+        "O'zbekiston evakuatsiya qilinganlarni mehribonlik bilan qabul qildi",
+        "O'zbek xalqining qurbonligi va jasorati g'alabaga katta hissa qo'shdi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

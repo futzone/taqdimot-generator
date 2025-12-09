@@ -1,0 +1,329 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "O'zbekiston tarixi",
+    "topic": "Xiva Xonligi va Buxoro Amirligining Tugatilishi",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Xiva Xonligi va Buxoro Amirligining Tugatilishi",
+      "subtitle": "1920-Yil: Milliy Davlatlarning Qulashi",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "O'zbekiston tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#4A148C",
+          "#6A1B9A",
+          "#8E24AA"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "1920-yilgacha Xiva va Buxoroning ahvoli",
+        "Buxoro amirligining qulashi",
+        "Xiva xonligining tugatilishi",
+        "Xalq Sovet Respublikalari yaratilishi",
+        "Yangi hukumatlarning siyosati",
+        "Milliy davlatlarning yo'q qilinishi"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "1920-Yilgacha Xiva va Buxoro",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Xiva xonligi va Buxoro amirligi - mustaqil davlatlar",
+        "Rossiya protektorati ostida (XIX asr oxiridan)",
+        "An'anaviy islom davlatlari - shariat qonunlari",
+        "Iqtisodiy va ijtimoiy muammolar",
+        "Jadidchilik harakati - islohotchilar",
+        "1917-yildan keyin ichki ziddiyatlar kuchaydi",
+        "Bolsheviklar ta'siri oshdi"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TIMELINE",
+      "title": "Xiva va Buxoroning Tugatilishi",
+      "timeline_items": [
+        {
+          "year": "1920-02",
+          "event": "Xiva xonligiga qizil armiya hujumi"
+        },
+        {
+          "year": "1920-02-02",
+          "event": "Isfandiyorxon taxtdan ag'darildi"
+        },
+        {
+          "year": "1920-04-26",
+          "event": "Xorazm Xalq Sovet Respublikasi e'lon qilindi"
+        },
+        {
+          "year": "1920-08-29",
+          "event": "Qizil armiya Buxoroga hujum qildi"
+        },
+        {
+          "year": "1920-09-02",
+          "event": "Buxoro egallandi, amir qochdi"
+        },
+        {
+          "year": "1920-10-08",
+          "event": "Buxoro Xalq Sovet Respublikasi e'lon qilindi"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Buxoro Amirligi 1920-Yilda",
+      "content_type": "PARAGRAPH",
+      "content": "1920-yilda Buxoro amirligida Said Olimxon hukmronlik qilardi. Davlat ichki ziddiyatlar bilan to'lgan edi. Jadidlar va yoshlar islohotlarni talab qilishdi. Ammo amir konservativ siyosatni yuritdi. Bolsheviklar Buxoroda o'z ta'sirini oshirdilar. Ular 'Yosh buxoroliklar' harakatini qo'llab-quvvatladilar. 1920-yil avgustda qizil armiya Buxoroga hujum qildi. Amir qarshilik ko'rsatdi, ammo kuchlar teng emas edi. Buxoro bombardimon qilindi. 2-sentyabrda shahar egallandi. Amir Afg'onistonga qochdi.",
+      "keywords": [
+        "Buxoro",
+        "1920",
+        "Said Olimxon",
+        "Qizil armiya"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Buxoro",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Buxoro&go=Go"
+        },
+        {
+          "keyword": "1920",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1920&go=Go"
+        },
+        {
+          "keyword": "Said Olimxon",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Said%20Olimxon&go=Go"
+        },
+        {
+          "keyword": "Qizil armiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Qizil%20armiya&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Buxoroning Egallangishi",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1920-yil 29-avgust: Qizil armiya hujumi boshlandi",
+        "Frunze qo'mondonligidagi 10,000 askar",
+        "Buxoro mudofaachilari 30,000 kishi",
+        "Ammo zamonaviy qurol va tashkilot yo'q",
+        "Shahar bombardimon qilindi",
+        "2-sentyabr: Buxoro egallandi",
+        "Ark qal'asi vayron qilindi, ko'p odamlar halok bo'ldi"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Xiva Xonligi 1920-Yilda",
+      "content_type": "PARAGRAPH",
+      "content": "Xiva xonligida Isfandiyorxon hukmronlik qilardi. U 1918-yildan xon edi. Xonlikda ham ichki ziddiyatlar mavjud edi. Junaid xon - kuchli sarkarda, xonga qarshi edi. Yoshlar va jadidlar islohotlarni talab qilishdi. 1920-yil fevralda qizil armiya Xivaga yurish qildi. Xon qo'shinlari qarshilik ko'rsatdi, ammo mag'lub bo'ldi. 2-fevralda Isfandiyorxon taxtdan ag'darildi. Aprelda Xorazm Xalq Sovet Respublikasi e'lon qilindi. Bu Xiva xonligining oxiri edi.",
+      "keywords": [
+        "Xiva",
+        "1920",
+        "Isfandiyorxon",
+        "Junaid xon"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Xiva",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Xiva&go=Go"
+        },
+        {
+          "keyword": "1920",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1920&go=Go"
+        },
+        {
+          "keyword": "Isfandiyorxon",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Isfandiyorxon&go=Go"
+        },
+        {
+          "keyword": "Junaid xon",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Junaid%20xon&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "COMPARISON",
+      "title": "Buxoro va Xivaning Qulashi",
+      "left_title": "Buxoro amirligi",
+      "left_points": [
+        "1920-yil avgust-sentyabr",
+        "Qattiq qarshilik",
+        "Shahar bombardimon qilindi",
+        "Amir Afg'onistonga qochdi",
+        "Ko'p qon to'kildi"
+      ],
+      "right_title": "Xiva xonligi",
+      "right_points": [
+        "1920-yil fevral",
+        "Nisbatan tez quladi",
+        "Ichki ziddiyatlar kuchli",
+        "Xon taxtdan ag'darildi",
+        "Kamroq qarshilik"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Xorazm Xalq Sovet Respublikasi (1920-1924)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1920-yil 26-aprelda e'lon qilindi",
+        "Rasmiy ravishda mustaqil davlat",
+        "Amalda Sovet Rossiyasiga bog'liq",
+        "Poytaxti - Xiva (keyin Urganch)",
+        "Yoshlar va jadidlar hukumatda",
+        "Isloh va modernizatsiya urinishlari",
+        "1924-yilda milliy-hududiy chegaralashda tugatildi"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Buxoro Xalq Sovet Respublikasi (1920-1924)",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1920-yil 8-oktyabrda e'lon qilindi",
+        "Rasmiy ravishda mustaqil davlat",
+        "Amalda Sovet Rossiyasiga bog'liq",
+        "Poytaxti - Buxoro",
+        "Fayzulla Xo'jayev - hukumat rahbari",
+        "Iqtisodiy va ijtimoiy islohotlar",
+        "1924-yilda milliy-hududiy chegaralashda tugatildi"
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Fayzulla Xo'jayev (1896-1938)",
+      "content_type": "PARAGRAPH",
+      "content": "Fayzulla Xo'jayev - Buxoro Xalq Sovet Respublikasi rahbari, keyinchalik O'zSSR rahbari. Buxoroda boy savdogar oilasida tug'ilgan. Jadidchilik harakatida faol ishtirok etgan. 'Yosh buxoroliklar' tashkilotining yetakchisi. 1920-yilda Buxoro amirligi ag'darilganda hukumat rahbari bo'ldi. 1924-yildan O'zSSR hukumat rahbari. 1937-yilda 'xalq dushmani' deb hibsga olindi va 1938-yilda qatl qilindi. Keyinchalik oqlandi.",
+      "keywords": [
+        "Xo'jayev",
+        "Buxoro",
+        "Jadid",
+        "Rahbar"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Xo'jayev",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Xo%27jayev&go=Go"
+        },
+        {
+          "keyword": "Buxoro",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Buxoro&go=Go"
+        },
+        {
+          "keyword": "Jadid",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Jadid&go=Go"
+        },
+        {
+          "keyword": "Rahbar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Rahbar&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Yangi Hukumatlarning Siyosati",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Yer reformasi - yerlarni dehqonlarga taqsimlash",
+        "Diniy muassasalarni cheklash",
+        "Ta'lim tizimini isloh qilish",
+        "Ayollar huquqlarini kengaytirish",
+        "Sanoat va savdoni rivojlantirish",
+        "Ammo amalda Moskva nazorati",
+        "Milliy madaniyatni saqlab qolish urinishlari"
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Xalq Noroziligi va Qarshilik",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Ko'pchilik xalq yangi hokimiyatni qabul qilmadi",
+        "Basmachi harakati kuchaydi",
+        "Diniy arboblar qarshilik ko'rsatdi",
+        "Qishloqlarda qo'zg'olonlar",
+        "Sharqiy Buxoroda Enver posha harakati",
+        "Qatag'onlar va zo'ravonlik",
+        "Minglab odam halok bo'ldi yoki qochdi"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "1924-Yil: Milliy-Hududiy Chegaralash",
+      "content_type": "PARAGRAPH",
+      "content": "1924-yilda O'rta Osiyoda milliy-hududiy chegaralash o'tkazildi. Xorazm va Buxoro Xalq Sovet Respublikalari tugatildi. Ularning o'rnida milliy asosda yangi respublikalar yaratildi: O'zbek SSR, Turkman SSR, Tojik ASSR (keyinchalik SSR). Xiva va Buxoro tarixi davlatlar sifatida tugadi. Ularning hududlari yangi respublikalar o'rtasida bo'linib ketdi. Bu O'rta Osiyoda yangi davr boshlanishini anglatdi.",
+      "keywords": [
+        "1924",
+        "Chegaralash",
+        "Tugatildi",
+        "Yangi respublikalar"
+      ],
+      "image_urls": [
+        {
+          "keyword": "1924",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1924&go=Go"
+        },
+        {
+          "keyword": "Chegaralash",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Chegaralash&go=Go"
+        },
+        {
+          "keyword": "Tugatildi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Tugatildi&go=Go"
+        },
+        {
+          "keyword": "Yangi respublikalar",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Yangi%20respublikalar&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "1920-yilda Xiva xonligi va Buxoro amirligi qizil armiya tomonidan ag'darildi",
+        "Xorazm va Buxoro Xalq Sovet Respublikalari yaratildi",
+        "Rasmiy ravishda mustaqil, ammo amalda Sovet Rossiyasiga bog'liq",
+        "1924-yilda milliy-hududiy chegaralashda bu respublikalar tugatildi",
+        "Asrlik milliy davlatlar tarixi yakuniga yetdi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "metadata": {
+    "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti",
+    "group": "777-guruh",
+    "student": "Qanchar Quyon",
+    "subject": "Jahon tarixi",
+    "topic": "XVII Asr II Yarmida Rossiyaning Ichki va Tashqi Siyosati",
+    "min_slides": 10,
+    "language": "uz"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_type": "TITLE_SLIDE",
+      "title": "Rossiya: Pyotr I Davri",
+      "subtitle": "XVII Asr II Yarmi: Islohotlar va Modernizatsiya",
+      "author_block": {
+        "student": "Qanchar Quyon",
+        "group": "777-guruh",
+        "subject": "Jahon tarixi",
+        "university": "Nizomiy nomidagi O'zbekiston Milliy Pedagogika Universiteti"
+      },
+      "background_style": {
+        "type": "gradient",
+        "colors": [
+          "#0F2027",
+          "#203A43",
+          "#2C5364"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "layout_type": "SECTION_HEADER",
+      "title": "Mavzu Rejasi",
+      "content_type": "ORDERED_LIST",
+      "content": [
+        "XVII asr II yarmida Rossiyaning ahvoli",
+        "Pyotr I ning hokimiyatga kelishi",
+        "Ichki islohotlar va modernizatsiya",
+        "Tashqi siyosat va urushlar",
+        "Shimoliy urush va Baltika dengiziga chiqish",
+        "Pyotr islohotlarining natijalari"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "XVII Asr II Yarmida Rossiya",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Iqtisodiy va harbiy jihatdan orqada qolgan",
+        "Dengizlarga chiqish yo'li yo'q",
+        "Zamonaviy armiya va flot mavjud emas",
+        "Feodal munosabatlar hukmronlik qiladi",
+        "Yevropadan izolyatsiya qilingan",
+        "Ta'lim va fan rivojlanmagan",
+        "Modernizatsiyaga katta ehtiyoj"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Pyotr I Buyuk (1672-1725)",
+      "content_type": "PARAGRAPH",
+      "content": "Pyotr I - Rossiya imperatori, islohotchi, Rossiyani zamonaviy Yevropa davlatiga aylantirgan. 1682-yilda 10 yoshida taxtga o'tirdi, dastlab akasi Ivan V bilan birgalikda hukmronlik qildi. 1689-yildan mustaqil boshqardi. 1697-1698 yillarda Yevropaga sayohat qilib, zamonaviy texnologiya va tashkilotni o'rgandi. Rossiyada keng ko'lamli islohotlar o'tkazdi, Sankt-Peterburg shahrini qurdi, Shimoliy urushda g'alaba qozondi va Rossiyani imperiyaga aylantirdi.",
+      "keywords": [
+        "Pyotr I",
+        "Islohotchi",
+        "1672-1725",
+        "Modernizatsiya"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Pyotr I",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Pyotr%20I&go=Go"
+        },
+        {
+          "keyword": "Islohotchi",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Islohotchi&go=Go"
+        },
+        {
+          "keyword": "1672-1725",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1672-1725&go=Go"
+        },
+        {
+          "keyword": "Modernizatsiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Modernizatsiya&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "layout_type": "TIMELINE",
+      "title": "Pyotr I Hukmronligi",
+      "timeline_items": [
+        {
+          "year": "1682",
+          "event": "10 yoshida taxtga o'tirdi"
+        },
+        {
+          "year": "1689",
+          "event": "Mustaqil hukmronlik boshlandi"
+        },
+        {
+          "year": "1697-1698",
+          "event": "Buyuk elchixona - Yevropaga sayohat"
+        },
+        {
+          "year": "1700-1721",
+          "event": "Shimoliy urush"
+        },
+        {
+          "year": "1703",
+          "event": "Sankt-Peterburg shahrini qurish boshlandi"
+        },
+        {
+          "year": "1721",
+          "event": "Imperator unvonini oldi"
+        }
+      ]
+    },
+    {
+      "slide_number": 6,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Buyuk Elchixona (1697-1698)",
+      "content_type": "PARAGRAPH",
+      "content": "1697-1698 yillarda Pyotr I Buyuk elchixona tarkibida Yevropaga sayohat qildi. 250 kishilik delegatsiya Gollandiya, Angliya, Avstriya va boshqa mamlakatlarni ziyorat qildi. Pyotr o'zini oddiy elchi Pyotr Mixaylov nomi bilan tanishtirdi. U kema qurish, harbiy san'at, fanlar va hunarmandchilikni o'rgandi. Gollandiyada kema qurish ishlarida ishtirok etdi. Bu sayohat Pyotrning dunyoqarashini o'zgartirdi va islohotlarga ilhom berdi.",
+      "keywords": [
+        "Buyuk elchixona",
+        "1697-1698",
+        "Yevropa",
+        "Ta'lim"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Buyuk elchixona",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Buyuk%20elchixona&go=Go"
+        },
+        {
+          "keyword": "1697-1698",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1697-1698&go=Go"
+        },
+        {
+          "keyword": "Yevropa",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Yevropa&go=Go"
+        },
+        {
+          "keyword": "Ta'lim",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Ta%27lim&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 7,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Pyotr I ning Ichki Islohotlari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Harbiy islohotlar: zamonaviy armiya va dengiz floti yaratildi",
+        "Ma'muriy islohotlar: guberniyalar va kollegiyalar tizimi",
+        "Cherkov islohotlari: Sinod tashkil etildi, patriarxlik bekor qilindi",
+        "Ta'lim: maktablar, akademiya, muzeylар ochildi",
+        "Sanoat: manufakturalar, kon ishlab chiqarish rivojlantirildi",
+        "Ijtimoiy: zodagonlar majburiy xizmat, soqol va kiyim islohotlari",
+        "Yangi poytaxt: Sankt-Peterburg qurildi"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Harbiy Islohotlar",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Doimiy armiya tashkil etildi - rekrut tizimi",
+        "Zamonaviy qurol va jihozlar ishlab chiqarildi",
+        "Harbiy maktablar ochildi",
+        "Dengiz floti yaratildi - Baltika va Qora dengizda",
+        "Yevropa harbiy taktikasi joriy etildi",
+        "Harbiy ustav va qoidalar ishlab chiqildi",
+        "Rossiya armiyasi Yevropaning eng kuchlilari qatoriga kirdi"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Shimoliy Urush (1700-1721)",
+      "content_type": "PARAGRAPH",
+      "content": "Shimoliy urush - Rossiya, Daniya, Saksoniya-Polsha va Shvetsiya o'rtasidagi urush. Pyotrning asosiy maqsadi Baltika dengiziga chiqish edi. Urush Shvetsiya qiroli Karl XII ning Narvada rossiyalarni tor-mor etishi bilan boshlandi (1700). Ammo Pyotr armiyasini qayta tashkil qilib, 1709-yilda Poltava jangida hal qiluvchi g'alabaga erishdi. 1721-yilda Nishtadt sulhi imzolandi, Rossiya Baltika sohillarini qo'lga kiritdi.",
+      "keywords": [
+        "Shimoliy urush",
+        "1700-1721",
+        "Shvetsiya",
+        "Baltika"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Shimoliy urush",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Shimoliy%20urush&go=Go"
+        },
+        {
+          "keyword": "1700-1721",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1700-1721&go=Go"
+        },
+        {
+          "keyword": "Shvetsiya",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Shvetsiya&go=Go"
+        },
+        {
+          "keyword": "Baltika",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Baltika&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 10,
+      "layout_type": "TIMELINE",
+      "title": "Shimoliy Urushning Asosiy Voqealari",
+      "timeline_items": [
+        {
+          "year": "1700",
+          "event": "Narva mag'lubiyati"
+        },
+        {
+          "year": "1703",
+          "event": "Neva daryosi sohilida Sankt-Peterburg qurish boshlandi"
+        },
+        {
+          "year": "1709",
+          "event": "Poltava jangi - hal qiluvchi g'alaba"
+        },
+        {
+          "year": "1714",
+          "event": "Gangut dengiz jangi g'alabasi"
+        },
+        {
+          "year": "1721",
+          "event": "Nishtadt sulhi - Rossiya g'alabasi"
+        }
+      ]
+    },
+    {
+      "slide_number": 11,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Poltava Jangi (1709)",
+      "content_type": "PARAGRAPH",
+      "content": "1709-yil 27-iyunda Poltava yaqinida Rossiya va Shvetsiya armiyalari o'rtasida hal qiluvchi jang bo'lib o'tdi. Pyotr I 42,000 askar bilan Karl XII ning 30,000 askari (yaralangan qirol) ga qarshi kurashdi. Rossiyalar qat'iy g'alaba qozondilar, shved armiyasi deyarli butunlay yo'q qilindi. Karl XII Usmonli imperiyasiga qochdi. Bu g'alaba urushning kechishini butunlay o'zgartirdi va Rossiyaning Baltikadagi ustunligini ta'minladi.",
+      "keywords": [
+        "Poltava",
+        "1709",
+        "G'alaba",
+        "Karl XII"
+      ],
+      "image_urls": [
+        {
+          "keyword": "Poltava",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Poltava&go=Go"
+        },
+        {
+          "keyword": "1709",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=1709&go=Go"
+        },
+        {
+          "keyword": "G'alaba",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=G%27alaba&go=Go"
+        },
+        {
+          "keyword": "Karl XII",
+          "wikimedia_search": "https://commons.wikimedia.org/wiki/Special:Search?search=Karl%20XII&go=Go"
+        }
+      ]
+    },
+    {
+      "slide_number": 12,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Sankt-Peterburg - Yangi Poytaxt",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "1703-yilda Neva daryosi sohilida qurish boshlandi",
+        "Pyotrning 'Yevropaga oyna' g'oyasi",
+        "Og'ir tabiiy sharoitlarda qurildi - botqoq erlar",
+        "Minglab ishchilar halok bo'ldi",
+        "1712-yilda rasmiy poytaxtga aylandi",
+        "Yevropa me'morchiligi uslubida qurildi",
+        "Rossiyaning modernizatsiya ramzi"
+      ]
+    },
+    {
+      "slide_number": 13,
+      "layout_type": "COMPARISON",
+      "title": "Pyotr Islohotlaridan Oldin va Keyin",
+      "left_title": "Islohotlargacha",
+      "left_points": [
+        "Orqada qolgan feodal davlat",
+        "Dengizlarga chiqish yo'q",
+        "Zaif armiya",
+        "Izolyatsiya qilingan",
+        "Fan va ta'lim rivojlanmagan"
+      ],
+      "right_title": "Islohotlardan keyin",
+      "right_points": [
+        "Zamonaviy Yevropa davlati",
+        "Baltika dengiziga chiqish",
+        "Kuchli armiya va flot",
+        "Yevropa siyosatida faol",
+        "Ta'lim va fan rivojlanmoqda"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "layout_type": "TITLE_AND_CONTENT",
+      "title": "Pyotr Islohotlarining Natijalari",
+      "content_type": "BULLET_POINTS",
+      "content": [
+        "Rossiya Yevropa kuchli davlatlariga qo'shildi",
+        "Baltika dengiziga chiqish ta'minlandi",
+        "Zamonaviy armiya va flot yaratildi",
+        "Sanoat va savdo rivojlandi",
+        "Ta'lim va fan asoslari qo'yildi",
+        "Ammo dehqonlarning ahvoli yomonlashdi",
+        "Rossiya imperiyasiga aylandi (1721)"
+      ]
+    },
+    {
+      "slide_number": 15,
+      "layout_type": "SUMMARY",
+      "title": "Xulosa",
+      "summary_points": [
+        "XVII asr II yarmida Pyotr I Rossiyada keng ko'lamli islohotlar o'tkazdi",
+        "Harbiy, ma'muriy, ta'lim va iqtisodiy islohotlar amalga oshirildi",
+        "Shimoliy urushda (1700-1721) g'alaba qozonib, Baltika dengiziga chiqildi",
+        "Sankt-Peterburg yangi poytaxt va modernizatsiya ramzi bo'ldi",
+        "Pyotr islohotlari Rossiyani zamonaviy imperiyaga aylantirdi"
+      ],
+      "background_style": {
+        "type": "solid",
+        "color": "#F9F9F9"
+      }
+    }
+  ]
+}
